@@ -14,18 +14,18 @@ export function CurrentRole() {
           {/* LEFT: role highlights */}
           <div className="order-2 lg:order-1">
             <h3 className="mb-5 text-sm font-bold text-ink">{r.highlightsLabel}</h3>
-            <ul className="grid gap-3.5">
+            <ul className="grid gap-3">
               {r.highlights.map((h) => (
-                <li key={h.title} className="rounded-xl border border-line border-l-4 border-l-brand bg-white px-5 py-4">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h4 className="text-[15.5px] font-bold text-ink">{h.title}</h4>
+                <li key={h.title} className="rounded-xl border border-line bg-white px-5 py-4.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                    <h4 className="text-[15.5px] font-bold tracking-[-0.01em] text-ink">{h.title}</h4>
                     {h.metric && (
-                      <span className="rounded-full bg-brand-tint px-2.5 py-0.5 text-xs font-bold text-brand tabular-nums">
+                      <span className="text-xs font-bold text-brand tabular-nums">
                         {h.metric}
                       </span>
                     )}
                   </div>
-                  <p className="mt-1.5 text-[14.5px] leading-[1.65] text-body">
+                  <p className="mt-2 text-[14.5px] leading-[1.68] text-body">
                     <RichText text={h.body} strongClassName="font-semibold text-ink" />
                   </p>
                 </li>
@@ -36,12 +36,12 @@ export function CurrentRole() {
           {/* RIGHT: role summary, sticky on desktop */}
           <div className="order-1 lg:order-2">
             <div className="lg:sticky lg:top-28">
-              <h3 className="display text-[clamp(28px,3.6vw,40px)] leading-[1.08] font-black text-ink">
+              <h3 className="display whitespace-pre-line text-[clamp(28px,3.4vw,38px)] leading-[1.12] font-black text-ink">
                 {r.title}
-                <span className="mt-1 block text-brand">{r.company}</span>
+                <span className="mt-1.5 block text-brand">{r.company}</span>
               </h3>
-              <p className="mt-4 text-[13px] font-bold tracking-[0.08em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">{r.meta}</p>
-              <div className="mt-6 space-y-4 text-[16px] leading-[1.75] text-body">
+              <p className="mt-4 text-[13px] font-semibold tracking-[0.06em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">{r.meta}</p>
+              <div className="mt-6 max-w-[46ch] space-y-4 text-[15.5px] leading-[1.75] text-body">
                 {r.summary.map((p, i) => (
                   <p key={i}>
                     <RichText text={p} />

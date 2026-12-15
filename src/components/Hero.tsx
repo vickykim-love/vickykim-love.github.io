@@ -169,15 +169,15 @@ export function Hero() {
             </span>
           </h1>
 
-          <p className="display mt-5 text-[clamp(14px,1.8vw,19px)] font-bold tracking-[0.18em] text-ink uppercase animate-in fade-in fill-mode-both delay-300 duration-700 [:lang(ko)_&]:tracking-[0.06em]">
+          <p className="mt-5 text-[clamp(14px,1.6vw,17px)] font-bold tracking-[0.14em] text-ink uppercase animate-in fade-in fill-mode-both delay-300 duration-700 [:lang(ko)_&]:tracking-[0.04em]">
             {h.role}
           </p>
 
-          <p className="mt-6 inline-flex animate-in border-l-4 border-brand bg-ink px-4 py-2.5 text-[15px] font-semibold text-white fill-mode-both fade-in delay-300 duration-700">
+          <p className="mt-4 border-l-[3px] border-brand pl-3.5 text-[16px] font-semibold text-ink animate-in fade-in fill-mode-both delay-300 duration-700">
             {h.tagline}
           </p>
 
-          <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-body animate-in fade-in fill-mode-both delay-300 duration-700">
+          <p className="mt-4 max-w-[50ch] text-[15px] leading-[1.7] text-body animate-in fade-in fill-mode-both delay-300 duration-700">
             {h.specialties}
           </p>
 

@@ -46,8 +46,8 @@ export function Skills() {
             </h3>
             <ul className="grid gap-2.5">
               {s.certs.map((c) => (
-                <li key={c} className="flex items-start gap-3 text-[15px] text-body">
-                  <span aria-hidden className="mt-[8px] size-1.5 shrink-0 bg-brand" />
+                <li key={c} className="flex items-start gap-3 text-[15px] leading-[1.6] text-body">
+                  <span aria-hidden className="mt-[10px] size-1 shrink-0 rounded-full bg-brand" />
                   {c}
                 </li>
               ))}

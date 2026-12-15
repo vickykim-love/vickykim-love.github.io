@@ -77,21 +77,21 @@ function CampaignCard({
       )}
 
       {/* Body */}
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
+      <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
           <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
           {item.period && <span className="text-subtle tabular-nums">{item.period}</span>}
         </div>
 
-        <h4 className="mt-2 whitespace-pre-line text-[18px] leading-[1.32] font-extrabold tracking-[-0.02em] text-ink sm:text-[19px]">
+        <h4 className="mt-2.5 whitespace-pre-line text-[18px] leading-[1.35] font-extrabold tracking-[-0.02em] text-ink sm:text-[19px]">
           {item.title}
         </h4>
-        <p className="mt-2.5 text-[14.5px] leading-[1.65] text-body">{item.summary}</p>
+        <p className="mt-2.5 text-[14.5px] leading-[1.68] text-body">{item.summary}</p>
 
-        {/* Visible outcome metrics — no click required */}
+        {/* Visible outcome metrics — clean borderless tiles */}
         <dl
           className={cn(
-            "mt-5 grid gap-2.5",
+            "mt-5 grid gap-2",
             item.metrics.length === 1
               ? "grid-cols-1"
               : wide && item.metrics.length === 3
@@ -103,7 +103,7 @@ function CampaignCard({
             <div
               key={m.label}
               className={cn(
-                "min-w-0 rounded-xl border border-line bg-panel/70 px-3.5 py-3",
+                "min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
                 !wide && item.metrics.length === 3 && idx === 0 && "col-span-2",
               )}
             >
@@ -115,7 +115,7 @@ function CampaignCard({
               >
                 {m.value}
               </dd>
-              <dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-body">{m.label}</dt>
+              <dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-subtle">{m.label}</dt>
             </div>
           ))}
         </dl>
@@ -123,8 +123,8 @@ function CampaignCard({
         {/* Key execution highlights */}
         <ul className="mt-5 flex-1 space-y-2.5">
           {item.highlights.map((h, i) => (
-            <li key={i} className="flex gap-2.5 text-[14px] leading-[1.65] text-body">
-              <span aria-hidden className="mt-[9px] size-1.5 shrink-0 bg-brand" />
+            <li key={i} className="flex gap-2.5 text-[14px] leading-[1.68] text-body">
+              <span aria-hidden className="mt-[10px] size-1 shrink-0 rounded-full bg-brand" />
               <span>
                 <RichText text={h} />
               </span>
@@ -132,34 +132,21 @@ function CampaignCard({
           ))}
         </ul>
 
-        {/* External links & tags */}
-        {(item.links?.length || item.tags?.length) && (
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
-            {item.links && item.links.length > 0 && (
-              <div className="flex flex-wrap gap-2">
-                {item.links.map((l) => (
-                  <a
-                    key={l.href}
-                    href={l.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-brand"
-                  >
-                    {l.label}
-                    <ArrowUpRightIcon className="size-3.5" />
-                  </a>
-                ))}
-              </div>
-            )}
-            {item.tags && item.tags.length > 0 && (
-              <div className="flex flex-wrap gap-1.5">
-                {item.tags.map((tag) => (
-                  <span key={tag} className="rounded-md bg-panel px-2 py-0.5 text-[11.5px] font-medium text-subtle">
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            )}
+        {/* External links only (tags removed to keep cards clean and uncluttered) */}
+        {item.links && item.links.length > 0 && (
+          <div className="mt-5 flex flex-wrap gap-2 border-t border-line/70 pt-4">
+            {item.links.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-full border border-line bg-white px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-brand hover:text-brand"
+              >
+                {l.label}
+                <ArrowUpRightIcon className="size-3.5" />
+              </a>
+            ))}
           </div>
         )}
       </div>

@@ -50,14 +50,14 @@ export const ko: Content = {
     },
   },
   stats: [
-    { value: 640, prefix: "+", suffix: "%", label: "한국어 UX 현지화로 달성한 AirAsia 부가서비스 매출 YoY 성장" },
-    { value: 5.1, decimals: 1, suffix: "M+", label: "AirAsia GO OUT 바이럴 조회수 (MOVE 앱 다운로드 WoW +94%)" },
-    { value: 479, prefix: "+", suffix: "%", label: "Cafe24 Meta 릴스 전환 캠페인 ROAS 상승 (역대 최고 월 매출)" },
-    { value: 56, prefix: "−", suffix: "%", label: "네이버 검색광고 평균 CPC 절감 (ROAS 40–60% → 190%)" },
+    { value: 640, prefix: "+", suffix: "%", label: "AirAsia 부가서비스 매출 YoY (한국어 UX)" },
+    { value: 5.1, decimals: 1, suffix: "M+", label: "GO OUT 바이럴 조회수 (앱 설치 WoW +94%)" },
+    { value: 479, prefix: "+", suffix: "%", label: "Meta 릴스 ROAS 상승 (역대 최고 월 매출)" },
+    { value: 56, prefix: "−", suffix: "%", label: "네이버 검색광고 CPC 절감 (ROAS 190%)" },
   ],
   role: {
     label: "현재 역할",
-    title: "시니어 마케팅 이그제큐티브",
+    title: "시니어\n마케팅 이그제큐티브",
     company: "AirAsia",
     meta: "2023년 11월 – 현재 · 2026년 2월 승진 · Marketing (Korea)",
     summary: [
@@ -132,7 +132,7 @@ export const ko: Content = {
             id: "airasia-goout",
             brand: "AirAsia",
             period: "2025.03",
-            title: "제19회 GO OUT CAMP\n브랜드 부스",
+            title: "제19회 GO OUT CAMP\n코리아 브랜드 부스",
             summary: "태안 몽산포 해변 아웃도어 페스티벌에서 취항지 포토부스, 승무원 현장 참여, 바이럴 콘텐츠 확산을 결합해 운영했습니다.",
             metrics: [
               { value: "510만+", label: "바이럴 조회수" },
@@ -173,7 +173,7 @@ export const ko: Content = {
             id: "airasia-thai-festival",
             brand: "AirAsia",
             period: "2024",
-            title: "타이 페스티벌 & 9월 빅세일\n현장 부스",
+            title: "타이 페스티벌 &\n9월 빅세일 현장 부스",
             summary: "문화 페스티벌과 대형 세일 기간 현장 부스를 운영해 멤버십 가입과 방콕(DMK) 노선 매출을 끌어올렸습니다.",
             metrics: [
               { value: "+105%", label: "DMK 주간 매출" },
@@ -225,7 +225,7 @@ export const ko: Content = {
             id: "cafe24-meta-reels",
             brand: "Cafe24 · 패션 A사",
             period: "2022",
-            title: "Meta 리타겟팅 & 릴스\n전환 캠페인",
+            title: "Meta 리타겟팅 &\n릴스 전환 캠페인",
             summary: "외부 리타겟팅을 거절한 패션 클라이언트에 Meta 내부 리타겟팅·릴스 전환 전략을 제안(기여도 80%)해 매출을 반전시켰습니다.",
             metrics: [
               { value: "+479%", label: "Meta ROAS 상승" },
@@ -259,7 +259,7 @@ export const ko: Content = {
             id: "airasia-paid-media",
             brand: "AirAsia Korea",
             period: "2024–2025",
-            title: "로컬 페이드 매체 확장\n& 노선 성장",
+            title: "로컬 페이드 매체\n확장 & 노선 성장",
             summary: "토스·몰로코·애플 서치애즈·네이버 SEM으로 한국 로컬 매체를 확장하고 에이전시 제작 수수료를 0%로 낮췄습니다.",
             metrics: [
               { value: "+47.8%", label: "트래픽 YoY (386만)" },
@@ -310,7 +310,7 @@ export const ko: Content = {
             id: "lghh-veilment",
             brand: "LG생활건강 · 벨먼",
             period: "2021",
-            title: "트라이얼 딜 소재 기획 &\n빙하수 남성 TPO 캠페인",
+            title: "트라이얼 딜 소재 &\n빙하수 남성 TPO 캠페인",
             summary: "200ml 카카오 간편가입 체험딜 페이스북 소재(기여도 100%)와 빙하수 쿨링 바디워시 남성 타깃 TPO 콘텐츠를 기획했습니다.",
             metrics: [
               { value: "+431%", label: "첫 구매 회원가입" },
@@ -329,7 +329,7 @@ export const ko: Content = {
             id: "vickyful-instagram",
             brand: "직접 운영 채널 · @vickyful_",
             period: "운영 중",
-            title: "여행 꿀팁 크리에이터 계정\n(@vickyful_)",
+            title: "직접 운영 계정\n여행 릴스 (@vickyful_)",
             summary: "저장·공유를 유도하는 숏폼 훅과 오가닉 확산 구조를 직접 실험·검증하기 위해 운영하는 여행 크리에이터 계정입니다.",
             metrics: [
               { value: "217.6만", label: "1위 릴스 조회수" },
@@ -352,7 +352,7 @@ export const ko: Content = {
             id: "airasia-instagram",
             brand: "AirAsia Korea",
             period: "2024",
-            title: "AirAsia Korea 공식\n인스타그램 운영",
+            title: "AirAsia Korea\n공식 인스타그램 운영",
             summary: "1년간 AirAsia Korea 공식 인스타그램 채널을 운영하며 릴스 제작과 취항지 콘텐츠로 오가닉 팔로워를 키웠습니다.",
             metrics: [
               { value: "+14.3%", label: "팔로워 성장" },

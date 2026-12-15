@@ -30,14 +30,14 @@ export function RichText({ text, strongClassName }: { text: string; strongClassN
 /* ------------------------------------------------------------------ */
 export function SectionHeading({ label, id, className }: { label: string; id?: string; className?: string }) {
   return (
-    <div className={cn("mb-10 flex items-center sm:mb-14", className)}>
+    <div className={cn("mb-10 flex items-center sm:mb-12", className)}>
       <h2
         id={id}
-        className="display border-l-[6px] border-brand bg-ink px-5 py-3.5 text-xl font-black tracking-[0.12em] text-white uppercase sm:px-7 sm:py-4 sm:text-[28px] [:lang(ko)_&]:tracking-[0.04em]"
+        className="display border-l-[5px] border-brand bg-ink px-4 py-2.5 text-lg font-black tracking-[0.1em] text-white uppercase sm:px-6 sm:py-3 sm:text-[24px] [:lang(ko)_&]:tracking-[0.04em]"
       >
         {label}
       </h2>
-      <span aria-hidden className="h-[3px] w-full max-w-[220px] flex-1 bg-brand" />
+      <span aria-hidden className="h-[2px] w-full max-w-[180px] flex-1 bg-brand" />
     </div>
   )
 }

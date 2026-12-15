@@ -50,14 +50,14 @@ export const en: Content = {
     },
   },
   stats: [
-    { value: 640, prefix: "+", suffix: "%", label: "YoY ancillary revenue growth at AirAsia via Korean UX localisation" },
-    { value: 5.1, decimals: 1, suffix: "M+", label: "viral views on AirAsia GO OUT (+94% WoW MOVE app downloads)" },
-    { value: 479, prefix: "+", suffix: "%", label: "Meta Reels ROAS lift driving record monthly revenue at Cafe24" },
-    { value: 56, prefix: "−", suffix: "%", label: "average Naver Search Ads CPC cut (ROAS lifted to 190%)" },
+    { value: 640, prefix: "+", suffix: "%", label: "AirAsia ancillary revenue YoY (Korean UX)" },
+    { value: 5.1, decimals: 1, suffix: "M+", label: "GO OUT viral views (+94% WoW installs)" },
+    { value: 479, prefix: "+", suffix: "%", label: "Meta Reels ROAS lift (Cafe24 record month)" },
+    { value: 56, prefix: "−", suffix: "%", label: "Naver Search Ads CPC cut (ROAS → 190%)" },
   ],
   role: {
     label: "Current role",
-    title: "Senior Marketing Executive",
+    title: "Senior\nMarketing Executive",
     company: "AirAsia",
     meta: "Nov 2023 to present · Promoted Feb 2026 · Marketing (Korea)",
     summary: [
@@ -132,7 +132,7 @@ export const en: Content = {
             id: "airasia-goout",
             brand: "AirAsia",
             period: "Mar 2025",
-            title: "19th GO OUT CAMP Korea\nBrand Booth",
+            title: "19th GO OUT CAMP\nKorea Brand Booth",
             summary: "Outdoor festival booth at Mongsanpo Beach featuring destination photo zones, cabin crew activations and viral content.",
             metrics: [
               { value: "5.1M+", label: "Viral content views" },
@@ -173,7 +173,7 @@ export const en: Content = {
             id: "airasia-thai-festival",
             brand: "AirAsia",
             period: "2024",
-            title: "Thai Festival & Sept Big Sale\nOn-ground Booth",
+            title: "Thai Festival &\nSept Big Sale Booth",
             summary: "Cultural festival and seasonal sale on-ground activations built to drive membership sign-ups and Bangkok (DMK) bookings.",
             metrics: [
               { value: "+105%", label: "DMK weekly sales" },
@@ -225,7 +225,7 @@ export const en: Content = {
             id: "cafe24-meta-reels",
             brand: "Cafe24 · Fashion Client",
             period: "2022",
-            title: "Meta Retargeting & Reels\nConversion Turnaround",
+            title: "Meta Retargeting &\nReels Conversion Turnaround",
             summary: "Launched Meta in-platform retargeting and Reels conversion ads (80% contribution) after the client declined external retargeting.",
             metrics: [
               { value: "+479%", label: "Meta ROAS lift" },
@@ -259,7 +259,7 @@ export const en: Content = {
             id: "airasia-paid-media",
             brand: "AirAsia Korea",
             period: "2024–2025",
-            title: "Local Paid Media Expansion\n& Route Scaling",
+            title: "Local Paid Media\nExpansion & Route Scaling",
             summary: "Expanded Korea paid acquisition into Toss, Moloco, Apple Search Ads and Naver SEM while cutting agency fees to zero.",
             metrics: [
               { value: "+47.8%", label: "YoY traffic (3.86M)" },
@@ -329,7 +329,7 @@ export const en: Content = {
             id: "vickyful-instagram",
             brand: "Owned Channel · @vickyful_",
             period: "Ongoing",
-            title: "Travel Creator Channel\n(@vickyful_)",
+            title: "Owned Channel\nTravel Reels (@vickyful_)",
             summary: "Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
             metrics: [
               { value: "2.17M+", label: "Top Reel views" },
@@ -352,7 +352,7 @@ export const en: Content = {
             id: "airasia-instagram",
             brand: "AirAsia Korea",
             period: "2024",
-            title: "AirAsia Korea Official\nInstagram Operations",
+            title: "AirAsia Korea\nOfficial Instagram Ops",
             summary: "Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
             metrics: [
               { value: "+14.3%", label: "Follower growth" },

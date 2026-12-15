@@ -32,10 +32,10 @@ export function Experience() {
                 <p className="mt-1 text-sm font-semibold text-body">
                   {item.org} <span className="text-line">·</span> <span className="font-normal text-subtle">{item.location}</span>
                 </p>
-                <ul className="mt-4 space-y-2.5">
+                <ul className="mt-4 max-w-[66ch] space-y-2.5">
                   {item.bullets.map((b, j) => (
-                    <li key={j} className="flex gap-3 text-[15px] leading-[1.68] text-body">
-                      <span aria-hidden className="mt-[10px] size-1.5 shrink-0 bg-brand" />
+                    <li key={j} className="flex gap-3 text-[15px] leading-[1.7] text-body">
+                      <span aria-hidden className="mt-[11px] size-1 shrink-0 rounded-full bg-brand" />
                       <span>
                         <RichText text={b} />
                       </span>

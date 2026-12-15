@@ -12,7 +12,7 @@ export function About() {
           <div>
             <p className="text-lg font-medium text-subtle">{a.greeting}</p>
             <h3 className="display mt-1 text-[clamp(30px,4vw,44px)] leading-tight font-black text-brand">{a.name}</h3>
-            <div className="mt-6 space-y-5 text-[16.5px] leading-[1.75] text-body">
+            <div className="mt-6 max-w-[56ch] space-y-5 text-[16px] leading-[1.78] text-body">
               {a.paragraphs.map((p, i) => (
                 <p key={i}>
                   <RichText text={p} />
