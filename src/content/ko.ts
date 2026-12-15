@@ -78,7 +78,7 @@ export const ko: Content = {
       {
         title: "KOL & 오프라인 브랜드 활성화",
         metric: "KOL 44명 · 방문 12만+",
-        body: "연간 AATS 투어(7회·90명 크루·**100% 정시 납품**·단일 77.9만+ 조회)와 스타필드 팝업, GO OUT, 타이 페스티벌(DMK 주간 매출 +105%)을 총괄했습니다.",
+        body: "연간 AirAsia Travel Squad(AATS) 투어(7회·90명 크루·**100% 정시 납품**·베스트 케이스 77.9만+ 조회)와 스타필드 팝업, GO OUT, 타이 페스티벌(DMK 주간 매출 +105%)을 총괄했습니다.",
       },
       {
         title: "프로덕트 & UX 현지화",
@@ -188,28 +188,28 @@ export const ko: Content = {
       {
         id: "kol-aats",
         label: "KOL & AATS",
-        headline: "KOL & 인플루언서 마케팅 (AATS)",
-        description: "한국 시장 연간 AirAsia Travel Squad(AATS) 인플루언서 프로그램을 총괄하며 모집부터 100% 정시 납품까지 이끌었습니다.",
+        headline: "KOL & 인플루언서 마케팅 (AirAsia Travel Squad)",
+        description: "한국 시장 연간 AirAsia Travel Squad(AATS) 인플루언서 프로그램을 총괄하며 모집·투어 운영부터 바이럴 베스트 케이스 발굴까지 이끌었습니다.",
         campaigns: [
           {
             id: "airasia-aats-kol",
-            brand: "AirAsia · AATS",
+            brand: "AirAsia Travel Squad (AATS)",
             period: "2025",
-            title: "연간 AATS 인플루언서 프로그램 & 일로일로 Fly-Thru",
-            summary: "총 7회 해외 투어, 90명 크루, 44명 인플루언서 일정을 총괄하며 단 한 건의 납품 지연 없이 바이럴 성과를 냈습니다.",
+            title: "연간 AirAsia Travel Squad (AATS) 프로그램",
+            summary: "AirAsia Travel Squad(AATS) 연간 리드로서 총 7회 해외 투어, 90명 크루, 44명 인플루언서 일정을 100% 정시 납품으로 완수했습니다.",
             metrics: [
-              { value: "77.9만+", label: "단일 릴스 조회수" },
+              { value: "77.9만+", label: "베스트 케이스 (재구언)" },
               { value: "44명", label: "7회 투어 · 90명 크루" },
               { value: "100%", label: "정시 납품률" },
             ],
             highlights: [
-              "연간 AATS 리드로서 인플루언서 모집, 해외 투어 일정, 콘텐츠 브리프, 발행 스케줄을 엔드투엔드로 관리했습니다.",
+              "**AirAsia Travel Squad(AATS)** 한국 연간 리드로서 인플루언서 모집, 해외 투어 일정, 콘텐츠 브리프, 발행 스케줄을 엔드투엔드로 총괄했습니다.",
               "사전 커뮤니케이션과 마일스톤 관리로 현장·납품 이슈를 선제 차단해 **100% 정시 납품**을 달성했습니다.",
-              "필리핀 일로일로 Fly-Thru 크리에이터 릴스로 단일 **77.9만+ 조회수**를 기록했습니다.",
+              "**베스트 케이스 — 재구언(@jae9un.jpg · 일로일로 Fly-Thru):** 필리핀 일로일로 Fly-Thru 노선을 소개한 크리에이터 릴스로 단일 **77.9만+ 조회수**를 기록했습니다.",
             ],
             cover: "work/airasia-iloilo-reel.jpg",
-            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "인스타그램에서 일로일로 릴스 보기" }],
-            tags: ["AATS 리드", "인플루언서 운영", "Fly-Thru"],
+            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "베스트 케이스 릴스 보기 (재구언)" }],
+            tags: ["AirAsia Travel Squad", "AATS 리드", "베스트 케이스"],
           },
         ],
       },

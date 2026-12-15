@@ -78,7 +78,7 @@ export const en: Content = {
       {
         title: "KOL & on-ground activations",
         metric: "44 KOLs · 120K+ visitors",
-        body: "Led Korea's annual AATS influencer trips (7 trips, 90 recruits, **100% on-time**, 779K+ peak) alongside Starfield, GO OUT and Thai Festival (+105% DMK weekly sales).",
+        body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, 779K+ best-case Reel) alongside Starfield, GO OUT and Thai Festival (+105% DMK weekly sales).",
       },
       {
         title: "Product & UX localisation",
@@ -188,28 +188,28 @@ export const en: Content = {
       {
         id: "kol-aats",
         label: "KOL & AATS",
-        headline: "KOL & Influencer Marketing (AATS)",
-        description: "Leading Korea's annual AirAsia Travel Squad (AATS) influencer programme from recruitment and trip coordination to viral delivery.",
+        headline: "KOL & Influencer Marketing (AirAsia Travel Squad)",
+        description: "Leading Korea's annual AirAsia Travel Squad (AATS) influencer programme from recruitment and trip coordination to breakout viral content.",
         campaigns: [
           {
             id: "airasia-aats-kol",
-            brand: "AirAsia · AATS",
+            brand: "AirAsia Travel Squad (AATS)",
             period: "2025",
-            title: "Annual AATS Influencer Programme & Iloilo Fly-Thru",
-            summary: "End-to-end management of 7 international creator trips, 90 AATS recruits and 44 influencers with zero missed deadlines.",
+            title: "Annual AirAsia Travel Squad (AATS) Programme",
+            summary: "Led Korea's annual AirAsia Travel Squad (AATS) across 7 international creator trips, 90 recruits and 44 influencers with 100% on-time delivery.",
             metrics: [
-              { value: "779K+", label: "Single-post peak views" },
+              { value: "779K+", label: "Best case (@jae9un.jpg)" },
               { value: "44 KOLs", label: "7 trips · 90 recruits" },
               { value: "100%", label: "On-time delivery" },
             ],
             highlights: [
-              "Served as Korea's annual AATS lead, owning influencer recruitment, trip itineraries, briefs and content schedules.",
-              "Proactively resolved on-trip and publishing issues through tight creator communication, achieving **100% on-time delivery**.",
-              "Spotlit AirAsia's Iloilo Fly-Thru route with a creator Reel reaching **779K+ views**.",
+              "Served as Korea's annual **AirAsia Travel Squad (AATS)** lead, owning influencer recruitment, trip itineraries, creative briefs and publishing schedules.",
+              "Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
+              "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Co-produced a creator Reel highlighting AirAsia's Iloilo Fly-Thru route that reached **779K+ views**.",
             ],
             cover: "work/airasia-iloilo-reel.jpg",
-            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Iloilo Reel on Instagram" }],
-            tags: ["AATS Lead", "Influencer Ops", "Fly-Thru"],
+            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Best Case Reel (@jae9un.jpg)" }],
+            tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
           },
         ],
       },
