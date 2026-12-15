@@ -2,7 +2,7 @@
  * Language-independent profile settings.
  */
 export const site = {
-  name: "Vicky Kim",
+  name: "ChaeYoung Kim",
   email: "biz.vickykim@gmail.com",
   linkedin: "https://www.linkedin.com/in/victoria-cy-kim/",
   instagram: "https://www.instagram.com/vickyful_/",

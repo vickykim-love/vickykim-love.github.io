@@ -14,8 +14,8 @@ import { cn } from "@/lib/utils"
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <span className={cn("display text-[19px] font-black tracking-[0.04em] text-ink uppercase", className)}>
-      Vicky<span className="text-brand">.</span>Kim
+    <span className={cn("display text-[18px] font-black tracking-[0.01em] text-ink", className)}>
+      ChaeYoung<span className="text-brand">.</span>Kim
     </span>
   )
 }
@@ -61,7 +61,7 @@ export function Nav() {
   return (
     <header className="no-print sticky top-0 z-50 border-b border-line bg-white/90 backdrop-blur-md supports-[backdrop-filter]:bg-white/80">
       <nav className="wrap flex h-16 items-center justify-between gap-4" aria-label="Primary">
-        <a href="#top" onClick={go("top")} className="shrink-0 rounded-sm" aria-label="Vicky Kim — home">
+        <a href="#top" onClick={go("top")} className="shrink-0 rounded-sm" aria-label="ChaeYoung Kim — home">
           <Logo />
         </a>
 

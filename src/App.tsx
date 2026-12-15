@@ -44,7 +44,7 @@ function useCommandShortcut() {
 function useConsoleHello() {
   useEffect(() => {
     console.log(
-      "%cVicky%c.%cKim%c  👋  Thanks for peeking under the hood. Press ⌘K / Ctrl+K for the quick menu.",
+      "%cChaeYoung%c.%cKim%c  👋  Thanks for peeking under the hood. Press ⌘K / Ctrl+K for the quick menu.",
       "font:900 20px Archivo, sans-serif;color:#232529",
       "font:900 20px Archivo, sans-serif;color:#d7191f",
       "font:900 20px Archivo, sans-serif;color:#232529",

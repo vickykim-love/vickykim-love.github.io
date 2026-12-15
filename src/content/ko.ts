@@ -2,9 +2,9 @@ import type { Content } from "./types"
 
 export const ko: Content = {
   meta: {
-    title: "Vicky Kim (김채영), 브랜드 & 퍼포먼스 마케터",
+    title: "ChaeYoung Kim (김채영), 브랜드 & 퍼포먼스 마케터",
     description:
-      "시드니 기반의 AirAsia 시니어 마케팅 이그제큐티브 Vicky(김채영) Kim. 브랜드 캠페인, 로컬 미디어, KOL 활성화를 측정 가능한 매출로 연결합니다.",
+      "시드니 기반의 AirAsia 시니어 마케팅 이그제큐티브 ChaeYoung Kim(김채영). 브랜드 캠페인, 로컬 미디어, KOL 활성화를 측정 가능한 매출로 연결합니다.",
   },
   a11y: {
     skip: "본문으로 건너뛰기",
@@ -24,7 +24,7 @@ export const ko: Content = {
   hero: {
     location: "호주 시드니",
     availability: "AirAsia · 시니어 마케팅 이그제큐티브",
-    firstName: "Vicky",
+    firstName: "ChaeYoung",
     lastName: "Kim",
     role: "브랜드 & 퍼포먼스 마케터",
     tagline: "브랜드의 스케일, 퍼포먼스의 정밀함.",
@@ -34,7 +34,7 @@ export const ko: Content = {
     ctaLinkedIn: "LinkedIn",
     ctaInstagram: "Instagram",
     ctaResume: "이력서 다운로드",
-    photoAlt: "Vicky Kim 프로필 사진",
+    photoAlt: "ChaeYoung Kim 프로필 사진",
     dashboard: {
       title: "AirAsia Korea 성장 지표",
       revenue: "POS Korea 트래픽 · 1–10월 YoY",
@@ -371,7 +371,7 @@ export const ko: Content = {
   about: {
     label: "소개",
     greeting: "안녕하세요, 저는",
-    name: "Vicky Kim입니다",
+    name: "ChaeYoung Kim입니다",
     paragraphs: [
       "저는 데이터를 고객의 속마음을 미리 보여주는 **컨닝페이퍼(cheat sheet)**라고 생각합니다. Cafe24와 더에스엠씨에서 이커머스 퍼포먼스로 커리어를 시작하며, 모든 캠페인을 검증 가능한 가설 위에 세우는 습관을 길렀습니다.",
       "이후 UM Worldwide(Spotify KR)를 거쳐 **AirAsia** 인하우스에 합류하면서 대형 브랜드 캠페인, 에이전시 예산 운영, 오프라인 팝업, 크로스펑셔널 런칭까지 스케일을 넓혔습니다.",
@@ -516,7 +516,7 @@ export const ko: Content = {
     resumeCta: "이력서 (PDF)",
   },
   emailDialog: {
-    title: "Vicky에게 이메일 보내기",
+    title: "ChaeYoung에게 이메일 보내기",
     description: "주소를 복사하거나 새 메일을 여세요.",
     copy: "복사",
     copied: "이메일 주소를 복사했어요",
@@ -540,7 +540,7 @@ export const ko: Content = {
     backToTop: "맨 위로",
   },
   footer: {
-    rights: "Vicky Kim · 호주 시드니",
+    rights: "ChaeYoung Kim · 호주 시드니",
     backToTop: "맨 위로",
   },
 }

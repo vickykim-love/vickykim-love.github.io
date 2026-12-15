@@ -123,7 +123,7 @@ function Portrait() {
           <div role="img" aria-label={t.hero.photoAlt} className="flex h-full flex-col p-7 text-white">
             <div className="mt-4 flex flex-col items-end">
               <span className="display-wide block text-[clamp(110px,20vw,176px)] leading-[0.8] font-black tracking-tighter">
-                V<span className="text-brand">K</span>
+                C<span className="text-brand">K</span>
               </span>
               <span className="mt-5 block h-1.5 w-16 bg-brand" />
             </div>
@@ -157,7 +157,7 @@ export function Hero() {
             </span>
           </div>
 
-          <h1 className="display-wide mt-5 text-[clamp(56px,10.5vw,128px)] leading-[0.86] font-black tracking-[-0.01em] text-ink uppercase">
+          <h1 className="display mt-5 text-[clamp(44px,6.8vw,92px)] leading-[0.94] font-black tracking-[-0.02em] text-ink">
             <span className="block overflow-hidden">
               <span className="block animate-in fill-mode-both duration-700 slide-in-from-bottom-full">{h.firstName}</span>
             </span>

@@ -2,9 +2,9 @@ import type { Content } from "./types"
 
 export const en: Content = {
   meta: {
-    title: "Vicky Kim, Brand & Performance Marketer",
+    title: "ChaeYoung Kim, Brand & Performance Marketer",
     description:
-      "Vicky (Chae Young) Kim is a Senior Marketing Executive at AirAsia, based in Sydney. Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC.",
+      "ChaeYoung Kim is a Senior Marketing Executive at AirAsia, based in Sydney. Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC.",
   },
   a11y: {
     skip: "Skip to content",
@@ -24,17 +24,17 @@ export const en: Content = {
   hero: {
     location: "Sydney, Australia",
     availability: "Senior Marketing Executive · AirAsia",
-    firstName: "Vicky",
+    firstName: "ChaeYoung",
     lastName: "Kim",
     role: "Brand & Performance Marketer",
     tagline: "Brand scale. Performance discipline.",
     specialties:
       "Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC, for AirAsia, Spotify KR, Cafe24 and LG H&H.",
-    ctaEmail: "Email Vicky",
+    ctaEmail: "Email ChaeYoung",
     ctaLinkedIn: "LinkedIn",
     ctaInstagram: "Instagram",
     ctaResume: "Download resume",
-    photoAlt: "Portrait of Vicky Kim",
+    photoAlt: "Portrait of ChaeYoung Kim",
     dashboard: {
       title: "AirAsia Korea growth",
       revenue: "POS Korea traffic · Jan–Oct YoY",
@@ -371,7 +371,7 @@ export const en: Content = {
   about: {
     label: "About me",
     greeting: "Hello, my name is",
-    name: "Vicky Kim",
+    name: "ChaeYoung Kim",
     paragraphs: [
       "I treat data like a **cheat sheet** that shows what customers are actually thinking. Starting on e-commerce performance at Cafe24 and THE SMC GROUP taught me to build every campaign around a testable hypothesis.",
       "Moving to UM Worldwide (Spotify KR) and then in-house at **AirAsia** gave me the other half: managing regional brand campaigns, agency budgets, offline activations and cross-functional launches at scale.",
@@ -510,13 +510,13 @@ export const en: Content = {
     heading: "Let's connect",
     headingAccent: "on marketing & growth.",
     body: "Based in Sydney and always happy to connect on brand marketing, media planning or performance growth across APAC and Korea. Reach out by email or LinkedIn.",
-    emailCta: "Email Vicky",
+    emailCta: "Email ChaeYoung",
     linkedinCta: "LinkedIn",
     instagramCta: "Instagram",
     resumeCta: "Resume (PDF)",
   },
   emailDialog: {
-    title: "Email Vicky",
+    title: "Email ChaeYoung",
     description: "Copy the address or open a new message.",
     copy: "Copy",
     copied: "Email address copied",
@@ -533,14 +533,14 @@ export const en: Content = {
     language: "Language",
     switchTo: "한국어로 보기",
     copyEmail: "Copy email address",
-    emailMe: "Email Vicky",
+    emailMe: "Email ChaeYoung",
     openLinkedIn: "Open LinkedIn",
     openInstagram: "Open Instagram (@vickyful_)",
     printResume: "Download resume",
     backToTop: "Back to top",
   },
   footer: {
-    rights: "Vicky Kim · Sydney, Australia",
+    rights: "ChaeYoung Kim · Sydney, Australia",
     backToTop: "Back to top",
   },
 }
