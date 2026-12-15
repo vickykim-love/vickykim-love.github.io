@@ -140,8 +140,9 @@ export const en: Content = {
               { value: "+750", label: "MOVE app installs" },
             ],
             highlights: [
-              "Planned on-site interactive games, destination photo booth, cabin crew engagement and Bangkok ticket lucky draw.",
-              "Paired physical booth energy with viral content release to convert festival buzz directly into MOVE app downloads.",
+              "**Destination Shooting Game:** Visitors aimed a toy gun at AirAsia destination targets to win prizes, naturally introducing the route network and spotlighting hidden gems such as **Labuan Bajo** and **Langkawi**.",
+              "**AirAsia Photo Booth:** Let attendees choose their dream AirAsia destination as the photo backdrop, reinforcing brand recall while promoting **direct routes**.",
+              "Paired on-site booth energy (cabin crew activations & Bangkok ticket lucky draw) with viral content to convert festival buzz into MOVE app downloads.",
             ],
             cover: "work/airasia-goout.jpg",
             video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
