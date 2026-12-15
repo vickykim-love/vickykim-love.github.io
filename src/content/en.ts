@@ -191,6 +191,7 @@ export const en: Content = {
       },
       {
         id: "cafe24-meta-reels",
+        cover: "work/cafe24-furniture.jpg",
         category: "Paid Media",
         title: "Cafe24 Meta Reels & Naver SA turnaround",
         summary: "Grew a fashion brand's Meta ad GMV +71.4% with Reels and retargeting, and lifted a furniture brand's Naver SA to 190% ROAS.",
@@ -207,6 +208,8 @@ export const en: Content = {
       },
       {
         id: "lghh-veilment",
+        cover: "work/veilment-trial.jpg",
+        gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
         category: "Brand & Performance",
         title: "LG H&H Veilment Trial Deal & TPO campaigns",
         summary: "Overcame price barriers with a 200ml Kakao sign-up Trial Deal and opened a male segment for Binghasu cooling body wash.",

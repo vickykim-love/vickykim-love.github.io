@@ -38,6 +38,8 @@ export interface CaseStudy {
   id: string
   /** Optional screenshot in /public (e.g. "work/creative-engine.jpg"); falls back to abstract cover art. */
   cover?: string
+  /** Optional campaign creative images displayed inside the case study modal. */
+  gallery?: string[]
   category: string
   title: string
   summary: string

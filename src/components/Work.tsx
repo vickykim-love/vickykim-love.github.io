@@ -78,7 +78,15 @@ function CaseCard({ item, index, onOpen, cta }: { item: CaseStudy; index: number
     >
       <div className="relative aspect-[16/9] overflow-hidden bg-ink">
         {item.cover ? (
-          <img src={asset(item.cover)} alt="" className="absolute inset-0 h-full w-full object-cover opacity-50 transition-transform duration-500 group-hover:scale-[1.03]" />
+          <>
+            <img
+              src={asset(item.cover)}
+              alt=""
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+            />
+            <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/45 to-ink/20" />
+          </>
         ) : (
           <CoverArt variant={index} />
         )}
@@ -181,6 +189,18 @@ export function Work() {
                 </div>
               </div>
               <div className="grid gap-7 px-6 py-7 sm:px-8 sm:py-8">
+                {(open.gallery?.length || open.cover) && (
+                  <div className="grid gap-3">
+                    {(open.gallery?.length ? open.gallery : [open.cover!]).map((img) => (
+                      <img
+                        key={img}
+                        src={asset(img)}
+                        alt={open.title}
+                        className="w-full rounded-xl border border-line object-cover"
+                      />
+                    ))}
+                  </div>
+                )}
                 <div>
                   <h4 className="text-sm font-bold text-ink">{w.challengeLabel}</h4>
                   <p className="mt-2 text-[15px] leading-relaxed text-body">{open.challenge}</p>

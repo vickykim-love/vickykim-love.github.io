@@ -191,6 +191,7 @@ export const ko: Content = {
       },
       {
         id: "cafe24-meta-reels",
+        cover: "work/cafe24-furniture.jpg",
         category: "페이드 미디어",
         title: "Cafe24 Meta 릴스 & 네이버 SA 턴어라운드",
         summary: "패션 브랜드 Meta 리타겟팅·릴스로 광고거래액 +71.4%, 고관여 가구 브랜드 네이버 SA ROAS 190%를 달성했습니다.",
@@ -207,6 +208,8 @@ export const ko: Content = {
       },
       {
         id: "lghh-veilment",
+        cover: "work/veilment-trial.jpg",
+        gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
         category: "브랜드 & 퍼포먼스",
         title: "LG생활건강 벨먼 트라이얼 딜 & TPO 캠페인",
         summary: "카카오 간편가입 200ml 체험딜로 신규 진입장벽을 낮추고, 빙하수 바디워시 TPO 콘텐츠로 남성 타깃을 확장했습니다.",
