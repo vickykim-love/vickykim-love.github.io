@@ -45,6 +45,12 @@ export interface CampaignItem {
   cover?: string
   gallery?: string[]
   video?: { src: string; poster?: string }
+  reel?: {
+    poster: string
+    href: string
+    handle: string
+    caption: string
+  }
   links?: { href: string; label: string }[]
   tags?: string[]
 }

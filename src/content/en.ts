@@ -209,7 +209,12 @@ export const en: Content = {
               "Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
               "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
             ],
-            cover: "work/airasia-iloilo-reel.jpg",
+            reel: {
+              poster: "work/airasia-iloilo-reel.jpg",
+              href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+              handle: "@jae9un.jpg",
+              caption: "779K+ views · Iloilo Fly-Thru Best Case",
+            },
             links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Best Case Reel (@jae9un.jpg)" }],
             tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
           },
@@ -340,7 +345,12 @@ export const en: Content = {
               "Grew to **3,963 followers** in just **26 posts** with save- and share-first travel utility hooks (checked-luggage tracker **2.17M+**, hotel refund guide **1.95M+**, passport stamp app **730K+ / 2,591 comments**).",
               "Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
             ],
-            cover: "work/vickyful-reel.jpg",
+            reel: {
+              poster: "work/vickyful-reel.jpg",
+              href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
+              handle: "@vickyful_",
+              caption: "2.17M+ views · Checked-luggage tip",
+            },
             links: [
               { href: "https://www.instagram.com/vickyful_/", label: "@vickyful_ Profile" },
               { href: "https://www.instagram.com/reel/C-KSeUUSTvI/", label: "2.17M Reel" },

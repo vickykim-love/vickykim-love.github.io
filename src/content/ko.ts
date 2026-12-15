@@ -209,7 +209,12 @@ export const ko: Content = {
               "사전 커뮤니케이션과 마일스톤 관리로 현장·납품 이슈를 선제 차단해 **100% 정시 납품**을 달성했습니다.",
               "**베스트 케이스 — 재구언(@jae9un.jpg · 일로일로 Fly-Thru):** AATS에 참여한 **8개국 1,000명 이상의 케이스 중 공식 우수사례**로 선별되었으며 단일 **77.9만+ 조회수**를 기록했습니다.",
             ],
-            cover: "work/airasia-iloilo-reel.jpg",
+            reel: {
+              poster: "work/airasia-iloilo-reel.jpg",
+              href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+              handle: "@jae9un.jpg",
+              caption: "77.9만+ 조회 · 일로일로 Fly-Thru 우수사례",
+            },
             links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "베스트 케이스 릴스 보기 (재구언)" }],
             tags: ["AirAsia Travel Squad", "AATS 리드", "베스트 케이스"],
           },
@@ -340,7 +345,12 @@ export const ko: Content = {
               "게시물 **26개**만으로 **팔로워 3,963명**을 확보하며 저장·공유 중심 여행 꿀팁 릴스를 히트시켰습니다 (위탁수하물 **217.6만**, 호텔 환불 대처 **195.3만**, 출입국 도장 앱 **73만 · 댓글 2,591개**).",
               "직접 체득한 숏폼 훅, 댓글 참여 유도, 오가닉 확산 인사이트를 브랜드 SNS 캠페인에 바로 적용합니다.",
             ],
-            cover: "work/vickyful-reel.jpg",
+            reel: {
+              poster: "work/vickyful-reel.jpg",
+              href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
+              handle: "@vickyful_",
+              caption: "217.6만 조회 · 위탁수하물 꿀팁 릴스",
+            },
             links: [
               { href: "https://www.instagram.com/vickyful_/", label: "@vickyful_ 계정" },
               { href: "https://www.instagram.com/reel/C-KSeUUSTvI/", label: "217.6만 릴스" },

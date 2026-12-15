@@ -1,12 +1,79 @@
 import { useState } from "react"
-import { ArrowUpRightIcon, ExpandIcon } from "lucide-react"
-import { RichText, SectionHeading } from "@/components/primitives"
+import { ArrowUpRightIcon, ExpandIcon, PlayIcon } from "lucide-react"
+import { InstagramIcon, RichText, SectionHeading } from "@/components/primitives"
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { asset } from "@/content/site"
 import type { CampaignItem } from "@/content/types"
 import { useLang } from "@/i18n/LanguageProvider"
 import { cn } from "@/lib/utils"
+
+function PhoneReelMockup({
+  reel,
+  wide,
+  title,
+}: {
+  reel: NonNullable<CampaignItem["reel"]>
+  wide: boolean
+  title: string
+}) {
+  return (
+    <a
+      href={reel.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${title} — watch Instagram Reel`}
+      className={cn(
+        "group relative mx-auto block transition-transform duration-300 hover:-translate-y-1",
+        wide ? "w-[224px] sm:w-[244px]" : "w-[168px] sm:w-[178px]",
+      )}
+    >
+      {/* iPhone outer frame */}
+      <div className="relative overflow-hidden rounded-[34px] border-[6px] border-ink bg-ink shadow-[0_22px_50px_-18px_rgb(35_37_41/0.45)]">
+        {/* Dynamic Island */}
+        <span
+          aria-hidden
+          className="pointer-events-none absolute top-2.5 left-1/2 z-20 h-3.5 w-16 -translate-x-1/2 rounded-full bg-ink"
+        />
+
+        {/* 9:16 screen */}
+        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[28px] bg-ink">
+          <img
+            src={asset(reel.poster)}
+            alt={title}
+            loading="lazy"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+
+          {/* Top & bottom legibility scrim */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent via-45% to-black/80"
+          />
+
+          {/* Top Reels indicator */}
+          <div className="absolute top-7 left-3 z-10 inline-flex items-center gap-1 rounded-full bg-black/45 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
+            <InstagramIcon className="size-2.5" />
+            <span>Reels</span>
+          </div>
+
+          {/* Center play button */}
+          <div className="absolute inset-0 z-10 flex items-center justify-center">
+            <span className="grid size-12 place-items-center rounded-full bg-black/45 text-white ring-1 ring-white/45 backdrop-blur-sm transition-all duration-300 group-hover:scale-110 group-hover:bg-brand group-hover:ring-brand">
+              <PlayIcon className="ml-0.5 size-5 fill-current" />
+            </span>
+          </div>
+
+          {/* Bottom Reel metadata */}
+          <div className="absolute inset-x-3 bottom-3 z-10 text-left text-white">
+            <p className="truncate text-[11.5px] font-bold tracking-tight">{reel.handle}</p>
+            <p className="mt-0.5 line-clamp-2 text-[10.5px] leading-snug text-white/85">{reel.caption}</p>
+          </div>
+        </div>
+      </div>
+    </a>
+  )
+}
 
 function CampaignCard({
   item,
@@ -18,61 +85,68 @@ function CampaignCard({
   onZoom: (img: string, title: string) => void
 }) {
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
-  const hasMedia = Boolean(item.video || images.length > 0)
+  const hasMedia = Boolean(item.reel || item.video || images.length > 0)
   const plainTitle = item.title.replace(/\n/g, " ")
 
   return (
     <article
       className={cn(
         "flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white",
-        wide && hasMedia && "lg:grid lg:grid-cols-[0.95fr_1.05fr]",
+        wide && hasMedia && "lg:grid lg:grid-cols-[0.82fr_1.18fr]",
       )}
     >
       {/* Media block (if present) */}
       {hasMedia && (
         <div
           className={cn(
-            "relative flex flex-col gap-2.5 bg-panel p-3",
-            wide ? "justify-center border-b border-line lg:border-r lg:border-b-0 lg:p-5" : "border-b border-line",
+            "relative flex flex-col gap-2.5 bg-panel",
+            item.reel ? "items-center justify-center px-5 py-6" : "p-3",
+            wide
+              ? "justify-center border-b border-line lg:border-r lg:border-b-0 lg:p-6"
+              : "border-b border-line",
           )}
         >
-          <div className={cn("grid gap-2.5", item.video && images.length > 0 && "grid-cols-2")}>
-            {item.video && (
-              <video
-                src={asset(item.video.src)}
-                poster={item.video.poster ? asset(item.video.poster) : undefined}
-                controls
-                playsInline
-                preload="metadata"
-                className={cn(
-                  "w-full rounded-xl border border-line bg-ink object-cover",
-                  wide ? "max-h-[340px]" : "aspect-[4/3]",
-                )}
-              />
-            )}
-            {images.map((img) => (
-              <button
-                key={img}
-                type="button"
-                onClick={() => onZoom(img, plainTitle)}
-                aria-label={`${plainTitle} — expand image`}
-                className="group relative overflow-hidden rounded-xl border border-line bg-white text-left"
-              >
-                <img
-                  src={asset(img)}
-                  alt={plainTitle}
-                  loading="lazy"
+          {item.reel ? (
+            <PhoneReelMockup reel={item.reel} wide={wide} title={plainTitle} />
+          ) : (
+            <div className={cn("grid gap-2.5", item.video && images.length > 0 && "grid-cols-2")}>
+              {item.video && (
+                <video
+                  src={asset(item.video.src)}
+                  poster={item.video.poster ? asset(item.video.poster) : undefined}
+                  controls
+                  playsInline
+                  preload="metadata"
                   className={cn(
-                    "w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]",
-                    wide && !item.video ? "max-h-[320px]" : "aspect-[16/10]",
+                    "w-full rounded-xl border border-line bg-ink object-cover",
+                    wide ? "max-h-[340px]" : "aspect-[4/3]",
                   )}
                 />
-                <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
-                  <ExpandIcon className="size-3" />
-                </span>
-              </button>
-            ))}
-          </div>
+              )}
+              {images.map((img) => (
+                <button
+                  key={img}
+                  type="button"
+                  onClick={() => onZoom(img, plainTitle)}
+                  aria-label={`${plainTitle} — expand image`}
+                  className="group relative overflow-hidden rounded-xl border border-line bg-white text-left"
+                >
+                  <img
+                    src={asset(img)}
+                    alt={plainTitle}
+                    loading="lazy"
+                    className={cn(
+                      "w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]",
+                      wide && !item.video ? "max-h-[320px]" : "aspect-[16/10]",
+                    )}
+                  />
+                  <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
+                    <ExpandIcon className="size-3" />
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       )}
 
