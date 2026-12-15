@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+
+/* ------------------------------------------------------------------
+ * Vicky Kim — design tokens
+ * White paper · charcoal ink · signal red
+ * ------------------------------------------------------------------ */
+
+@theme inline {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-display: "Archivo Variable", "Pretendard Variable", Pretendard, system-ui, sans-serif;
+  --font-heading: var(--font-display);
+
+  /* brand */
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-body: var(--body);
+  --color-subtle: var(--subtle);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-tint: var(--brand-tint);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-paper: var(--paper);
+
+  /* shadcn semantic */
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+
+}
+
+:root {
+  --paper: #ffffff;
+  --ink: #232529;        /* charcoal */
+  --ink-soft: #2e3136;
+  --body: #43464d;
+  --subtle: #6b6f78;
+  --brand: #d7191f;      /* signal red — AA on white */
+  --brand-dark: #b0121a;
+  --brand-tint: #fdeced;
+  --panel: #f4f4f5;
+  --line: #e3e4e8;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #ffffff;
+  --secondary: var(--panel);
+  --secondary-foreground: var(--ink);
+  --muted: var(--panel);
+  --muted-foreground: var(--subtle);
+  --accent: var(--panel);
+  --accent-foreground: var(--ink);
+  --destructive: var(--brand);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--brand);
+  --radius: 0.625rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    overflow-x: hidden;
+    font-feature-settings: "ss01", "ss02";
+  }
+  ::selection {
+    background: var(--brand);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+  }
+  /* Korean reads better with keep-all line breaking */
+  :lang(ko) {
+    word-break: keep-all;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1160px] px-5 sm:px-8;
+  }
+  .display {
+    font-family: var(--font-display);
+    font-stretch: 112%;
+    font-variation-settings: "wdth" 112;
+  }
+  .display-wide {
+    font-family: var(--font-display);
+    font-stretch: 125%;
+    font-variation-settings: "wdth" 125;
+  }
+  .eyebrow {
+    @apply text-[11px] font-bold tracking-[0.2em] uppercase;
+  }
+  :lang(ko) .eyebrow {
+    @apply tracking-[0.08em];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
+  }
+}
+
+/* Print = a clean one-page-ish résumé */
+@media print {
+  @page { margin: 14mm; }
+  .no-print { display: none !important; }
+  body { font-size: 11pt; }
+  section { padding-top: 12px !important; padding-bottom: 12px !important; break-inside: avoid-page; }
+  a { text-decoration: none !important; }
+}

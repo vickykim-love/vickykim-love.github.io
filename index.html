@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Vicky Kim, Brand & Performance Marketer</title>
+    <meta
+      name="description"
+      content="Vicky (Chae Young) Kim is a Senior Marketing Executive at AirAsia, based in Sydney. Brand marketing, media planning and performance campaigns across AirAsia, Spotify KR, Cafe24 and LG H&H."
+    />
+    <meta name="theme-color" content="#232529" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Vicky Kim — Brand & Performance Marketer" />
+    <meta
+      property="og:description"
+      content="Senior Marketing Executive at AirAsia, based in Sydney. Brand marketing, media mix planning and performance campaigns in English and Korean."
+    />
+    <!-- og:image / og:url / canonical are injected at build time (see vite.config.ts) -->
+    <meta property="og:locale" content="en_AU" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vicky Kim",
+        "alternateName": "Chae Young Kim",
+        "jobTitle": "Senior Marketing Executive",
+        "worksFor": { "@type": "Organization", "name": "AirAsia" },
+        "sameAs": ["https://www.linkedin.com/in/victoria-cy-kim/"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Sydney", "addressCountry": "AU" },
+        "knowsLanguage": ["en", "ko"],
+        "knowsAbout": ["Brand marketing", "Performance marketing", "Media planning", "Meta Ads", "Naver Search Ads", "SEO"]
+      }
+    </script>
+
+    <!-- Apply saved language before paint to avoid a flash of the wrong <html lang> -->
+    <script>
+      try {
+        var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("vk-lang")
+        if (l === "ko") document.documentElement.lang = "ko"
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Vicky Kim — Brand & Performance Marketer, Sydney. Please enable JavaScript to view this portfolio.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
