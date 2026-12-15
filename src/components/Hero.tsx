@@ -1,4 +1,5 @@
 import { ArrowUpRightIcon, MailIcon, MapPinIcon } from "lucide-react"
+import { CountUp } from "@/components/CountUp"
 import { Button } from "@/components/ui/button"
 import { LinkedInIcon } from "@/components/primitives"
 import { asset, site } from "@/content/site"
@@ -60,7 +61,19 @@ function Dashboard() {
       <p className="text-sm font-bold text-ink">{d.title}</p>
       <p className="text-xs text-subtle">{d.revenue}</p>
       <div className="flex items-baseline gap-2">
-        <span className="display mt-2 text-3xl font-black text-ink">{d.revenueValue}</span>
+        <span className="display mt-2 text-3xl font-black text-ink tabular-nums">
+          {(() => {
+            const m = d.revenueValue.match(/^([^0-9]*)([0-9]+(?:\.[0-9]+)?)(.*)$/)
+            if (!m) return d.revenueValue
+            return (
+              <>
+                {m[1]}
+                <CountUp to={Number(m[2])} decimals={(m[2].split(".")[1] ?? "").length} duration={1.4} />
+                {m[3]}
+              </>
+            )
+          })()}
+        </span>
         <span className="inline-flex items-center text-xs font-bold text-brand">
           <ArrowUpRightIcon className="size-3.5" />
           {d.revenueDelta}
