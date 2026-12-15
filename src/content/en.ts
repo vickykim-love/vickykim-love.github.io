@@ -78,7 +78,7 @@ export const en: Content = {
       {
         title: "KOL & on-ground activations",
         metric: "44 KOLs · 120K+ visitors",
-        body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, 779K+ best-case Reel) alongside Starfield, GO OUT and Thai Festival (+105% DMK weekly sales).",
+        body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, Best Case out of **1,000+ across 8 countries**) alongside Starfield, GO OUT and Thai Festival (+105% DMK weekly sales).",
       },
       {
         title: "Product & UX localisation",
@@ -198,14 +198,14 @@ export const en: Content = {
             title: "Annual AirAsia Travel Squad (AATS) Programme",
             summary: "Led Korea's annual AirAsia Travel Squad (AATS) across 7 international creator trips, 90 recruits and 44 influencers with 100% on-time delivery.",
             metrics: [
-              { value: "779K+", label: "Best case (@jae9un.jpg)" },
+              { value: "779K+", label: "Best case · 1,000+ across 8 countries" },
               { value: "44 KOLs", label: "7 trips · 90 recruits" },
               { value: "100%", label: "On-time delivery" },
             ],
             highlights: [
               "Served as Korea's annual **AirAsia Travel Squad (AATS)** lead, owning influencer recruitment, trip itineraries, creative briefs and publishing schedules.",
               "Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
-              "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Co-produced a creator Reel highlighting AirAsia's Iloilo Fly-Thru route that reached **779K+ views**.",
+              "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
             ],
             cover: "work/airasia-iloilo-reel.jpg",
             links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Best Case Reel (@jae9un.jpg)" }],
