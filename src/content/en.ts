@@ -153,8 +153,9 @@ export const en: Content = {
         location: "Marketing (Korea) · Hybrid",
         current: true,
         bullets: [
-          "Promoted to Senior Marketing Executive after leading Korea tactical campaigns, KOL activations, ancillary growth and brand events.",
-          "Own end-to-end campaign planning across Airline, MOVE app, OTA (Trip.com) and local agency partners.",
+          "Promoted to Senior Marketing Executive after two years driving Korea market growth across tactical sales (**82 campaigns**), KOL activations (**44 influencers**), ancillary (**+640% YoY**) and brand events (**5.1M+ views**).",
+          "Lead end-to-end Korea campaign planning and budget governance across Airline, MOVE app, OTA (Trip.com) and local agency partners.",
+          "Own marketing invoice and budget operations with Airline and MOVE PICs using a dedicated annual marketing tracker and monthly summary deck to eliminate agency billing errors.",
         ],
       },
       {
@@ -163,9 +164,11 @@ export const en: Content = {
         org: "AirAsia",
         location: "Seoul, South Korea · Hybrid",
         bullets: [
-          "Delivered **82 tactical campaigns** (38 in 2024, 44 in 2025) on schedule; lifted POS Korea traffic **+47.8% YoY** (2.61M to 3.86M) and flown revenue **+23% YoY**.",
-          "Led **GO OUT** (**5.1M+ views**, +94% WoW MOVE downloads), **Starfield** (**120K+ visitors**), **Thai Festival** (+105% DMK weekly sales) and annual **AATS KOL** trips (**44 influencers**, 100% on-time delivery).",
-          "Drove **+640% YoY** ancillary revenue growth through Korean UX localisation and weekly pushes; cut agency creation fees from **5% to 0%** and trained the MOVE team on Korean paid media.",
+          "**Tactical & Route Growth:** Delivered **82 tactical campaigns** (38 in 2024, 44 in 2025) with zero delays; lifted POS Korea traffic **+47.8% YoY** (2.61M to 3.86M), flown revenue **+23% YoY**, direct-route contribution **43% → 50% (+7pt)**, and 2025 routes **ICN–BKI (+163%)**, **HKT–ICN (+66%)** and **ICN–SYD (+63%)**.",
+          "**KOL & Social Leadership:** Served as annual AATS lead managing **7 trips, 90 recruits and 44 influencers** with **100% on-time delivery** and a **779K+ view** viral peak; grew AirAsia Korea Instagram **+14.3%** (11.9K to 13.6K).",
+          "**Brand Activations:** Executed **GO OUT** (**5.1M+ viral views**, **+94% WoW** MOVE downloads), **Starfield** (**120K+ visitors**, +2,742 QR scans, +1,097 Kakao followers) and **Thai Festival** (**+105%** DMK weekly sales).",
+          "**Ancillary, CRM & Spend Efficiency:** Drove **+477% YoY** ancillary bookings and **+640% YoY** ancillary revenue via Korean UX localisation and weekly pushes; scaled owned CRM (**106% eDM**, **121% push**) and negotiated agency creation fees from **5% down to 0%**.",
+          "**Invoice & Process Operations:** Managed multi-channel ad invoicing and payment timelines with internal finance, built a weekly POS Korea sales tracker and annual campaign sheet, and trained the MOVE team on Naver SEM, Toss and Moloco.",
         ],
       },
       {
@@ -174,8 +177,8 @@ export const en: Content = {
         org: "UM Worldwide",
         location: "Seoul, South Korea · Hybrid",
         bullets: [
-          "Main client: **Spotify KR**. Owned media mix planning, performance campaign execution and budget management.",
-          "Optimised marketing channels using performance analysis and managed advertising channel invoicing for accurate financial tracking.",
+          "Main client: **Spotify KR**. Owned media mix planning, performance campaign execution and budget pacing across Google, Apple Search Ads, Naver, Moloco and social channels.",
+          "Managed end-to-end advertising channel invoicing, BAU vs. incremental spend separation and quarterly close tracking to keep agency billing accurate.",
         ],
       },
       {
@@ -184,9 +187,9 @@ export const en: Content = {
         org: "Cafe24",
         location: "Seoul, South Korea · Hybrid",
         bullets: [
-          "Built advertising strategies from e-commerce mall data and executed Meta and Naver Search Ads campaigns.",
-          "Launched Meta Reels conversion campaigns that delivered the client's highest monthly revenue on record (**+479% ROAS**).",
-          "Optimised Naver SA via ad-copy A/B testing, core keyword analysis and CPC bidding: cut average CPC by **56%** and lifted ROAS to **190%** (up from 40–60%).",
+          "Built advertising strategies from e-commerce mall data across fashion, beauty, furniture and luxury clients (Meta & Naver Search Ads).",
+          "Launched Meta retargeting and Reels conversion campaigns for a fashion brand (80% contribution), lifting ad-driven GMV **+71.4%** and delivering record monthly revenue (**+479% ROAS**).",
+          "Overhauled Naver SA for a high-involvement furniture brand via copy A/B tests and price-tier CPC bidding: cut average CPC by **56%** and lifted ROAS from 40–60% to **190%**.",
         ],
       },
       {
@@ -195,8 +198,8 @@ export const en: Content = {
         org: "THE SMC GROUP",
         location: "Seoul, South Korea",
         bullets: [
-          "Client: **LG Household & Health Care (Veilment Body Wash)**. Planned monthly Brand Special Week (Veilment Day) concepts, online ads and Trial Deal campaigns.",
-          "Delivered peak operating profit on the 3rd Brand Day event (**30%** from Facebook ads) and increased homepage sign-ups by **431%** via the Trial Deal campaign.",
+          "Client: **LG Household & Health Care (Veilment Body Wash)**. Owned 100% of Facebook creative planning for a 200ml Kakao sign-up Trial Deal, lifting first-purchase sign-ups **+431%**, **Kakao Plus Friends +364%** and driving **17.8%** of official mall sales.",
+          "Built male-targeted TPO Facebook campaigns for Binghasu cooling body wash, hitting May's highest daily sales (**30%+** monthly sales from FB, **~330% ROAS** on gym content).",
         ],
       },
     ],
