@@ -324,6 +324,29 @@ export const ko: Content = {
             tags: ["소재 기획", "카피라이팅", "카카오 CRM"],
           },
           {
+            id: "vickyful-instagram",
+            brand: "직접 운영 채널 · @vickyful_",
+            period: "운영 중",
+            title: "여행 꿀팁 크리에이터 계정 (@vickyful_)",
+            summary: "저장·공유를 유도하는 숏폼 훅과 오가닉 확산 구조를 직접 실험·검증하기 위해 운영하는 여행 크리에이터 계정입니다.",
+            metrics: [
+              { value: "217.6만", label: "1위 릴스 조회수" },
+              { value: "195.3만", label: "2위 · 좋아요 1.2만+" },
+              { value: "90.4만", label: "3위 릴스 조회수" },
+            ],
+            highlights: [
+              "게시물 **26개**만으로 **팔로워 3,963명**을 확보하며 저장·공유 중심 여행 꿀팁 릴스를 히트시켰습니다 (위탁수하물 **217.6만**, 호텔 환불 대처 **195.3만**, 출입국 도장 앱 **73만 · 댓글 2,591개**).",
+              "직접 체득한 숏폼 훅, 댓글 참여 유도, 오가닉 확산 인사이트를 브랜드 SNS 캠페인에 바로 적용합니다.",
+            ],
+            cover: "work/vickyful-reel.jpg",
+            links: [
+              { href: "https://www.instagram.com/vickyful_/", label: "@vickyful_ 계정" },
+              { href: "https://www.instagram.com/reel/C-KSeUUSTvI/", label: "217.6만 릴스" },
+              { href: "https://www.instagram.com/reel/C7RbaS-y4E0/", label: "195.3만 릴스" },
+            ],
+            tags: ["직접 운영", "숏폼 릴스", "오가닉 확산"],
+          },
+          {
             id: "airasia-instagram",
             brand: "AirAsia Korea",
             period: "2024",

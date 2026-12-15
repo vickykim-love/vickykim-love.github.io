@@ -324,6 +324,29 @@ export const en: Content = {
             tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
           },
           {
+            id: "vickyful-instagram",
+            brand: "Owned Channel · @vickyful_",
+            period: "Ongoing",
+            title: "Travel Creator Channel (@vickyful_)",
+            summary: "Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
+            metrics: [
+              { value: "2.17M+", label: "Top Reel views" },
+              { value: "1.95M+", label: "#2 Reel · 12K+ likes" },
+              { value: "904K+", label: "#3 Reel views" },
+            ],
+            highlights: [
+              "Grew to **3,963 followers** in just **26 posts** with save- and share-first travel utility hooks (checked-luggage tracker **2.17M+**, hotel refund guide **1.95M+**, passport stamp app **730K+ / 2,591 comments**).",
+              "Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
+            ],
+            cover: "work/vickyful-reel.jpg",
+            links: [
+              { href: "https://www.instagram.com/vickyful_/", label: "@vickyful_ Profile" },
+              { href: "https://www.instagram.com/reel/C-KSeUUSTvI/", label: "2.17M Reel" },
+              { href: "https://www.instagram.com/reel/C7RbaS-y4E0/", label: "1.95M Reel" },
+            ],
+            tags: ["Owned Channel", "Short-form", "Organic Growth"],
+          },
+          {
             id: "airasia-instagram",
             brand: "AirAsia Korea",
             period: "2024",
