@@ -70,10 +70,10 @@ export default function App() {
       <main id="main">
         <Hero />
         <Stats />
-        <About />
         <CurrentRole />
-        <Experience />
         <Work />
+        <About />
+        <Experience />
         <Skills />
         <Contact />
       </main>

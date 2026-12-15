@@ -5,7 +5,7 @@ export function About() {
   const { t } = useLang()
   const a = t.about
   return (
-    <section id="about" aria-labelledby="about-title" className="py-20 sm:py-28">
+    <section id="about" aria-labelledby="about-title" className="bg-panel py-20 sm:py-28">
       <div className="wrap">
         <SectionHeading label={a.label} id="about-title" />
         <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">

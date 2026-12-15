@@ -13,6 +13,7 @@ export interface Stat {
 
 export interface Highlight {
   title: string
+  metric?: string
   body: RichText
 }
 

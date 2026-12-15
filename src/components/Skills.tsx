@@ -6,7 +6,7 @@ export function Skills() {
   const { t } = useLang()
   const s = t.skills
   return (
-    <section id="skills" aria-labelledby="skills-title" className="py-20 sm:py-28">
+    <section id="skills" aria-labelledby="skills-title" className="bg-panel py-20 sm:py-28">
       <div className="wrap">
         <SectionHeading label={s.label} id="skills-title" />
 

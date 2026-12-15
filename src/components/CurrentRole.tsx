@@ -14,11 +14,19 @@ export function CurrentRole() {
           {/* LEFT: role highlights */}
           <div className="order-2 lg:order-1">
             <h3 className="mb-5 text-sm font-bold text-ink">{r.highlightsLabel}</h3>
-            <ul className="grid gap-3">
+            <ul className="grid gap-3.5">
               {r.highlights.map((h) => (
                 <li key={h.title} className="rounded-xl border border-line border-l-4 border-l-brand bg-white px-5 py-4">
-                  <p className="text-[15px] leading-relaxed text-body">
-                    <b className="font-bold text-ink">{h.title}:</b> <RichText text={h.body} strongClassName="font-semibold text-ink" />
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h4 className="text-[15.5px] font-bold text-ink">{h.title}</h4>
+                    {h.metric && (
+                      <span className="rounded-full bg-brand-tint px-2.5 py-0.5 text-xs font-bold text-brand tabular-nums">
+                        {h.metric}
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1.5 text-[14.5px] leading-relaxed text-body">
+                    <RichText text={h.body} strongClassName="font-semibold text-ink" />
                   </p>
                 </li>
               ))}

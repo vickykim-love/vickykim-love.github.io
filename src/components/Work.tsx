@@ -119,7 +119,7 @@ export function Work() {
   const open = w.items.find((i) => i.id === openId) ?? null
 
   return (
-    <section id="work" aria-labelledby="work-title" className="bg-panel py-20 sm:py-28">
+    <section id="work" aria-labelledby="work-title" className="bg-white py-20 sm:py-28">
       <div className="wrap">
         <SectionHeading label={w.label} id="work-title" />
         <div className="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">

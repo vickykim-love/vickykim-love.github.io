@@ -1,2 +1,2 @@
-export const SECTION_IDS = ["about", "role", "experience", "work", "skills", "contact"] as const
+export const SECTION_IDS = ["role", "work", "about", "experience", "skills", "contact"] as const
 export type SectionId = (typeof SECTION_IDS)[number]
