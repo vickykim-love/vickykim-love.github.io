@@ -66,7 +66,7 @@ export const ko: Content = {
     ],
     factsLabel: "한눈에 보기",
     facts: [
-      { label: "거주지", value: "호주 시드니 (Haymarket)" },
+      { label: "거주지", value: "호주 시드니 (Pyrmont)" },
       { label: "현재 역할", value: "AirAsia 시니어 마케팅 이그제큐티브" },
       { label: "언어", value: "한국어 (모국어), 영어 (비즈니스)" },
       { label: "자격증", value: "검색광고마케터 1급(국가공인), Google Ads, GAIQ" },

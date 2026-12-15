@@ -66,7 +66,7 @@ export const en: Content = {
     ],
     factsLabel: "At a glance",
     facts: [
-      { label: "Based in", value: "Haymarket, Sydney, Australia" },
+      { label: "Based in", value: "Pyrmont, Sydney, Australia" },
       { label: "Current role", value: "Senior Marketing Executive, AirAsia" },
       { label: "Languages", value: "Korean (Native), English (Professional)" },
       { label: "Credentials", value: "Accredited Search Ads Marketer (Grade 1), Google Ads, GAIQ" },

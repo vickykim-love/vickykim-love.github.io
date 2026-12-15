@@ -1,5 +1,5 @@
 import { ArrowUpRightIcon, MailIcon, MapPinIcon } from "lucide-react"
-import { CountUp } from "@/components/CountUp"
+import CountUp from "@/components/CountUp"
 import { Button } from "@/components/ui/button"
 import { LinkedInIcon } from "@/components/primitives"
 import { asset, site } from "@/content/site"
@@ -68,7 +68,7 @@ function Dashboard() {
             return (
               <>
                 {m[1]}
-                <CountUp to={Number(m[2])} decimals={(m[2].split(".")[1] ?? "").length} duration={1.4} />
+                <CountUp to={Number(m[2])} decimals={(m[2].split(".")[1] ?? "").length} duration={1.4} easing="spring" trigger="load" />
                 {m[3]}
               </>
             )
