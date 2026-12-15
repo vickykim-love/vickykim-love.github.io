@@ -34,24 +34,27 @@ export interface ExperienceItem {
   current?: boolean
 }
 
-export interface CaseStudy {
+export interface CampaignItem {
   id: string
-  /** Optional screenshot in /public (e.g. "work/creative-engine.jpg"); falls back to abstract cover art. */
-  cover?: string
-  /** Optional campaign creative images displayed inside the case study modal. */
-  gallery?: string[]
-  /** Optional campaign video displayed inside the case study modal. */
-  video?: { src: string; poster?: string }
-  /** Optional external links (e.g. live Instagram Reel, campaign page) shown in the modal. */
-  links?: { href: string; label: string }[]
-  category: string
+  brand: string
+  period?: string
   title: string
   summary: string
-  metrics: string[]
-  challenge: string
-  approach: string[]
-  result: RichText
-  tags: string[]
+  metrics: { value: string; label: string }[]
+  highlights: RichText[]
+  cover?: string
+  gallery?: string[]
+  video?: { src: string; poster?: string }
+  links?: { href: string; label: string }[]
+  tags?: string[]
+}
+
+export interface WorkCategory {
+  id: string
+  label: string
+  headline: string
+  description: string
+  campaigns: CampaignItem[]
 }
 
 export interface Content {
@@ -112,11 +115,7 @@ export interface Content {
     label: string
     intro: string
     all: string
-    viewCase: string
-    challengeLabel: string
-    approachLabel: string
-    resultLabel: string
-    items: CaseStudy[]
+    categories: WorkCategory[]
   }
   skills: {
     label: string
