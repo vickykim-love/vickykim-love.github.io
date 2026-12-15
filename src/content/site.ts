@@ -8,7 +8,7 @@ export const site = {
   /** Put a PDF in /public (e.g. public/resume.pdf) and set "resume.pdf". Empty = print-to-PDF fallback. */
   resumeFile: "",
   /** Put a portrait in /public (e.g. public/vicky.jpg) and set "vicky.jpg". Empty = monogram placeholder. */
-  photoFile: "",
+  photoFile: "vicky.jpg",
 } as const
 
 export const asset = (file: string) => `${import.meta.env.BASE_URL}${file}`

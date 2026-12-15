@@ -118,7 +118,7 @@ function Portrait() {
       <div aria-hidden className="absolute inset-0 translate-x-4 translate-y-4 rounded-[28px] border-2 border-ink" />
       <div className="relative h-full overflow-hidden rounded-[28px] bg-ink">
         {site.photoFile ? (
-          <img src={asset(site.photoFile)} alt={t.hero.photoAlt} className="h-full w-full object-cover" />
+          <img src={asset(site.photoFile)} alt={t.hero.photoAlt} className="h-full w-full object-cover object-top" />
         ) : (
           <div role="img" aria-label={t.hero.photoAlt} className="flex h-full flex-col p-7 text-white">
             <div className="mt-4 flex flex-col items-end">
