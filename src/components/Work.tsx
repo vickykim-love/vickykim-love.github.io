@@ -91,14 +91,27 @@ function CampaignCard({
             "mt-5 grid gap-2.5",
             item.metrics.length === 1
               ? "grid-cols-1"
-              : item.metrics.length === 2
-                ? "grid-cols-2"
-                : "grid-cols-2 sm:grid-cols-3",
+              : wide && item.metrics.length === 3
+                ? "grid-cols-2 sm:grid-cols-3"
+                : "grid-cols-2",
           )}
         >
-          {item.metrics.map((m) => (
-            <div key={m.label} className="rounded-xl border border-line bg-panel/70 px-3.5 py-3">
-              <dd className="display text-xl leading-none font-black text-brand tabular-nums sm:text-2xl">{m.value}</dd>
+          {item.metrics.map((m, idx) => (
+            <div
+              key={m.label}
+              className={cn(
+                "min-w-0 rounded-xl border border-line bg-panel/70 px-3.5 py-3",
+                !wide && item.metrics.length === 3 && idx === 0 && "col-span-2",
+              )}
+            >
+              <dd
+                className={cn(
+                  "display leading-none font-black text-brand tabular-nums",
+                  !wide && item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
+                )}
+              >
+                {m.value}
+              </dd>
               <dt className="mt-1.5 text-[11.5px] leading-snug font-medium text-body">{m.label}</dt>
             </div>
           ))}
