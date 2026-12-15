@@ -69,7 +69,7 @@ export const en: Content = {
       { label: "Based in", value: "Haymarket, Sydney, Australia" },
       { label: "Current role", value: "Senior Marketing Executive, AirAsia" },
       { label: "Languages", value: "Korean (Native), English (Professional)" },
-      { label: "Credentials", value: "Search Ad Marketer (KAIT), Google Ads, GAIQ" },
+      { label: "Credentials", value: "Accredited Search Ads Marketer (Grade 1), Google Ads, GAIQ" },
       { label: "Brands", value: "AirAsia, Spotify KR, LG H&H Veilment" },
     ],
   },
@@ -369,12 +369,11 @@ export const en: Content = {
         detail: "Guam",
       },
     ],
-    certsLabel: "Certifications & scores",
+    certsLabel: "Certifications",
     certs: [
-      "Search Advertisement Marketer Grade 1 (KAIT · 검색광고마케터 1급)",
+      "Nationally Accredited Search Ads Marketer, Grade 1 (KAIT, Korea)",
       "Google Ads Display Certification",
       "Google Analytics Individual Qualification (GAIQ)",
-      "TOEIC 870 · OPIc IH",
     ],
     languagesLabel: "Languages",
     languages: [

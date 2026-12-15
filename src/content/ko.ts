@@ -69,7 +69,7 @@ export const ko: Content = {
       { label: "거주지", value: "호주 시드니 (Haymarket)" },
       { label: "현재 역할", value: "AirAsia 시니어 마케팅 이그제큐티브" },
       { label: "언어", value: "한국어 (모국어), 영어 (비즈니스)" },
-      { label: "자격증", value: "검색광고마케터(KAIT), Google Ads, GAIQ" },
+      { label: "자격증", value: "검색광고마케터 1급(국가공인), Google Ads, GAIQ" },
       { label: "주요 브랜드", value: "AirAsia, Spotify KR, LG생활건강 벨먼" },
     ],
   },
@@ -369,12 +369,11 @@ export const ko: Content = {
         detail: "괌",
       },
     ],
-    certsLabel: "자격증 & 어학",
+    certsLabel: "자격증",
     certs: [
-      "검색광고마케터 1급 (KAIT)",
+      "검색광고마케터 1급 (국가공인, KAIT)",
       "Google Ads 디스플레이 인증",
       "Google Analytics 개인 자격 (GAIQ)",
-      "TOEIC 870 · OPIc IH",
     ],
     languagesLabel: "언어",
     languages: [
