@@ -127,6 +127,12 @@ export const en: Content = {
     items: [
       {
         id: "airasia-brand-events",
+        cover: "work/airasia-goout.jpg",
+        video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
+        links: [
+          { href: "https://newsroom.airasia.com/news/2025/3/20/-2025-", label: "AirAsia Newsroom" },
+          { href: "https://www.mk.co.kr/news/culture/11269687", label: "Maeil Business Newspaper" },
+        ],
         category: "Brand & Events",
         title: "AirAsia GO OUT, Starfield & Thai Festival",
         summary: "Turned viral video and large-scale offline foot traffic into MOVE app installs, Kakao followers and route bookings.",

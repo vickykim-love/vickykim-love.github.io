@@ -83,7 +83,7 @@ function CaseCard({ item, index, onOpen, cta }: { item: CaseStudy; index: number
               src={asset(item.cover)}
               alt=""
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
             />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/45 to-ink/20" />
           </>
@@ -189,14 +189,24 @@ export function Work() {
                 </div>
               </div>
               <div className="grid gap-7 px-6 py-7 sm:px-8 sm:py-8">
-                {(open.gallery?.length || open.cover) && (
-                  <div className="grid gap-3">
-                    {(open.gallery?.length ? open.gallery : [open.cover!]).map((img) => (
+                {(open.video || open.gallery?.length || open.cover) && (
+                  <div className={cn("grid gap-3", open.video && (open.gallery?.length || open.cover) && "sm:grid-cols-2")}>
+                    {open.video && (
+                      <video
+                        src={asset(open.video.src)}
+                        poster={open.video.poster ? asset(open.video.poster) : undefined}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        className="max-h-[420px] w-full rounded-xl border border-line bg-ink object-cover"
+                      />
+                    )}
+                    {(open.gallery?.length ? open.gallery : open.cover ? [open.cover] : []).map((img) => (
                       <img
                         key={img}
                         src={asset(img)}
                         alt={open.title}
-                        className="max-h-[420px] w-full rounded-xl border border-line object-cover"
+                        className="max-h-[420px] w-full rounded-xl border border-line object-cover object-top"
                       />
                     ))}
                   </div>

@@ -127,6 +127,12 @@ export const ko: Content = {
     items: [
       {
         id: "airasia-brand-events",
+        cover: "work/airasia-goout.jpg",
+        video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
+        links: [
+          { href: "https://newsroom.airasia.com/news/2025/3/20/-2025-", label: "에어아시아 뉴스룸 기사" },
+          { href: "https://www.mk.co.kr/news/culture/11269687", label: "매일경제 보도 기사" },
+        ],
         category: "브랜드 & 이벤트",
         title: "AirAsia GO OUT · 스타필드 · 타이 페스티벌",
         summary: "바이럴 콘텐츠와 대형 오프라인 이벤트를 MOVE 앱 다운로드, 카카오 팔로워, 노선 매출로 연결했습니다.",
