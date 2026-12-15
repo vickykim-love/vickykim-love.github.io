@@ -25,7 +25,7 @@ export function CurrentRole() {
                       </span>
                     )}
                   </div>
-                  <p className="mt-1.5 text-[14.5px] leading-relaxed text-body">
+                  <p className="mt-1.5 text-[14.5px] leading-[1.65] text-body">
                     <RichText text={h.body} strongClassName="font-semibold text-ink" />
                   </p>
                 </li>
@@ -57,9 +57,9 @@ export function CurrentRole() {
         <ul className="grid gap-4 md:grid-cols-3">
           {r.brands.map((b) => (
             <li key={b.name} className="flex flex-col rounded-2xl border border-line bg-white p-6">
-              <h4 className="display text-xl font-black text-ink">{b.name}</h4>
+              <h4 className="text-lg font-extrabold tracking-[-0.02em] text-ink sm:text-xl">{b.name}</h4>
               <p className="mt-1 text-sm font-semibold text-brand">{b.tag}</p>
-              <p className="mt-3 flex-1 text-[15px] leading-relaxed text-body">{b.body}</p>
+              <p className="mt-3 flex-1 text-[15px] leading-[1.65] text-body">{b.body}</p>
               {b.href && (
                 <a
                   href={b.href}

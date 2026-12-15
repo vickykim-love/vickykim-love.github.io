@@ -28,14 +28,14 @@ export function Experience() {
                 </span>
               </span>
               <div className="md:pl-10">
-                <h3 className="display text-xl font-black text-ink sm:text-[22px]">{item.title}</h3>
+                <h3 className="text-xl font-extrabold tracking-[-0.02em] text-ink sm:text-[22px]">{item.title}</h3>
                 <p className="mt-1 text-sm font-semibold text-body">
                   {item.org} <span className="text-line">·</span> <span className="font-normal text-subtle">{item.location}</span>
                 </p>
                 <ul className="mt-4 space-y-2.5">
                   {item.bullets.map((b, j) => (
-                    <li key={j} className="flex gap-3 text-[15px] leading-relaxed text-body">
-                      <span aria-hidden className="mt-[9px] size-1.5 shrink-0 bg-brand" />
+                    <li key={j} className="flex gap-3 text-[15px] leading-[1.68] text-body">
+                      <span aria-hidden className="mt-[10px] size-1.5 shrink-0 bg-brand" />
                       <span>
                         <RichText text={b} />
                       </span>

@@ -58,8 +58,8 @@
   --paper: #ffffff;
   --ink: #232529;        /* charcoal */
   --ink-soft: #2e3136;
-  --body: #43464d;
-  --subtle: #6b6f78;
+  --body: #3a3d45;
+  --subtle: #5f636c;
   --brand: #d7191f;      /* signal red — AA on white */
   --brand-dark: #b0121a;
   --brand-tint: #fdeced;
@@ -102,6 +102,12 @@
     overflow-x: hidden;
     font-feature-settings: "ss01", "ss02";
   }
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+  p, li, dt, dd {
+    text-wrap: pretty;
+  }
   ::selection {
     background: var(--brand);
     color: #fff;
@@ -123,7 +129,7 @@
 
 @layer components {
   .wrap {
-    @apply mx-auto w-full max-w-[1160px] px-5 sm:px-8;
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
   }
   .display {
     font-family: var(--font-display);

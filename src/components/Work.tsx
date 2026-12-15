@@ -19,6 +19,7 @@ function CampaignCard({
 }) {
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
   const hasMedia = Boolean(item.video || images.length > 0)
+  const plainTitle = item.title.replace(/\n/g, " ")
 
   return (
     <article
@@ -53,13 +54,13 @@ function CampaignCard({
               <button
                 key={img}
                 type="button"
-                onClick={() => onZoom(img, item.title)}
-                aria-label={`${item.title} — expand image`}
+                onClick={() => onZoom(img, plainTitle)}
+                aria-label={`${plainTitle} — expand image`}
                 className="group relative overflow-hidden rounded-xl border border-line bg-white text-left"
               >
                 <img
                   src={asset(img)}
-                  alt={item.title}
+                  alt={plainTitle}
                   loading="lazy"
                   className={cn(
                     "w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]",
@@ -82,8 +83,10 @@ function CampaignCard({
           {item.period && <span className="text-subtle tabular-nums">{item.period}</span>}
         </div>
 
-        <h4 className="display mt-2 text-lg leading-snug font-black text-ink sm:text-xl">{item.title}</h4>
-        <p className="mt-2 text-[14.5px] leading-relaxed text-body">{item.summary}</p>
+        <h4 className="mt-2 whitespace-pre-line text-[18px] leading-[1.32] font-extrabold tracking-[-0.02em] text-ink sm:text-[19px]">
+          {item.title}
+        </h4>
+        <p className="mt-2.5 text-[14.5px] leading-[1.65] text-body">{item.summary}</p>
 
         {/* Visible outcome metrics — no click required */}
         <dl
@@ -106,22 +109,22 @@ function CampaignCard({
             >
               <dd
                 className={cn(
-                  "display leading-none font-black text-brand tabular-nums",
+                  "leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
                   !wide && item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
                 )}
               >
                 {m.value}
               </dd>
-              <dt className="mt-1.5 text-[11.5px] leading-snug font-medium text-body">{m.label}</dt>
+              <dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-body">{m.label}</dt>
             </div>
           ))}
         </dl>
 
         {/* Key execution highlights */}
-        <ul className="mt-5 flex-1 space-y-2">
+        <ul className="mt-5 flex-1 space-y-2.5">
           {item.highlights.map((h, i) => (
-            <li key={i} className="flex gap-2.5 text-[14px] leading-relaxed text-body">
-              <span aria-hidden className="mt-[8px] size-1.5 shrink-0 bg-brand" />
+            <li key={i} className="flex gap-2.5 text-[14px] leading-[1.65] text-body">
+              <span aria-hidden className="mt-[9px] size-1.5 shrink-0 bg-brand" />
               <span>
                 <RichText text={h} />
               </span>
@@ -214,12 +217,12 @@ export function Work() {
                 <div className="mb-6 flex flex-col gap-2 border-b border-line pb-4 sm:flex-row sm:items-end sm:justify-between">
                   <div>
                     <div className="flex items-center gap-3">
-                      <span className="display rounded-md bg-brand px-2.5 py-1 text-xs font-black text-white tabular-nums">
+                      <span className="rounded-md bg-brand px-2.5 py-1 text-xs font-extrabold tracking-wide text-white tabular-nums">
                         {catNumber}
                       </span>
-                      <h3 className="display text-xl font-black text-ink sm:text-2xl">{cat.headline}</h3>
+                      <h3 className="text-xl font-extrabold tracking-[-0.02em] text-ink sm:text-2xl">{cat.headline}</h3>
                     </div>
-                    <p className="mt-2 max-w-2xl text-[15px] text-body">{cat.description}</p>
+                    <p className="mt-2 max-w-2xl text-[15px] leading-[1.65] text-body">{cat.description}</p>
                   </div>
                 </div>
 

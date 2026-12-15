@@ -131,7 +131,7 @@ export const en: Content = {
             id: "airasia-goout",
             brand: "AirAsia",
             period: "Mar 2025",
-            title: "19th GO OUT CAMP Korea Brand Booth",
+            title: "19th GO OUT CAMP Korea\nBrand Booth",
             summary: "Outdoor festival booth at Mongsanpo Beach featuring destination photo zones, cabin crew activations and viral content.",
             metrics: [
               { value: "5.1M+", label: "Viral content views" },
@@ -154,7 +154,7 @@ export const en: Content = {
             id: "airasia-starfield",
             brand: "AirAsia",
             period: "Jul 2025",
-            title: "Starfield Offline Brand Pop-up",
+            title: "Starfield X AirAsia\nOffline Brand Pop-up",
             summary: "High-traffic shopping mall pop-up designed around QR-led MOVE app onboarding and Kakao Channel growth.",
             metrics: [
               { value: "120K+", label: "Total visitors" },
@@ -171,7 +171,7 @@ export const en: Content = {
             id: "airasia-thai-festival",
             brand: "AirAsia",
             period: "2024",
-            title: "Thai Festival & Sept Big Sale Booth",
+            title: "Thai Festival & Sept Big Sale\nOn-ground Booth",
             summary: "Cultural festival and seasonal sale on-ground activations built to drive membership sign-ups and Bangkok (DMK) bookings.",
             metrics: [
               { value: "+105%", label: "DMK weekly sales" },
@@ -223,7 +223,7 @@ export const en: Content = {
             id: "cafe24-meta-reels",
             brand: "Cafe24 · Fashion Client",
             period: "2022",
-            title: "Meta Retargeting & Reels Conversion Turnaround",
+            title: "Meta Retargeting & Reels\nConversion Turnaround",
             summary: "Launched Meta in-platform retargeting and Reels conversion ads (80% contribution) after the client declined external retargeting.",
             metrics: [
               { value: "+479%", label: "Meta ROAS lift" },
@@ -240,7 +240,7 @@ export const en: Content = {
             id: "cafe24-naver-sa",
             brand: "Cafe24 · Furniture Client",
             period: "2022",
-            title: "Naver Search Ads Keyword & CPC Restructuring",
+            title: "Naver Search Ads\nKeyword & CPC Restructuring",
             summary: "Turned a high-involvement furniture brand's low-efficiency Naver SA account into a profitable conversion channel.",
             metrics: [
               { value: "−56%", label: "Average CPC cut" },
@@ -257,7 +257,7 @@ export const en: Content = {
             id: "airasia-paid-media",
             brand: "AirAsia Korea",
             period: "2024–2025",
-            title: "Local Paid Media Expansion & Route Scaling",
+            title: "Local Paid Media Expansion\n& Route Scaling",
             summary: "Expanded Korea paid acquisition into Toss, Moloco, Apple Search Ads and Naver SEM while cutting agency fees to zero.",
             metrics: [
               { value: "+47.8%", label: "YoY traffic (3.86M)" },
@@ -308,7 +308,7 @@ export const en: Content = {
             id: "lghh-veilment",
             brand: "LG H&H · Veilment",
             period: "2021",
-            title: "Trial Deal Creatives & Binghasu Male TPO Campaign",
+            title: "Trial Deal Creatives &\nBinghasu Male TPO Campaign",
             summary: "Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
             metrics: [
               { value: "+431%", label: "First-purchase sign-ups" },
@@ -327,7 +327,7 @@ export const en: Content = {
             id: "vickyful-instagram",
             brand: "Owned Channel · @vickyful_",
             period: "Ongoing",
-            title: "Travel Creator Channel (@vickyful_)",
+            title: "Travel Creator Channel\n(@vickyful_)",
             summary: "Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
             metrics: [
               { value: "2.17M+", label: "Top Reel views" },
@@ -350,7 +350,7 @@ export const en: Content = {
             id: "airasia-instagram",
             brand: "AirAsia Korea",
             period: "2024",
-            title: "AirAsia Korea Official Instagram Operations",
+            title: "AirAsia Korea Official\nInstagram Operations",
             summary: "Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
             metrics: [
               { value: "+14.3%", label: "Follower growth" },

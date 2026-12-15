@@ -13,7 +13,7 @@ export function Skills() {
         <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-3">
           {s.groups.map((g) => (
             <div key={g.name} className="bg-white p-6 sm:p-8">
-              <h3 className="display text-lg font-black text-ink">{g.name}</h3>
+              <h3 className="text-[17px] font-extrabold tracking-[-0.015em] text-ink">{g.name}</h3>
               <ul className="mt-5 flex flex-wrap gap-2">
                 {g.items.map((item) => (
                   <li key={item} className="rounded-full border border-line px-3 py-1.5 text-[13px] font-medium text-body">
