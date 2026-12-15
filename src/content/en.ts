@@ -147,28 +147,17 @@ export const en: Content = {
     present: "Present",
     items: [
       {
-        period: "Feb 2026 – Present",
+        period: "Nov 2023 – Present",
         title: "Senior Marketing Executive",
         org: "AirAsia",
-        location: "Marketing (Korea) · Hybrid",
+        location: "Promoted from Marketing Executive (Feb 2026) · Marketing (Korea)",
         current: true,
         bullets: [
-          "Promoted to Senior Marketing Executive after two years driving Korea market growth across tactical sales (**82 campaigns**), KOL activations (**44 influencers**), ancillary (**+640% YoY**) and brand events (**5.1M+ views**).",
-          "Lead end-to-end Korea campaign planning and budget governance across Airline, MOVE app, OTA (Trip.com) and local agency partners.",
-          "Own marketing invoice and budget operations with Airline and MOVE PICs using a dedicated annual marketing tracker and monthly summary deck to eliminate agency billing errors.",
-        ],
-      },
-      {
-        period: "Nov 2023 – Jan 2026",
-        title: "Marketing Executive",
-        org: "AirAsia",
-        location: "Seoul, South Korea · Hybrid",
-        bullets: [
-          "**Tactical & Route Growth:** Delivered **82 tactical campaigns** (38 in 2024, 44 in 2025) with zero delays; lifted POS Korea traffic **+47.8% YoY** (2.61M to 3.86M), flown revenue **+23% YoY**, direct-route contribution **43% → 50% (+7pt)**, and 2025 routes **ICN–BKI (+163%)**, **HKT–ICN (+66%)** and **ICN–SYD (+63%)**.",
+          "**Tactical & Route Growth:** Delivered **82 tactical campaigns** (38 in 2024, 44 in 2025) with zero delays across Airline, MOVE app and Trip.com OTA; lifted POS Korea traffic **+47.8% YoY** (2.61M to 3.86M), flown revenue **+23% YoY**, direct-route contribution **43% → 50% (+7pt)**, and 2025 routes **ICN–BKI (+163%)**, **HKT–ICN (+66%)** and **ICN–SYD (+63%)**.",
           "**KOL & Social Leadership:** Served as annual AATS lead managing **7 trips, 90 recruits and 44 influencers** with **100% on-time delivery** and a **779K+ view** viral peak; grew AirAsia Korea Instagram **+14.3%** (11.9K to 13.6K).",
           "**Brand Activations:** Executed **GO OUT** (**5.1M+ viral views**, **+94% WoW** MOVE downloads), **Starfield** (**120K+ visitors**, +2,742 QR scans, +1,097 Kakao followers) and **Thai Festival** (**+105%** DMK weekly sales).",
           "**Ancillary, CRM & Spend Efficiency:** Drove **+477% YoY** ancillary bookings and **+640% YoY** ancillary revenue via Korean UX localisation and weekly pushes; scaled owned CRM (**106% eDM**, **121% push**) and negotiated agency creation fees from **5% down to 0%**.",
-          "**Invoice & Process Operations:** Managed multi-channel ad invoicing and payment timelines with internal finance, built a weekly POS Korea sales tracker and annual campaign sheet, and trained the MOVE team on Naver SEM, Toss and Moloco.",
+          "**Invoice, Budget & Enablement:** Own multi-channel ad invoicing and budget tracking with Airline, MOVE and finance teams using a dedicated annual tracker and monthly summary deck; trained the MOVE team on Naver SEM, Toss and Moloco.",
         ],
       },
       {
