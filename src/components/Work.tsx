@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react"
-import { ArrowRightIcon } from "lucide-react"
+import { ArrowRightIcon, ArrowUpRightIcon } from "lucide-react"
 import { RichText, SectionHeading } from "@/components/primitives"
 import { asset } from "@/content/site"
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
@@ -196,7 +196,7 @@ export function Work() {
                         key={img}
                         src={asset(img)}
                         alt={open.title}
-                        className="w-full rounded-xl border border-line object-cover"
+                        className="max-h-[420px] w-full rounded-xl border border-line object-cover"
                       />
                     ))}
                   </div>
@@ -222,6 +222,22 @@ export function Work() {
                     <RichText text={open.result} strongClassName="text-brand font-black" />
                   </p>
                 </div>
+                {open.links && open.links.length > 0 && (
+                  <div className="flex flex-wrap gap-2.5">
+                    {open.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
+                      >
+                        {l.label}
+                        <ArrowUpRightIcon className="size-4" />
+                      </a>
+                    ))}
+                  </div>
+                )}
                 <div className="flex flex-wrap gap-2">
                   {open.tags.map((tag) => (
                     <span key={tag} className="rounded-md bg-panel px-2.5 py-1 text-xs font-medium text-body">

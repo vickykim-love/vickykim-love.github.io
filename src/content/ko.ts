@@ -159,6 +159,8 @@ export const ko: Content = {
       },
       {
         id: "airasia-aats-kol",
+        cover: "work/airasia-iloilo-reel.jpg",
+        links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "인스타그램에서 일로일로 Fly-Thru 릴스 보기" }],
         category: "KOL & 소셜",
         title: "AirAsia 연간 AATS 인플루언서 프로그램",
         summary: "한국 시장 연간 KOL 투어의 모집, 일정 조율, 100% 정시 납품까지 전 과정을 총괄했습니다.",

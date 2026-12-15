@@ -40,6 +40,8 @@ export interface CaseStudy {
   cover?: string
   /** Optional campaign creative images displayed inside the case study modal. */
   gallery?: string[]
+  /** Optional external links (e.g. live Instagram Reel, campaign page) shown in the modal. */
+  links?: { href: string; label: string }[]
   category: string
   title: string
   summary: string

@@ -159,6 +159,8 @@ export const en: Content = {
       },
       {
         id: "airasia-aats-kol",
+        cover: "work/airasia-iloilo-reel.jpg",
+        links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Iloilo Fly-Thru Reel on Instagram" }],
         category: "KOL & Social",
         title: "AirAsia AATS influencer programme",
         summary: "Led Korea's annual KOL activation trips from recruitment and scheduling to 100% on-time content delivery.",
