@@ -32,6 +32,7 @@ export const en: Content = {
       "Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC, for AirAsia, Spotify KR, Cafe24 and LG H&H.",
     ctaEmail: "Email Vicky",
     ctaLinkedIn: "LinkedIn",
+    ctaInstagram: "Instagram",
     ctaResume: "Download resume",
     photoAlt: "Portrait of Vicky Kim",
     dashboard: {
@@ -509,7 +510,8 @@ export const en: Content = {
     headingAccent: "on marketing & growth.",
     body: "Based in Sydney and always happy to connect on brand marketing, media planning or performance growth across APAC and Korea. Reach out by email or LinkedIn.",
     emailCta: "Email Vicky",
-    linkedinCta: "Connect on LinkedIn",
+    linkedinCta: "LinkedIn",
+    instagramCta: "Instagram",
     resumeCta: "Resume (PDF)",
   },
   emailDialog: {
@@ -532,6 +534,7 @@ export const en: Content = {
     copyEmail: "Copy email address",
     emailMe: "Email Vicky",
     openLinkedIn: "Open LinkedIn",
+    openInstagram: "Open Instagram (@vickyful_)",
     printResume: "Download resume",
     backToTop: "Back to top",
   },

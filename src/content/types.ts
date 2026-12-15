@@ -79,6 +79,7 @@ export interface Content {
     specialties: string
     ctaEmail: string
     ctaLinkedIn: string
+    ctaInstagram: string
     ctaResume: string
     photoAlt: string
     dashboard: {
@@ -134,6 +135,7 @@ export interface Content {
     body: string
     emailCta: string
     linkedinCta: string
+    instagramCta: string
     resumeCta: string
   }
   emailDialog: {
@@ -156,6 +158,7 @@ export interface Content {
     copyEmail: string
     emailMe: string
     openLinkedIn: string
+    openInstagram: string
     printResume: string
     backToTop: string
   }

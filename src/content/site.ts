@@ -5,6 +5,7 @@ export const site = {
   name: "Vicky Kim",
   email: "biz.vickykim@gmail.com",
   linkedin: "https://www.linkedin.com/in/victoria-cy-kim/",
+  instagram: "https://www.instagram.com/vickyful_/",
   /** Put a PDF in /public (e.g. public/resume.pdf) and set "resume.pdf". Empty = print-to-PDF fallback. */
   resumeFile: "",
   /** Put a portrait in /public (e.g. public/vicky.jpg) and set "vicky.jpg". Empty = monogram placeholder. */

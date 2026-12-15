@@ -1,5 +1,5 @@
 import { ArrowUpIcon, DownloadIcon, MailIcon } from "lucide-react"
-import { LinkedInIcon } from "@/components/primitives"
+import { InstagramIcon, LinkedInIcon } from "@/components/primitives"
 import { Logo } from "@/components/Nav"
 import { Button } from "@/components/ui/button"
 import { site } from "@/content/site"
@@ -39,7 +39,7 @@ export function Contact() {
               </span>
               <span className="hidden font-normal text-white/80 sm:inline">{site.email}</span>
             </Button>
-            <div className="flex gap-3">
+            <div className="flex flex-wrap gap-3">
               <Button
                 variant="outline"
                 nativeButton={false}
@@ -47,6 +47,14 @@ export function Contact() {
                 className="h-12 flex-1 rounded-xl border-2 border-white/25 bg-transparent font-semibold text-white hover:border-white hover:bg-white hover:text-ink"
               >
                 <LinkedInIcon className="size-4" /> {c.linkedinCta}
+              </Button>
+              <Button
+                variant="outline"
+                nativeButton={false}
+                render={<a href={site.instagram} target="_blank" rel="noopener noreferrer" />}
+                className="h-12 flex-1 rounded-xl border-2 border-white/25 bg-transparent font-semibold text-white hover:border-white hover:bg-white hover:text-ink"
+              >
+                <InstagramIcon className="size-4" /> {c.instagramCta}
               </Button>
               <Button
                 variant="outline"
@@ -61,7 +69,7 @@ export function Contact() {
 
         {/* print-only contact line */}
         <p className="mt-8 hidden text-sm print:block">
-          {site.email} · {site.linkedin}
+          {site.email} · {site.linkedin} · {site.instagram}
         </p>
       </div>
     </section>

@@ -32,6 +32,7 @@ export const ko: Content = {
       "브랜드 캠페인, 로컬 미디어, KOL 활성화를 측정 가능한 매출로 연결합니다. AirAsia, Spotify KR, Cafe24, LG생활건강과 함께 한국과 APAC 시장을 잇습니다.",
     ctaEmail: "이메일 보내기",
     ctaLinkedIn: "LinkedIn",
+    ctaInstagram: "Instagram",
     ctaResume: "이력서 다운로드",
     photoAlt: "Vicky Kim 프로필 사진",
     dashboard: {
@@ -509,7 +510,8 @@ export const ko: Content = {
     headingAccent: "함께 이야기해요.",
     body: "시드니를 기반으로 APAC과 한국 시장의 브랜드 마케팅, 미디어 플래닝, 퍼포먼스 그로스에 대해 언제든 이야기 나누고 싶습니다. 이메일이나 LinkedIn으로 편하게 연락 주세요.",
     emailCta: "이메일 보내기",
-    linkedinCta: "LinkedIn에서 연결하기",
+    linkedinCta: "LinkedIn",
+    instagramCta: "Instagram",
     resumeCta: "이력서 (PDF)",
   },
   emailDialog: {
@@ -532,6 +534,7 @@ export const ko: Content = {
     copyEmail: "이메일 주소 복사",
     emailMe: "이메일 보내기",
     openLinkedIn: "LinkedIn 열기",
+    openInstagram: "Instagram 열기 (@vickyful_)",
     printResume: "이력서 다운로드",
     backToTop: "맨 위로",
   },

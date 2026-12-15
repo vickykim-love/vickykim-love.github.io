@@ -10,7 +10,7 @@ import {
   UserIcon,
   WrenchIcon,
 } from "lucide-react"
-import { LinkedInIcon } from "@/components/primitives"
+import { InstagramIcon, LinkedInIcon } from "@/components/primitives"
 import { SECTION_IDS } from "@/lib/sections"
 import {
   CommandDialog,
@@ -80,6 +80,9 @@ export default function CommandMenu() {
           </CommandItem>
           <CommandItem value="linkedin" onSelect={run(() => window.open(site.linkedin, "_blank", "noopener"))}>
             <LinkedInIcon className="size-4 text-muted-foreground" /> {c.openLinkedIn}
+          </CommandItem>
+          <CommandItem value="instagram vickyful" onSelect={run(() => window.open(site.instagram, "_blank", "noopener"))}>
+            <InstagramIcon className="size-4 text-muted-foreground" /> {c.openInstagram}
           </CommandItem>
           <CommandItem value="resume pdf download print" onSelect={run(downloadResume)}>
             <DownloadIcon /> {c.printResume}

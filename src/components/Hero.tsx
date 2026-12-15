@@ -1,7 +1,7 @@
 import { ArrowUpRightIcon, MailIcon, MapPinIcon } from "lucide-react"
 import CountUp from "@/components/CountUp"
 import { Button } from "@/components/ui/button"
-import { LinkedInIcon } from "@/components/primitives"
+import { InstagramIcon, LinkedInIcon } from "@/components/primitives"
 import { asset, site } from "@/content/site"
 import { useLang } from "@/i18n/LanguageProvider"
 import { useActions } from "@/lib/actions"
@@ -192,6 +192,14 @@ export function Hero() {
               className="h-11 rounded-lg border-2 border-ink px-5 font-semibold text-ink hover:bg-ink hover:text-white"
             >
               <LinkedInIcon className="size-4" /> {h.ctaLinkedIn}
+            </Button>
+            <Button
+              variant="outline"
+              nativeButton={false}
+              render={<a href={site.instagram} target="_blank" rel="noopener noreferrer" />}
+              className="h-11 rounded-lg border-2 border-ink px-5 font-semibold text-ink hover:bg-ink hover:text-white"
+            >
+              <InstagramIcon className="size-4" /> {h.ctaInstagram}
             </Button>
           </div>
         </div>
