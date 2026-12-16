@@ -34,6 +34,14 @@ export interface ExperienceItem {
   current?: boolean
 }
 
+export interface ReelPreview {
+  poster: string
+  href: string
+  handle: string
+  caption: string
+  badge?: string
+}
+
 export interface CampaignItem {
   id: string
   brand: string
@@ -45,12 +53,8 @@ export interface CampaignItem {
   cover?: string
   gallery?: string[]
   video?: { src: string; poster?: string }
-  reel?: {
-    poster: string
-    href: string
-    handle: string
-    caption: string
-  }
+  reel?: ReelPreview
+  reels?: ReelPreview[]
   links?: { href: string; label: string }[]
   tags?: string[]
 }

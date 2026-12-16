@@ -4,17 +4,17 @@ import { InstagramIcon, RichText, SectionHeading } from "@/components/primitives
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { asset } from "@/content/site"
-import type { CampaignItem } from "@/content/types"
+import type { CampaignItem, ReelPreview } from "@/content/types"
 import { useLang } from "@/i18n/LanguageProvider"
 import { cn } from "@/lib/utils"
 
 function PhoneReelMockup({
   reel,
-  wide,
+  size,
   title,
 }: {
-  reel: NonNullable<CampaignItem["reel"]>
-  wide: boolean
+  reel: ReelPreview
+  size: "lg" | "md" | "sm"
   title: string
 }) {
   return (
@@ -22,25 +22,29 @@ function PhoneReelMockup({
       href={reel.href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${title} — watch Instagram Reel`}
+      aria-label={`${title} (${reel.handle}) — watch Instagram Reel`}
       className={cn(
         "group relative mx-auto block transition-transform duration-300 hover:-translate-y-1",
-        wide ? "w-[224px] sm:w-[244px]" : "w-[168px] sm:w-[178px]",
+        size === "lg"
+          ? "w-[224px] sm:w-[244px]"
+          : size === "md"
+            ? "w-full max-w-[196px]"
+            : "w-[168px] sm:w-[178px]",
       )}
     >
       {/* iPhone outer frame */}
-      <div className="relative overflow-hidden rounded-[34px] border-[6px] border-ink bg-ink shadow-[0_22px_50px_-18px_rgb(35_37_41/0.45)]">
+      <div className="relative overflow-hidden rounded-[32px] border-[5px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)]">
         {/* Dynamic Island */}
         <span
           aria-hidden
-          className="pointer-events-none absolute top-2.5 left-1/2 z-20 h-3.5 w-16 -translate-x-1/2 rounded-full bg-ink"
+          className="pointer-events-none absolute top-2 left-1/2 z-20 h-3 w-14 -translate-x-1/2 rounded-full bg-ink"
         />
 
         {/* 9:16 screen */}
-        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[28px] bg-ink">
+        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[26px] bg-ink">
           <img
             src={asset(reel.poster)}
-            alt={title}
+            alt={`${title} — ${reel.handle}`}
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
@@ -48,26 +52,26 @@ function PhoneReelMockup({
           {/* Top & bottom legibility scrim */}
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent via-45% to-black/80"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent via-45% to-black/82"
           />
 
           {/* Top Reels indicator */}
-          <div className="absolute top-7 left-3 z-10 inline-flex items-center gap-1 rounded-full bg-black/45 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-sm">
-            <InstagramIcon className="size-2.5" />
-            <span>Reels</span>
+          <div className="absolute top-6 left-2.5 z-10 inline-flex items-center gap-1 rounded-full bg-black/50 px-2 py-0.5 text-[9.5px] font-semibold text-white backdrop-blur-sm">
+            <InstagramIcon className="size-2.5 shrink-0" />
+            <span>{reel.badge ?? "Reels"}</span>
           </div>
 
           {/* Center play button */}
           <div className="absolute inset-0 z-10 flex items-center justify-center">
-            <span className="grid size-12 place-items-center rounded-full bg-black/45 text-white ring-1 ring-white/45 backdrop-blur-sm transition-all duration-300 group-hover:scale-110 group-hover:bg-brand group-hover:ring-brand">
-              <PlayIcon className="ml-0.5 size-5 fill-current" />
+            <span className="grid size-11 place-items-center rounded-full bg-black/45 text-white ring-1 ring-white/45 backdrop-blur-sm transition-all duration-300 group-hover:scale-110 group-hover:bg-brand group-hover:ring-brand">
+              <PlayIcon className="ml-0.5 size-4.5 fill-current" />
             </span>
           </div>
 
           {/* Bottom Reel metadata */}
-          <div className="absolute inset-x-3 bottom-3 z-10 text-left text-white">
-            <p className="truncate text-[11.5px] font-bold tracking-tight">{reel.handle}</p>
-            <p className="mt-0.5 line-clamp-2 text-[10.5px] leading-snug text-white/85">{reel.caption}</p>
+          <div className="absolute inset-x-2.5 bottom-2.5 z-10 text-left text-white">
+            <p className="truncate text-[11px] font-bold tracking-tight">{reel.handle}</p>
+            <p className="mt-0.5 line-clamp-2 text-[10px] leading-snug text-white/85">{reel.caption}</p>
           </div>
         </div>
       </div>
@@ -85,14 +89,15 @@ function CampaignCard({
   onZoom: (img: string, title: string) => void
 }) {
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
-  const hasMedia = Boolean(item.reel || item.video || images.length > 0)
+  const reels = item.reels?.length ? item.reels : item.reel ? [item.reel] : []
+  const hasMedia = Boolean(reels.length > 0 || item.video || images.length > 0)
   const plainTitle = item.title.replace(/\n/g, " ")
 
   return (
     <article
       className={cn(
         "flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white",
-        wide && hasMedia && "lg:grid lg:grid-cols-[0.82fr_1.18fr]",
+        wide && hasMedia && (reels.length >= 2 ? "lg:grid lg:grid-cols-[0.95fr_1.05fr]" : "lg:grid lg:grid-cols-[0.82fr_1.18fr]"),
       )}
     >
       {/* Media block (if present) */}
@@ -100,14 +105,23 @@ function CampaignCard({
         <div
           className={cn(
             "relative flex flex-col gap-2.5 bg-panel",
-            item.reel ? "items-center justify-center px-5 py-6" : "p-3",
+            reels.length > 0 ? "items-center justify-center px-5 py-6" : "p-3",
             wide
               ? "justify-center border-b border-line lg:border-r lg:border-b-0 lg:p-6"
               : "border-b border-line",
           )}
         >
-          {item.reel ? (
-            <PhoneReelMockup reel={item.reel} wide={wide} title={plainTitle} />
+          {reels.length > 0 ? (
+            <div className={cn("w-full", reels.length >= 2 && "grid grid-cols-2 items-center gap-3.5 sm:gap-5")}>
+              {reels.map((r) => (
+                <PhoneReelMockup
+                  key={r.href}
+                  reel={r}
+                  size={reels.length >= 2 ? "md" : wide ? "lg" : "sm"}
+                  title={plainTitle}
+                />
+              ))}
+            </div>
           ) : (
             <div
               className={cn(

@@ -210,13 +210,26 @@ export const en: Content = {
               "Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
               "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
             ],
-            reel: {
-              poster: "work/airasia-iloilo-reel.jpg",
-              href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
-              handle: "@jae9un.jpg",
-              caption: "779K+ views · Iloilo Fly-Thru Best Case",
-            },
-            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Watch Best Case Reel (@jae9un.jpg)" }],
+            reels: [
+              {
+                poster: "work/airasia-iloilo-reel.jpg",
+                href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+                handle: "@jae9un.jpg",
+                caption: "779K+ views · Iloilo Fly-Thru Best Case",
+                badge: "Best Case",
+              },
+              {
+                poster: "work/airasia-aats-recruit-reel.jpg",
+                href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/",
+                handle: "@trip_dive",
+                caption: "AATS 2025 Korea Creator Recruitment",
+                badge: "Recruit",
+              },
+            ],
+            links: [
+              { href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Best Case Reel (@jae9un.jpg)" },
+              { href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/", label: "Recruitment Reel (@trip_dive)" },
+            ],
             tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
           },
         ],

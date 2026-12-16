@@ -210,13 +210,26 @@ export const ko: Content = {
               "사전 커뮤니케이션과 마일스톤 관리로 현장·납품 이슈를 선제 차단해 **100% 정시 납품**을 달성했습니다.",
               "**베스트 케이스 — 재구언(@jae9un.jpg · 일로일로 Fly-Thru):** AATS에 참여한 **8개국 1,000명 이상의 케이스 중 공식 우수사례**로 선별되었으며 단일 **77.9만+ 조회수**를 기록했습니다.",
             ],
-            reel: {
-              poster: "work/airasia-iloilo-reel.jpg",
-              href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
-              handle: "@jae9un.jpg",
-              caption: "77.9만+ 조회 · 일로일로 Fly-Thru 우수사례",
-            },
-            links: [{ href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "베스트 케이스 릴스 보기 (재구언)" }],
+            reels: [
+              {
+                poster: "work/airasia-iloilo-reel.jpg",
+                href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+                handle: "@jae9un.jpg",
+                caption: "77.9만+ 조회 · 일로일로 Fly-Thru 우수사례",
+                badge: "우수사례",
+              },
+              {
+                poster: "work/airasia-aats-recruit-reel.jpg",
+                href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/",
+                handle: "@trip_dive",
+                caption: "AATS 2025 한국 크리에이터 모집 릴스",
+                badge: "모집 릴스",
+              },
+            ],
+            links: [
+              { href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "베스트 케이스 릴스 (재구언)" },
+              { href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/", label: "모집 릴스 (트립다이브)" },
+            ],
             tags: ["AirAsia Travel Squad", "AATS 리드", "베스트 케이스"],
           },
         ],
