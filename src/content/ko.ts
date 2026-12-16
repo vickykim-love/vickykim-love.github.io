@@ -36,7 +36,7 @@ export const ko: Content = {
     ctaResume: "이력서 다운로드",
     photoAlt: "ChaeYoung Kim 프로필 사진",
     dashboard: {
-      title: "AirAsia Korea 성장 지표",
+      title: "AirAsia 성장 지표",
       revenue: "POS Korea 트래픽 · 1–10월 YoY",
       revenueValue: "+47.8%",
       revenueDelta: "261만 → 386만",
@@ -347,10 +347,10 @@ export const ko: Content = {
           },
           {
             id: "airasia-paid-media",
-            brand: "AirAsia Korea",
+            brand: "AirAsia",
             period: "2024–2025",
             title: "로컬 페이드 매체\n확장 & 노선 성장",
-            summary: "토스·몰로코·애플 서치애즈·네이버 SEM으로 한국 로컬 매체를 확장하고 에이전시 제작 수수료를 0%로 낮췄습니다.",
+            summary: "메타·네이버 검색/보장형광고·카카오·토스·몰로코·애플 서치애즈로 페이드 매체를 확장하고 에이전시 제작 수수료를 0%로 낮췄습니다.",
             metrics: [
               { value: "+47.8%", label: "트래픽 YoY (386만)" },
               { value: "+163%", label: "ICN–BKI 노선 YoY" },
@@ -360,6 +360,8 @@ export const ko: Content = {
               "POS Korea 트래픽 기반 성과를 **261만에서 386만**으로 끌어올리고, MOVE 팀에 한국 로컬 광고 운영을 직접 교육했습니다.",
               "사바·말레이시아 관광청 공동 펀딩을 포함해 2025년 **ICN–BKI(+163%)**, **HKT–ICN(+66%)**, **ICN–SYD(+63%)** 노선 성장을 이끌었습니다.",
             ],
+            cover: "work/airasia-ad-bigsale.jpg",
+            gallery: ["work/airasia-ad-bigsale.jpg", "work/airasia-ad-asaf.jpg"],
             tags: ["토스", "몰로코", "애플 서치", "네이버 SEM"],
           },
         ],
@@ -445,10 +447,10 @@ export const ko: Content = {
           },
           {
             id: "airasia-instagram",
-            brand: "AirAsia Korea",
+            brand: "AirAsia",
             period: "2024",
-            title: "AirAsia Korea\n공식 인스타그램 운영",
-            summary: "1년간 AirAsia Korea 공식 인스타그램 채널을 운영하며 릴스 제작과 취항지 콘텐츠로 오가닉 팔로워를 키웠습니다.",
+            title: "AirAsia\n공식 인스타그램 운영",
+            summary: "1년간 AirAsia 공식 인스타그램 채널을 운영하며 릴스 제작과 취항지 콘텐츠로 오가닉 팔로워를 키웠습니다.",
             metrics: [
               { value: "+14.3%", label: "팔로워 성장" },
               { value: "13.6K", label: "팔로워 (11.9K →)" },

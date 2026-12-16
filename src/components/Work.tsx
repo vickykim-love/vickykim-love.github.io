@@ -199,7 +199,9 @@ function CampaignCard({
             <div
               className={cn(
                 "grid gap-2.5",
-                item.video && images.length > 0 && "grid-cols-2",
+                (item.video && images.length > 0) || (!wide && !item.video && images.length === 2)
+                  ? "grid-cols-2"
+                  : undefined,
                 item.video && images.length >= 2 && "items-stretch",
               )}
             >
@@ -236,14 +238,18 @@ function CampaignCard({
                     loading="lazy"
                     className={cn(
                       "w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
-                      img.includes("photobooth") || img.includes("starfield") ? "object-center" : "object-top",
-                      wide && item.video && images.length >= 2
-                        ? "aspect-[4/3] h-full"
-                        : wide && !item.video && images.length >= 2
-                          ? "aspect-[16/10]"
-                          : wide && !item.video
-                            ? "max-h-[320px]"
-                            : "aspect-[16/10]",
+                      img.includes("photobooth") || img.includes("starfield") || img.includes("airasia-ad")
+                        ? "object-center"
+                        : "object-top",
+                      img.includes("airasia-ad")
+                        ? "aspect-square"
+                        : wide && item.video && images.length >= 2
+                          ? "aspect-[4/3] h-full"
+                          : wide && !item.video && images.length >= 2
+                            ? "aspect-[16/10]"
+                            : wide && !item.video
+                              ? "max-h-[320px]"
+                              : "aspect-[16/10]",
                     )}
                   />
                   <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">

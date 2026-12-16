@@ -36,7 +36,7 @@ export const en: Content = {
     ctaResume: "Download resume",
     photoAlt: "Portrait of ChaeYoung Kim",
     dashboard: {
-      title: "AirAsia Korea growth",
+      title: "AirAsia growth",
       revenue: "POS Korea traffic · Jan–Oct YoY",
       revenueValue: "+47.8%",
       revenueDelta: "2.61M → 3.86M",
@@ -347,10 +347,10 @@ export const en: Content = {
           },
           {
             id: "airasia-paid-media",
-            brand: "AirAsia Korea",
+            brand: "AirAsia",
             period: "2024–2025",
             title: "Local Paid Media\nExpansion & Route Scaling",
-            summary: "Expanded Korea paid acquisition into Toss, Moloco, Apple Search Ads and Naver SEM while cutting agency fees to zero.",
+            summary: "Expanded paid acquisition across Meta, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
             metrics: [
               { value: "+47.8%", label: "YoY traffic (3.86M)" },
               { value: "+163%", label: "ICN–BKI route YoY" },
@@ -360,6 +360,8 @@ export const en: Content = {
               "Lifted POS Korea traffic-driven performance from **2.61M to 3.86M** and trained the MOVE team hands-on in Korean local ad operations.",
               "Drove 2025 route growth on **ICN–BKI (+163%)**, **HKT–ICN (+66%)** and **ICN–SYD (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
             ],
+            cover: "work/airasia-ad-bigsale.jpg",
+            gallery: ["work/airasia-ad-bigsale.jpg", "work/airasia-ad-asaf.jpg"],
             tags: ["Toss", "Moloco", "Apple Search", "Naver SEM"],
           },
         ],
@@ -374,7 +376,7 @@ export const en: Content = {
             id: "airasia-web-localisation",
             brand: "AirAsia Web & MOVE App",
             period: "2024–2025",
-            title: "AirAsia Korea Website & MOVE App Localisation",
+            title: "AirAsia Website & MOVE App Localisation",
             summary: "End-to-end Korean copy localisation, airport search UX optimisation with Product, and weekly ancillary conversion pushes.",
             metrics: [
               { value: "+640%", label: "Ancillary revenue YoY" },
@@ -445,9 +447,9 @@ export const en: Content = {
           },
           {
             id: "airasia-instagram",
-            brand: "AirAsia Korea",
+            brand: "AirAsia",
             period: "2024",
-            title: "AirAsia Korea\nOfficial Instagram Ops",
+            title: "AirAsia\nOfficial Instagram Ops",
             summary: "Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
             metrics: [
               { value: "+14.3%", label: "Follower growth" },
