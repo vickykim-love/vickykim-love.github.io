@@ -109,7 +109,13 @@ function CampaignCard({
           {item.reel ? (
             <PhoneReelMockup reel={item.reel} wide={wide} title={plainTitle} />
           ) : (
-            <div className={cn("grid gap-2.5", item.video && images.length > 0 && "grid-cols-2")}>
+            <div
+              className={cn(
+                "grid gap-2.5",
+                item.video && images.length > 0 && "grid-cols-2",
+                item.video && images.length >= 2 && "items-stretch",
+              )}
+            >
               {item.video && (
                 <video
                   src={asset(item.video.src)}
@@ -119,7 +125,11 @@ function CampaignCard({
                   preload="metadata"
                   className={cn(
                     "w-full rounded-xl border border-line bg-ink object-cover",
-                    wide ? "max-h-[340px]" : "aspect-[4/3]",
+                    wide
+                      ? "max-h-[340px]"
+                      : images.length >= 2
+                        ? "row-span-2 h-full min-h-[210px]"
+                        : "aspect-[4/3]",
                   )}
                 />
               )}
@@ -136,7 +146,8 @@ function CampaignCard({
                     alt={plainTitle}
                     loading="lazy"
                     className={cn(
-                      "w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]",
+                      "w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
+                      img.includes("photobooth") ? "object-center" : "object-top",
                       wide && !item.video ? "max-h-[320px]" : "aspect-[16/10]",
                     )}
                   />

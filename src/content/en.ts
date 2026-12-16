@@ -145,6 +145,7 @@ export const en: Content = {
               "Paired on-site booth energy (cabin crew activations & Bangkok ticket lucky draw) with viral content to convert festival buzz into MOVE app downloads.",
             ],
             cover: "work/airasia-goout.jpg",
+            gallery: ["work/airasia-goout.jpg", "work/airasia-goout-photobooth.jpg"],
             video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
             links: [
               { href: "https://newsroom.airasia.com/news/2025/3/20/-2025-", label: "AirAsia Newsroom" },

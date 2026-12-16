@@ -145,6 +145,7 @@ export const ko: Content = {
               "승무원 현장 참여·방콕 항공권 럭키드로우와 바이럴 콘텐츠 확산을 연동해 페스티벌 관심을 MOVE 앱 다운로드로 전환했습니다.",
             ],
             cover: "work/airasia-goout.jpg",
+            gallery: ["work/airasia-goout.jpg", "work/airasia-goout-photobooth.jpg"],
             video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
             links: [
               { href: "https://newsroom.airasia.com/news/2025/3/20/-2025-", label: "에어아시아 뉴스룸" },
