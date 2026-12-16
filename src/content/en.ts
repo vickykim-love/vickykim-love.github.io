@@ -69,7 +69,7 @@ export const en: Content = {
       {
         title: "Team leadership & enablement",
         metric: "Cross-functional · CRM + Creative",
-        body: "Trained the regional app marketing team hands-on in Korean paid media (Naver SEM, Toss, Moloco) and unified CRM and Creative workflows to shorten campaign setup.",
+        body: "Trained the regional app marketing team hands-on in paid media (Google P-Max, Meta, TikTok, X, Naver SEM, Toss, Moloco) and unified CRM and Creative workflows to shorten campaign setup.",
       },
       {
         title: "Route & Fly-Thru expansion",
@@ -378,15 +378,15 @@ export const en: Content = {
             id: "airasia-paid-media",
             brand: "AirAsia",
             period: "2024–2025",
-            title: "Local Paid Media\nExpansion & Route Scaling",
-            summary: "Expanded paid acquisition across Meta, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
+            title: "Paid Media\nExpansion & Route Scaling",
+            summary: "Scaled paid acquisition across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
             metrics: [
               { value: "+47.8%", label: "YoY traffic (3.86M)" },
               { value: "+163%", label: "Kota Kinabalu YoY" },
               { value: "5%→0%", label: "Agency creation fee" },
             ],
             highlights: [
-              "Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in Korean local ad operations.",
+              "Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
               "Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
             ],
             cover: "work/airasia-ad-bigsale.jpg",
@@ -541,7 +541,7 @@ export const en: Content = {
         current: true,
         bullets: [
           "Own Korea full-funnel marketing across AirAsia Airline, the AirAsia app and Trip.com OTA: tactical promotions, local paid media, KOLs, offline activations and ancillary growth.",
-          "Manage multi-channel budgets, agency negotiations and invoice governance with Airline, App and Finance teams while training regional teammates on Korean paid media.",
+          "Manage multi-channel budgets, agency negotiations and invoice governance with Airline, App and Finance teams while training regional teammates on paid media.",
         ],
       },
       {
@@ -588,8 +588,10 @@ export const en: Content = {
           "KOL & Influencer Marketing",
           "CRM (eDM & Push)",
           "Meta Ads & Reels",
+          "Google Ads & P-Max",
+          "TikTok & X Ads",
           "Naver SEM & SA",
-          "Google Ads & Apple Search",
+          "Apple Search Ads",
           "Toss & Moloco",
         ],
       },
