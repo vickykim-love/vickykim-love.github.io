@@ -127,7 +127,7 @@ export const ko: Content = {
         label: "오프라인 이벤트",
         headline: "오프라인 이벤트 부스 기획 및 운영",
         description: "현장 방문객의 경험을 앱 설치, 카카오 팔로워, 노선 매출로 연결한 오프라인 브랜드 부스 기획·운영 사례입니다.",
-        layout: "featured-first",
+        layout: "stacked",
         campaigns: [
           {
             id: "airasia-goout",
@@ -156,19 +156,22 @@ export const ko: Content = {
           },
           {
             id: "airasia-starfield",
-            brand: "AirAsia",
-            period: "2025.07",
+            brand: "AirAsia · 스타필드 하남",
+            period: "2025.07.19–20",
             title: "스타필드 X AirAsia\n오프라인 브랜드 팝업",
-            summary: "대형 복합쇼핑몰 유동인구를 QR 기반 MOVE 앱 유입과 카카오 채널 팔로워로 전환한 팝업 캠페인입니다.",
+            summary: "스타필드 하남 고메 아트리움에서 패밀리·Gen-Z 타깃으로 기획해, 주말 몰 유동인구를 MOVE 앱 다운로드와 카카오 CRM 리드로 전환한 2일 팝업 캠페인입니다.",
             metrics: [
-              { value: "12만+", label: "총 방문객" },
+              { value: "약 6,000명", label: "부스 방문 (참여 4,000명 · 몰 방문 12만+)" },
               { value: "+2,742", label: "MOVE QR 스캔" },
-              { value: "+1,097", label: "카카오 친구 증가" },
+              { value: "+1,097", label: "카카오 친구 (51.1K → 52.2K)" },
             ],
             highlights: [
-              "이틀간 약 12만 명 이상이 방문한 대형 몰 팝업 부스를 기획·운영하며 오프라인 접점을 디지털 지표로 연결했습니다.",
-              "현장 QR 동선을 설계해 방문객이 에어아시아 자체 카카오 CRM과 MOVE 앱 퍼널에 바로 유입되도록 했습니다.",
+              "**디지털 전환 연계 4종 부스 기획:** 모든 체험존을 KPI와 연결했습니다. **골프 퍼팅**(MOVE 설치·카카오 팔로우 → 골프공), **인생네컷 포토부스**(카카오 팔로우 → 4컷 사진), **취항지 잭팟 슬롯머신**(MOVE 설치 → 항공권 백참).",
+              "**구매 유도형 럭키드로우:** 전체 미션 완료 또는 MOVE 앱 항공권 구매 시 **응모권 5배** 혜택을 제공해 방콕(DMK) 항공권·신세계 상품권 추첨으로 현장 참여를 극대화했습니다.",
+              "**경품 100% 소진:** 이틀간 부스 방문 약 6,000명, 액티비티 참여 약 4,000명을 기록하며 준비된 기브어웨이·경품을 전량 소진했습니다.",
             ],
+            cover: "work/airasia-starfield-crowd.jpg",
+            gallery: ["work/airasia-starfield-crowd.jpg", "work/airasia-starfield-booth.jpg"],
             tags: ["쇼핑몰 팝업", "QR 전환", "카카오 CRM"],
           },
           {

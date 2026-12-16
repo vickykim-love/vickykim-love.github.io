@@ -64,7 +64,7 @@ export interface WorkCategory {
   label: string
   headline: string
   description: string
-  layout?: "featured-first"
+  layout?: "featured-first" | "stacked"
   campaigns: CampaignItem[]
 }
 

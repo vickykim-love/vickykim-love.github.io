@@ -127,7 +127,7 @@ export const en: Content = {
         label: "Offline Events",
         headline: "Offline Event & Booth Activation",
         description: "End-to-end planning and on-site execution of brand booths that convert foot traffic into app installs, followers and route bookings.",
-        layout: "featured-first",
+        layout: "stacked",
         campaigns: [
           {
             id: "airasia-goout",
@@ -156,19 +156,22 @@ export const en: Content = {
           },
           {
             id: "airasia-starfield",
-            brand: "AirAsia",
-            period: "Jul 2025",
+            brand: "AirAsia · Starfield Hanam",
+            period: "Jul 19–20, 2025",
             title: "Starfield X AirAsia\nOffline Brand Pop-up",
-            summary: "High-traffic shopping mall pop-up designed around QR-led MOVE app onboarding and Kakao Channel growth.",
+            summary: "Two-day brand pop-up at Starfield Hanam Gourmet Atrium targeting families and Gen-Z to convert weekend mall footfall into MOVE app downloads and Kakao CRM leads.",
             metrics: [
-              { value: "120K+", label: "Total visitors" },
+              { value: "~6,000", label: "Booth visitors (~4,000 participants · 120K+ mall footfall)" },
               { value: "+2,742", label: "MOVE QR scans" },
-              { value: "+1,097", label: "Kakao followers" },
+              { value: "+1,097", label: "Kakao followers (51.1K → 52.2K)" },
             ],
             highlights: [
-              "Built a two-day high-volume mall activation converting weekend shoppers into measurable digital touchpoints.",
-              "Structured on-site QR journeys so offline visitors entered AirAsia's owned Kakao CRM and MOVE app funnel.",
+              "**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting** (MOVE download or Kakao follow → AirAsia golf ball), **Korean Photo Booth** (Kakao follow → Life4Cuts strip) and **Destination Jackpot Machine** (MOVE download → flight-ticket bag charm).",
+              "**Purchase-incentivised Lucky Draw:** Completing all activities (or purchasing a flight on MOVE for **5x entries**) unlocked draws for Bangkok (DMK) flight vouchers and Shinsegae department store vouchers.",
+              "**Full giveaway exhaustion:** Converted ~6,000 booth visitors and ~4,000 active participants across two days with 100% of giveaways and prizes distributed.",
             ],
+            cover: "work/airasia-starfield-crowd.jpg",
+            gallery: ["work/airasia-starfield-crowd.jpg", "work/airasia-starfield-booth.jpg"],
             tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
           },
           {

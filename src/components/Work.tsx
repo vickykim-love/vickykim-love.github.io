@@ -99,7 +99,7 @@ function CampaignCard({
     <article
       className={cn(
         "flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white",
-        wide && hasMedia && (reels.length >= 2 || item.video ? "lg:grid lg:grid-cols-[0.95fr_1.05fr]" : "lg:grid lg:grid-cols-[0.82fr_1.18fr]"),
+        wide && hasMedia && (reels.length >= 2 || item.video || images.length >= 2 ? "lg:grid lg:grid-cols-[0.95fr_1.05fr]" : "lg:grid lg:grid-cols-[0.82fr_1.18fr]"),
       )}
     >
       {/* Media block (if present) */}
@@ -165,12 +165,14 @@ function CampaignCard({
                     loading="lazy"
                     className={cn(
                       "w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
-                      img.includes("photobooth") ? "object-center" : "object-top",
+                      img.includes("photobooth") || img.includes("starfield") ? "object-center" : "object-top",
                       wide && item.video && images.length >= 2
                         ? "aspect-[4/3] h-full"
-                        : wide && !item.video
-                          ? "max-h-[320px]"
-                          : "aspect-[16/10]",
+                        : wide && !item.video && images.length >= 2
+                          ? "aspect-[16/10]"
+                          : wide && !item.video
+                            ? "max-h-[320px]"
+                            : "aspect-[16/10]",
                     )}
                   />
                   <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
@@ -320,7 +322,18 @@ export function Work() {
                   </div>
                 </div>
 
-                {cat.layout === "featured-first" && count > 1 ? (
+                {cat.layout === "stacked" ? (
+                  <div className="space-y-5">
+                    {cat.campaigns.map((camp) => (
+                      <CampaignCard
+                        key={camp.id}
+                        item={camp}
+                        wide={true}
+                        onZoom={(src, title) => setZoom({ src, title })}
+                      />
+                    ))}
+                  </div>
+                ) : cat.layout === "featured-first" && count > 1 ? (
                   <div className="space-y-5">
                     <CampaignCard
                       item={cat.campaigns[0]}
