@@ -172,6 +172,7 @@ export const en: Content = {
             ],
             cover: "work/airasia-starfield-crowd.jpg",
             gallery: ["work/airasia-starfield-crowd.jpg", "work/airasia-starfield-booth.jpg"],
+            links: [{ href: "https://blog.naver.com/uni-code_event/223961288543", label: "Pop-up Recap (Naver Blog)" }],
             tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
           },
           {

@@ -172,6 +172,7 @@ export const ko: Content = {
             ],
             cover: "work/airasia-starfield-crowd.jpg",
             gallery: ["work/airasia-starfield-crowd.jpg", "work/airasia-starfield-booth.jpg"],
+            links: [{ href: "https://blog.naver.com/uni-code_event/223961288543", label: "팝업 현장 후기 (네이버 블로그)" }],
             tags: ["쇼핑몰 팝업", "QR 전환", "카카오 CRM"],
           },
           {
