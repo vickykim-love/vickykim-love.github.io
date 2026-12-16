@@ -127,6 +127,7 @@ export const ko: Content = {
         label: "오프라인 이벤트",
         headline: "오프라인 이벤트 부스 기획 및 운영",
         description: "현장 방문객의 경험을 앱 설치, 카카오 팔로워, 노선 매출로 연결한 오프라인 브랜드 부스 기획·운영 사례입니다.",
+        layout: "featured-first",
         campaigns: [
           {
             id: "airasia-goout",

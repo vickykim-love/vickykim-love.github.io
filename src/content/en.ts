@@ -127,6 +127,7 @@ export const en: Content = {
         label: "Offline Events",
         headline: "Offline Event & Booth Activation",
         description: "End-to-end planning and on-site execution of brand booths that convert foot traffic into app installs, followers and route bookings.",
+        layout: "featured-first",
         campaigns: [
           {
             id: "airasia-goout",

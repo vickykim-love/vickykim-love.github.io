@@ -82,10 +82,12 @@ function PhoneReelMockup({
 function CampaignCard({
   item,
   wide,
+  spacious,
   onZoom,
 }: {
   item: CampaignItem
   wide: boolean
+  spacious?: boolean
   onZoom: (img: string, title: string) => void
 }) {
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
@@ -97,7 +99,7 @@ function CampaignCard({
     <article
       className={cn(
         "flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white",
-        wide && hasMedia && (reels.length >= 2 ? "lg:grid lg:grid-cols-[0.95fr_1.05fr]" : "lg:grid lg:grid-cols-[0.82fr_1.18fr]"),
+        wide && hasMedia && (reels.length >= 2 || item.video ? "lg:grid lg:grid-cols-[0.95fr_1.05fr]" : "lg:grid lg:grid-cols-[0.82fr_1.18fr]"),
       )}
     >
       {/* Media block (if present) */}
@@ -139,11 +141,13 @@ function CampaignCard({
                   preload="metadata"
                   className={cn(
                     "w-full rounded-xl border border-line bg-ink object-cover",
-                    wide
-                      ? "max-h-[340px]"
-                      : images.length >= 2
-                        ? "row-span-2 h-full min-h-[210px]"
-                        : "aspect-[4/3]",
+                    wide && images.length >= 2
+                      ? "row-span-2 h-full max-h-[380px] min-h-[260px]"
+                      : wide
+                        ? "max-h-[340px]"
+                        : images.length >= 2
+                          ? "row-span-2 h-full min-h-[210px]"
+                          : "aspect-[4/3]",
                   )}
                 />
               )}
@@ -162,7 +166,11 @@ function CampaignCard({
                     className={cn(
                       "w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
                       img.includes("photobooth") ? "object-center" : "object-top",
-                      wide && !item.video ? "max-h-[320px]" : "aspect-[16/10]",
+                      wide && item.video && images.length >= 2
+                        ? "aspect-[4/3] h-full"
+                        : wide && !item.video
+                          ? "max-h-[320px]"
+                          : "aspect-[16/10]",
                     )}
                   />
                   <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
@@ -193,7 +201,7 @@ function CampaignCard({
             "mt-5 grid gap-2",
             item.metrics.length === 1
               ? "grid-cols-1"
-              : wide && item.metrics.length === 3
+              : (wide || spacious) && item.metrics.length === 3
                 ? "grid-cols-2 sm:grid-cols-3"
                 : "grid-cols-2",
           )}
@@ -203,13 +211,13 @@ function CampaignCard({
               key={m.label}
               className={cn(
                 "min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
-                !wide && item.metrics.length === 3 && idx === 0 && "col-span-2",
+                !wide && !spacious && item.metrics.length === 3 && idx === 0 && "col-span-2",
               )}
             >
               <dd
                 className={cn(
                   "leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
-                  !wide && item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
+                  !wide && !spacious && item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
                 )}
               >
                 {m.value}
@@ -312,21 +320,43 @@ export function Work() {
                   </div>
                 </div>
 
-                <div
-                  className={cn(
-                    "grid gap-5",
-                    count === 1 ? "grid-cols-1" : count === 2 ? "lg:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3",
-                  )}
-                >
-                  {cat.campaigns.map((camp) => (
+                {cat.layout === "featured-first" && count > 1 ? (
+                  <div className="space-y-5">
                     <CampaignCard
-                      key={camp.id}
-                      item={camp}
-                      wide={count === 1}
+                      item={cat.campaigns[0]}
+                      wide={true}
                       onZoom={(src, title) => setZoom({ src, title })}
                     />
-                  ))}
-                </div>
+                    <div className="grid gap-5 md:grid-cols-2">
+                      {cat.campaigns.slice(1).map((camp) => (
+                        <CampaignCard
+                          key={camp.id}
+                          item={camp}
+                          wide={false}
+                          spacious={true}
+                          onZoom={(src, title) => setZoom({ src, title })}
+                        />
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <div
+                    className={cn(
+                      "grid gap-5",
+                      count === 1 ? "grid-cols-1" : count === 2 ? "lg:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3",
+                    )}
+                  >
+                    {cat.campaigns.map((camp) => (
+                      <CampaignCard
+                        key={camp.id}
+                        item={camp}
+                        wide={count === 1}
+                        spacious={count === 2}
+                        onZoom={(src, title) => setZoom({ src, title })}
+                      />
+                    ))}
+                  </div>
+                )}
               </div>
             )
           })}
