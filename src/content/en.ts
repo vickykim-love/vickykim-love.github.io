@@ -174,14 +174,14 @@ export const en: Content = {
             id: "airasia-thai-festival",
             brand: "AirAsia",
             period: "2024",
-            title: "Thai Festival &\nSept Big Sale Booth",
-            summary: "Cultural festival and seasonal sale on-ground activations built to drive membership sign-ups and Bangkok (DMK) bookings.",
+            title: "Thai Festival\nOn-ground Brand Booth",
+            summary: "Cultural festival on-ground booth built to drive membership sign-ups and Bangkok (DMK) route bookings.",
             metrics: [
               { value: "+105%", label: "DMK weekly sales" },
               { value: "7,261", label: "Event-week bookings" },
             ],
             highlights: [
-              "Operated on-ground booths at Thai Festival and the Sept Big Sale to capture peak Thailand travel demand.",
+              "Operated AirAsia's on-ground booth at Thai Festival to capture peak Thailand travel demand and grow membership sign-ups.",
               "More than doubled DMK route weekly sales performance compared to an average week (**3,549 → 7,261**).",
             ],
             tags: ["Festival Booth", "Route Sales", "Membership"],
