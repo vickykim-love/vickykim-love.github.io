@@ -10,7 +10,7 @@ export function Skills() {
       <div className="wrap">
         <SectionHeading label={s.label} id="skills-title" />
 
-        <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-3">
+        <div className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2">
           {s.groups.map((g) => (
             <div key={g.name} className="bg-white p-6 sm:p-8">
               <h3 className="text-[17px] font-extrabold tracking-[-0.015em] text-ink">{g.name}</h3>

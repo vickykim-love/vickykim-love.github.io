@@ -586,6 +586,21 @@ export const ko: Content = {
           "카피라이팅",
         ],
       },
+      {
+        name: "툴 & 광고 플랫폼",
+        items: [
+          "메타 광고관리자 (Meta)",
+          "구글 애즈 (Google Ads)",
+          "네이버 검색광고",
+          "네이버 보장형광고",
+          "카카오비즈니스센터",
+          "구글 시트 (Google Sheets)",
+          "Microsoft Excel",
+          "Microsoft Teams",
+          "Microsoft Outlook",
+          "Slack",
+        ],
+      },
     ],
     educationLabel: "학력",
     education: [

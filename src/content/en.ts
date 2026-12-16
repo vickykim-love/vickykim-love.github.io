@@ -586,6 +586,21 @@ export const en: Content = {
           "Copywriting",
         ],
       },
+      {
+        name: "Tools & platforms",
+        items: [
+          "Meta Ads Manager",
+          "Google Ads",
+          "Naver Search Ads",
+          "Naver Guaranteed Display Ads",
+          "Kakao Business Center",
+          "Google Sheets",
+          "Microsoft Excel",
+          "Microsoft Teams",
+          "Microsoft Outlook",
+          "Slack",
+        ],
+      },
     ],
     educationLabel: "Education",
     education: [
