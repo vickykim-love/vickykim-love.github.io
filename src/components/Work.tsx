@@ -475,7 +475,9 @@ function CampaignDetailModal({
                       loading="lazy"
                       className={cn(
                         "aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
-                        img.includes("photobooth") || img.includes("starfield") ? "object-center" : "object-top",
+                        img.includes("photobooth") || img.includes("starfield") || img.includes("thai-brochure") || img.includes("thai-booth")
+                          ? "object-center"
+                          : "object-top",
                       )}
                     />
                     <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
