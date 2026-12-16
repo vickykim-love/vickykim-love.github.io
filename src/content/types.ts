@@ -51,6 +51,21 @@ export interface IgProfilePreview {
   tiles: string[]
 }
 
+export interface BoothProgram {
+  name: string
+  mechanic: string
+  reward?: string
+  goal: string
+}
+
+export interface CampaignDetails {
+  venue?: string
+  target?: string
+  programsTitle: string
+  mediaTitle: string
+  programs: BoothProgram[]
+}
+
 export interface CampaignItem {
   id: string
   brand: string
@@ -65,6 +80,9 @@ export interface CampaignItem {
   reel?: ReelPreview
   reels?: ReelPreview[]
   igProfile?: IgProfilePreview
+  details?: CampaignDetails
+  detailCta?: string
+  mediaBadge?: string
   footnote?: string
   links?: { href: string; label: string }[]
   tags?: string[]
@@ -75,7 +93,7 @@ export interface WorkCategory {
   label: string
   headline: string
   description: string
-  layout?: "featured-first" | "stacked"
+  layout?: "featured-first" | "stacked" | "modal-cards"
   campaigns: CampaignItem[]
 }
 

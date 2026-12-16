@@ -1,7 +1,7 @@
 import { useState } from "react"
-import { ArrowUpRightIcon, BadgeCheckIcon, ExpandIcon, PlayIcon } from "lucide-react"
+import { ArrowRightIcon, ArrowUpRightIcon, BadgeCheckIcon, ExpandIcon, MapPinIcon, PlayIcon, UsersIcon } from "lucide-react"
 import { InstagramIcon, RichText, SectionHeading } from "@/components/primitives"
-import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { asset } from "@/content/site"
 import type { CampaignItem, IgProfilePreview, ReelPreview } from "@/content/types"
@@ -341,11 +341,274 @@ function CampaignCard({
   )
 }
 
+function CampaignDetailModal({
+  item,
+  onClose,
+  onZoom,
+}: {
+  item: CampaignItem | null
+  onClose: () => void
+  onZoom: (img: string, title: string) => void
+}) {
+  if (!item) return null
+  const plainTitle = item.title.replace(/\n/g, " ")
+  const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
+
+  return (
+    <Dialog open={Boolean(item)} onOpenChange={(o) => !o && onClose()}>
+      <DialogContent className="max-h-[88dvh] max-w-4xl gap-0 overflow-y-auto rounded-2xl border border-line bg-white p-0 sm:max-w-4xl">
+        {/* Header */}
+        <div className="border-b border-line bg-panel/60 px-6 py-6 sm:px-8">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold">
+            <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
+            {item.period && <span className="text-subtle tabular-nums">· {item.period}</span>}
+          </div>
+          <DialogTitle className="mt-2 text-2xl leading-tight font-extrabold tracking-[-0.02em] text-ink sm:text-[26px]">
+            {plainTitle}
+          </DialogTitle>
+          <DialogDescription className="mt-2.5 max-w-2xl text-[15px] leading-[1.68] text-body">
+            {item.summary}
+          </DialogDescription>
+
+          {(item.details?.venue || item.details?.target) && (
+            <div className="mt-4 flex flex-wrap gap-2 text-xs font-medium text-body">
+              {item.details.venue && (
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1">
+                  <MapPinIcon className="size-3.5 text-brand" />
+                  {item.details.venue}
+                </span>
+              )}
+              {item.details.target && (
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1">
+                  <UsersIcon className="size-3.5 text-brand" />
+                  {item.details.target}
+                </span>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* Body */}
+        <div className="space-y-8 px-6 py-6 sm:px-8 sm:py-7">
+          {/* KPI Row */}
+          <dl className={cn("grid gap-2.5", item.metrics.length >= 3 ? "grid-cols-1 sm:grid-cols-3" : "grid-cols-2")}>
+            {item.metrics.map((m) => (
+              <div key={m.label} className="rounded-xl bg-panel/80 px-4 py-3.5">
+                <dd className="text-2xl leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums">
+                  {m.value}
+                </dd>
+                <dt className="mt-1.5 text-[12.5px] leading-[1.45] font-medium text-subtle">{m.label}</dt>
+              </div>
+            ))}
+          </dl>
+
+          {/* Booth Programs */}
+          {item.details?.programs && item.details.programs.length > 0 && (
+            <div>
+              <h4 className="mb-3.5 text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
+                {item.details.programsTitle}
+              </h4>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {item.details.programs.map((p, idx) => (
+                  <div key={p.name} className="rounded-xl border border-line bg-white p-4">
+                    <div className="flex items-start justify-between gap-2">
+                      <h5 className="text-[15px] font-extrabold tracking-[-0.01em] text-ink">
+                        <span className="mr-1.5 text-brand tabular-nums">0{idx + 1}</span>
+                        {p.name}
+                      </h5>
+                    </div>
+                    <p className="mt-2 text-[13px] font-semibold text-ink/90">{p.mechanic}</p>
+                    {p.reward && (
+                      <p className="mt-1 inline-block rounded-md bg-brand-tint px-2 py-0.5 text-[12px] font-semibold text-brand">
+                        {p.reward}
+                      </p>
+                    )}
+                    <p className="mt-2.5 text-[13.5px] leading-[1.6] text-body">
+                      <RichText text={p.goal} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Gallery & Video */}
+          {(item.video || images.length > 0) && (
+            <div>
+              <h4 className="mb-3.5 text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
+                {item.details?.mediaTitle ?? "On-site Gallery"}
+              </h4>
+              <div className={cn("grid gap-3", item.video ? "sm:grid-cols-2" : "sm:grid-cols-2")}>
+                {item.video && (
+                  <video
+                    src={asset(item.video.src)}
+                    poster={item.video.poster ? asset(item.video.poster) : undefined}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="h-full max-h-[380px] w-full rounded-xl border border-line bg-ink object-cover sm:row-span-2"
+                  />
+                )}
+                {images.map((img) => (
+                  <button
+                    key={img}
+                    type="button"
+                    onClick={() => onZoom(img, plainTitle)}
+                    aria-label={`${plainTitle} — expand image`}
+                    className="group relative overflow-hidden rounded-xl border border-line bg-panel text-left"
+                  >
+                    <img
+                      src={asset(img)}
+                      alt={plainTitle}
+                      loading="lazy"
+                      className={cn(
+                        "aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
+                        img.includes("photobooth") || img.includes("starfield") ? "object-center" : "object-top",
+                      )}
+                    />
+                    <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
+                      <ExpandIcon className="size-3" />
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* External Links */}
+          {item.links && item.links.length > 0 && (
+            <div className="flex flex-wrap gap-2 border-t border-line/70 pt-5">
+              {item.links.map((l) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-full border border-line bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-brand hover:text-brand"
+                >
+                  {l.label}
+                  <ArrowUpRightIcon className="size-3.5" />
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      </DialogContent>
+    </Dialog>
+  )
+}
+
+function CompactModalCard({
+  item,
+  onOpenDetail,
+}: {
+  item: CampaignItem
+  onOpenDetail: (item: CampaignItem) => void
+}) {
+  const plainTitle = item.title.replace(/\n/g, " ")
+  const hasDetail = Boolean(item.details)
+
+  return (
+    <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition-colors hover:border-ink/30">
+      {/* Representative cover image */}
+      {item.cover && (
+        <button
+          type="button"
+          onClick={() => hasDetail && onOpenDetail(item)}
+          aria-label={`${plainTitle} — ${item.detailCta ?? "View details"}`}
+          className="group relative aspect-[16/10] w-full overflow-hidden border-b border-line bg-panel text-left"
+        >
+          <img
+            src={asset(item.cover)}
+            alt={plainTitle}
+            loading="lazy"
+            className={cn(
+              "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]",
+              item.cover.includes("starfield") ? "object-center" : "object-top",
+            )}
+          />
+          {item.mediaBadge && (
+            <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
+              {item.video && <PlayIcon className="size-3 fill-current" />}
+              {item.mediaBadge}
+            </span>
+          )}
+        </button>
+      )}
+
+      {/* Clean scannable body */}
+      <div className="flex flex-1 flex-col p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
+          <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
+          {item.period && <span className="text-subtle tabular-nums">{item.period}</span>}
+        </div>
+
+        <h4 className="mt-2.5 whitespace-pre-line text-[18px] leading-[1.35] font-extrabold tracking-[-0.02em] text-ink sm:text-[19px]">
+          {item.title}
+        </h4>
+        <p className="mt-2.5 text-[14.5px] leading-[1.65] text-body">{item.summary}</p>
+
+        {/* Upfront headline KPIs */}
+        <dl className={cn("mt-5 grid gap-2", item.metrics.length === 1 ? "grid-cols-1" : "grid-cols-2")}>
+          {item.metrics.map((m, idx) => (
+            <div
+              key={m.label}
+              className={cn(
+                "min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
+                item.metrics.length === 3 && idx === 0 && "col-span-2",
+              )}
+            >
+              <dd
+                className={cn(
+                  "leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
+                  item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
+                )}
+              >
+                {m.value}
+              </dd>
+              <dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-subtle">{m.label}</dt>
+            </div>
+          ))}
+        </dl>
+
+        {/* If no detail modal (e.g. Thai Festival), show concise bullets directly */}
+        {!hasDetail && item.highlights.length > 0 && (
+          <ul className="mt-5 flex-1 space-y-2.5">
+            {item.highlights.map((h, i) => (
+              <li key={i} className="flex gap-2.5 text-[14px] leading-[1.65] text-body">
+                <span aria-hidden className="mt-[10px] size-1 shrink-0 rounded-full bg-brand" />
+                <span>
+                  <RichText text={h} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {/* Detail modal trigger button */}
+        {hasDetail && (
+          <div className="mt-auto pt-5">
+            <button
+              type="button"
+              onClick={() => onOpenDetail(item)}
+              className="group inline-flex w-full items-center justify-between rounded-xl border border-line bg-white px-4 py-2.5 text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
+            >
+              <span>{item.detailCta ?? "View booth details"}</span>
+              <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-0.5" />
+            </button>
+          </div>
+        )}
+      </div>
+    </article>
+  )
+}
+
 export function Work() {
   const { t } = useLang()
   const w = t.work
   const [filter, setFilter] = useState<string>("__all")
   const [zoom, setZoom] = useState<{ src: string; title: string } | null>(null)
+  const [detail, setDetail] = useState<CampaignItem | null>(null)
 
   const activeFilter = filter === "__all" || w.categories.some((c) => c.id === filter) ? filter : "__all"
   const visible = w.categories.filter((c) => activeFilter === "__all" || c.id === activeFilter)
@@ -400,7 +663,17 @@ export function Work() {
                   </div>
                 </div>
 
-                {cat.layout === "stacked" ? (
+                {cat.layout === "modal-cards" ? (
+                  <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                    {cat.campaigns.map((camp) => (
+                      <CompactModalCard
+                        key={camp.id}
+                        item={camp}
+                        onOpenDetail={(selected) => setDetail(selected)}
+                      />
+                    ))}
+                  </div>
+                ) : cat.layout === "stacked" ? (
                   <div className="space-y-5">
                     {cat.campaigns.map((camp) => (
                       <CampaignCard
@@ -453,6 +726,13 @@ export function Work() {
           })}
         </div>
       </div>
+
+      {/* Booth planning & media detail modal */}
+      <CampaignDetailModal
+        item={detail}
+        onClose={() => setDetail(null)}
+        onZoom={(src, title) => setZoom({ src, title })}
+      />
 
       {/* Lightbox for expanding campaign creatives */}
       <Dialog open={Boolean(zoom)} onOpenChange={(o) => !o && setZoom(null)}>
