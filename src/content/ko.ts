@@ -147,8 +147,11 @@ export const ko: Content = {
             ],
             cover: "work/airasia-goout.jpg",
             gallery: ["work/airasia-goout.jpg", "work/airasia-goout-photobooth.jpg"],
-            video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
-            mediaBadge: "영상 · 사진 2장",
+            videos: [
+              { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg", caption: "현장 부스 리캡" },
+              { src: "work/airasia-goout-activity.mp4", poster: "work/airasia-goout-activity-poster.jpg", caption: "메인 스테이지 럭키드로우 (항공권 추첨)" },
+            ],
+            mediaBadge: "영상 2편 · 사진 2장",
             detailCta: "부스 상세 기획·영상 보기",
             details: {
               venue: "태안 몽산포 해변 (제19회 고아웃 캠프 코리아)",

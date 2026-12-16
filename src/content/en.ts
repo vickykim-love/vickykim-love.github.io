@@ -147,8 +147,11 @@ export const en: Content = {
             ],
             cover: "work/airasia-goout.jpg",
             gallery: ["work/airasia-goout.jpg", "work/airasia-goout-photobooth.jpg"],
-            video: { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg" },
-            mediaBadge: "Video · 2 photos",
+            videos: [
+              { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg", caption: "On-site Booth Recap" },
+              { src: "work/airasia-goout-activity.mp4", poster: "work/airasia-goout-activity-poster.jpg", caption: "Main Stage Lucky Draw (Flight Ticket)" },
+            ],
+            mediaBadge: "2 videos · 2 photos",
             detailCta: "View booth plan & video",
             details: {
               venue: "Mongsanpo Beach, Taean (19th GO OUT CAMP Korea)",

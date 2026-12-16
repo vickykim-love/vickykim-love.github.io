@@ -76,7 +76,8 @@ export interface CampaignItem {
   highlights: RichText[]
   cover?: string
   gallery?: string[]
-  video?: { src: string; poster?: string }
+  video?: { src: string; poster?: string; caption?: string }
+  videos?: { src: string; poster?: string; caption?: string }[]
   reel?: ReelPreview
   reels?: ReelPreview[]
   igProfile?: IgProfilePreview

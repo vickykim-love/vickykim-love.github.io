@@ -365,6 +365,7 @@ function CampaignDetailModal({
   if (!item) return null
   const plainTitle = item.title.replace(/\n/g, " ")
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
+  const videos = item.videos?.length ? item.videos : item.video ? [item.video] : []
 
   return (
     <Dialog open={Boolean(item)} onOpenChange={(o) => !o && onClose()}>
@@ -444,48 +445,99 @@ function CampaignDetailModal({
             </div>
           )}
 
-          {/* Gallery & Video */}
-          {(item.video || images.length > 0) && (
+          {/* Gallery & Videos */}
+          {(videos.length > 0 || images.length > 0) && (
             <div>
               <h4 className="mb-3.5 text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
                 {item.details?.mediaTitle ?? "On-site Gallery"}
               </h4>
-              <div className={cn("grid gap-3", item.video ? "sm:grid-cols-2" : "sm:grid-cols-2")}>
-                {item.video && (
-                  <video
-                    src={asset(item.video.src)}
-                    poster={item.video.poster ? asset(item.video.poster) : undefined}
-                    controls
-                    playsInline
-                    preload="metadata"
-                    className="h-full max-h-[380px] w-full rounded-xl border border-line bg-ink object-cover sm:row-span-2"
-                  />
-                )}
-                {images.map((img) => (
-                  <button
-                    key={img}
-                    type="button"
-                    onClick={() => onZoom(img, plainTitle)}
-                    aria-label={`${plainTitle} — expand image`}
-                    className="group relative overflow-hidden rounded-xl border border-line bg-panel text-left"
-                  >
-                    <img
-                      src={asset(img)}
-                      alt={plainTitle}
-                      loading="lazy"
-                      className={cn(
-                        "aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
-                        img.includes("photobooth") || img.includes("starfield") || img.includes("thai-brochure") || img.includes("thai-booth")
-                          ? "object-center"
-                          : "object-top",
-                      )}
+              {videos.length >= 2 ? (
+                <div className="space-y-3">
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {videos.map((v) => (
+                      <div key={v.src} className="overflow-hidden rounded-xl border border-line bg-ink">
+                        <video
+                          src={asset(v.src)}
+                          poster={v.poster ? asset(v.poster) : undefined}
+                          controls
+                          playsInline
+                          preload="metadata"
+                          className="max-h-[360px] w-full bg-ink object-cover"
+                        />
+                        {v.caption && (
+                          <p className="bg-panel px-3 py-2 text-xs font-semibold text-body">{v.caption}</p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                  {images.length > 0 && (
+                    <div className="grid gap-3 sm:grid-cols-2">
+                      {images.map((img) => (
+                        <button
+                          key={img}
+                          type="button"
+                          onClick={() => onZoom(img, plainTitle)}
+                          aria-label={`${plainTitle} — expand image`}
+                          className="group relative overflow-hidden rounded-xl border border-line bg-panel text-left"
+                        >
+                          <img
+                            src={asset(img)}
+                            alt={plainTitle}
+                            loading="lazy"
+                            className={cn(
+                              "aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
+                              img.includes("photobooth") || img.includes("starfield") || img.includes("thai-brochure") || img.includes("thai-booth")
+                                ? "object-center"
+                                : "object-top",
+                            )}
+                          />
+                          <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
+                            <ExpandIcon className="size-3" />
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {videos.map((v) => (
+                    <video
+                      key={v.src}
+                      src={asset(v.src)}
+                      poster={v.poster ? asset(v.poster) : undefined}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      className="h-full max-h-[380px] w-full rounded-xl border border-line bg-ink object-cover sm:row-span-2"
                     />
-                    <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
-                      <ExpandIcon className="size-3" />
-                    </span>
-                  </button>
-                ))}
-              </div>
+                  ))}
+                  {images.map((img) => (
+                    <button
+                      key={img}
+                      type="button"
+                      onClick={() => onZoom(img, plainTitle)}
+                      aria-label={`${plainTitle} — expand image`}
+                      className="group relative overflow-hidden rounded-xl border border-line bg-panel text-left"
+                    >
+                      <img
+                        src={asset(img)}
+                        alt={plainTitle}
+                        loading="lazy"
+                        className={cn(
+                          "aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
+                          img.includes("photobooth") || img.includes("starfield") || img.includes("thai-brochure") || img.includes("thai-booth")
+                            ? "object-center"
+                            : "object-top",
+                        )}
+                      />
+                      <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
+                        <ExpandIcon className="size-3" />
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           )}
 
@@ -543,7 +595,7 @@ function CompactModalCard({
           />
           {item.mediaBadge && (
             <span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
-              {item.video && <PlayIcon className="size-3 fill-current" />}
+              {(item.video || item.videos?.length) && <PlayIcon className="size-3 fill-current" />}
               {item.mediaBadge}
             </span>
           )}
