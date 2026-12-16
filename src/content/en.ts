@@ -594,6 +594,8 @@ export const en: Content = {
           "Naver Search Ads",
           "Naver Guaranteed Display Ads",
           "Kakao Business Center",
+          "Upfluence",
+          "CapCut",
           "Google Sheets",
           "Microsoft Excel",
           "Microsoft Teams",

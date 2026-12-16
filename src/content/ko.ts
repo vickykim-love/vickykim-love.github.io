@@ -594,6 +594,8 @@ export const ko: Content = {
           "네이버 검색광고",
           "네이버 보장형광고",
           "카카오비즈니스센터",
+          "업플루언스 (Upfluence)",
+          "캡컷 (CapCut)",
           "구글 시트 (Google Sheets)",
           "Microsoft Excel",
           "Microsoft Teams",
