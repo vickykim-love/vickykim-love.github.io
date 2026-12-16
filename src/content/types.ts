@@ -42,6 +42,15 @@ export interface ReelPreview {
   badge?: string
 }
 
+export interface IgProfilePreview {
+  href: string
+  handle: string
+  displayName: string
+  statsLabel: string
+  bio: string
+  tiles: string[]
+}
+
 export interface CampaignItem {
   id: string
   brand: string
@@ -55,6 +64,8 @@ export interface CampaignItem {
   video?: { src: string; poster?: string }
   reel?: ReelPreview
   reels?: ReelPreview[]
+  igProfile?: IgProfilePreview
+  footnote?: string
   links?: { href: string; label: string }[]
   tags?: string[]
 }

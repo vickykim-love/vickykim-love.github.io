@@ -1,10 +1,10 @@
 import { useState } from "react"
-import { ArrowUpRightIcon, ExpandIcon, PlayIcon } from "lucide-react"
+import { ArrowUpRightIcon, BadgeCheckIcon, ExpandIcon, PlayIcon } from "lucide-react"
 import { InstagramIcon, RichText, SectionHeading } from "@/components/primitives"
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { asset } from "@/content/site"
-import type { CampaignItem, ReelPreview } from "@/content/types"
+import type { CampaignItem, IgProfilePreview, ReelPreview } from "@/content/types"
 import { useLang } from "@/i18n/LanguageProvider"
 import { cn } from "@/lib/utils"
 
@@ -79,6 +79,75 @@ function PhoneReelMockup({
   )
 }
 
+function PhoneIgProfileMockup({
+  profile,
+  title,
+}: {
+  profile: IgProfilePreview
+  title: string
+}) {
+  return (
+    <a
+      href={profile.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${title} — open ${profile.handle} on Instagram`}
+      className="group relative mx-auto block w-[168px] transition-transform duration-300 hover:-translate-y-1 sm:w-[178px]"
+    >
+      <div className="relative overflow-hidden rounded-[32px] border-[5px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)]">
+        {/* Dynamic Island */}
+        <span
+          aria-hidden
+          className="pointer-events-none absolute top-2 left-1/2 z-20 h-3 w-14 -translate-x-1/2 rounded-full bg-ink"
+        />
+
+        {/* 9:16 Instagram profile screen */}
+        <div className="relative flex aspect-[9/16] w-full flex-col overflow-hidden rounded-[26px] bg-white pt-6 text-left text-ink">
+          {/* Top handle bar */}
+          <div className="flex items-center justify-center gap-1 border-b border-line/70 px-3 pb-1.5">
+            <span className="truncate text-[10.5px] font-bold tracking-tight">{profile.handle}</span>
+            <BadgeCheckIcon className="size-3 shrink-0 fill-[#0095f6] text-white" />
+          </div>
+
+          {/* Avatar + header */}
+          <div className="px-2.5 pt-2.5 pb-2">
+            <div className="flex items-center gap-2">
+              <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand text-[9px] font-black tracking-tight text-white ring-2 ring-brand/20">
+                AirAsia
+              </span>
+              <div className="min-w-0">
+                <p className="truncate text-[10px] font-bold text-ink">{profile.displayName}</p>
+                <p className="truncate text-[9px] font-semibold text-subtle">{profile.statsLabel}</p>
+              </div>
+            </div>
+            <p className="mt-1.5 line-clamp-2 text-[8.5px] leading-[1.35] text-body">{profile.bio}</p>
+            <div className="mt-1.5 grid grid-cols-2 gap-1 text-center text-[8.5px] font-bold">
+              <span className="rounded-md bg-ink py-1 text-white transition-colors group-hover:bg-brand">
+                Instagram ↗
+              </span>
+              <span className="rounded-md bg-panel py-1 text-ink">Official</span>
+            </div>
+          </div>
+
+          {/* Mini 3x2 feed grid */}
+          <div className="mt-auto grid flex-1 grid-cols-3 gap-[1.5px] bg-line/60">
+            {profile.tiles.slice(0, 6).map((tile) => (
+              <div key={tile} className="overflow-hidden bg-panel">
+                <img
+                  src={asset(tile)}
+                  alt={profile.displayName}
+                  loading="lazy"
+                  className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </a>
+  )
+}
+
 function CampaignCard({
   item,
   wide,
@@ -92,7 +161,7 @@ function CampaignCard({
 }) {
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
   const reels = item.reels?.length ? item.reels : item.reel ? [item.reel] : []
-  const hasMedia = Boolean(reels.length > 0 || item.video || images.length > 0)
+  const hasMedia = Boolean(item.igProfile || reels.length > 0 || item.video || images.length > 0)
   const plainTitle = item.title.replace(/\n/g, " ")
 
   return (
@@ -107,13 +176,15 @@ function CampaignCard({
         <div
           className={cn(
             "relative flex flex-col gap-2.5 bg-panel",
-            reels.length > 0 ? "items-center justify-center px-5 py-6" : "p-3",
+            item.igProfile || reels.length > 0 ? "items-center justify-center px-5 py-6" : "p-3",
             wide
               ? "justify-center border-b border-line lg:border-r lg:border-b-0 lg:p-6"
               : "border-b border-line",
           )}
         >
-          {reels.length > 0 ? (
+          {item.igProfile ? (
+            <PhoneIgProfileMockup profile={item.igProfile} title={plainTitle} />
+          ) : reels.length > 0 ? (
             <div className={cn("w-full", reels.length >= 2 && "grid grid-cols-2 items-center gap-3.5 sm:gap-5")}>
               {reels.map((r) => (
                 <PhoneReelMockup
@@ -241,9 +312,16 @@ function CampaignCard({
           ))}
         </ul>
 
+        {/* Footnote (if present) */}
+        {item.footnote && (
+          <p className="mt-4 border-t border-line/70 pt-3 text-[12px] leading-[1.55] text-subtle">
+            {item.footnote}
+          </p>
+        )}
+
         {/* External links only (tags removed to keep cards clean and uncluttered) */}
         {item.links && item.links.length > 0 && (
-          <div className="mt-5 flex flex-wrap gap-2 border-t border-line/70 pt-4">
+          <div className={cn("mt-4 flex flex-wrap gap-2", !item.footnote && "mt-5 border-t border-line/70 pt-4")}>
             {item.links.map((l) => (
               <a
                 key={l.href}
