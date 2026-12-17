@@ -2,12 +2,25 @@
   "name": "ChaeYoung Kim — Brand & Performance Marketer",
   "short_name": "ChaeYoung Kim",
   "description": "Bilingual (EN/KO) Brand & Performance Marketer portfolio. Senior Marketing Executive at AirAsia, based in Sydney.",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#232529",
   "lang": "en",
+  "shortcuts": [
+    {
+      "name": "Resume (PDF)",
+      "short_name": "Resume",
+      "url": "./ChaeYoung_Kim_Resume.pdf"
+    },
+    {
+      "name": "Selected Work",
+      "short_name": "Work",
+      "url": "./#work"
+    }
+  ],
   "icons": [
     {
       "src": "./favicon.svg",
