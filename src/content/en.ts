@@ -521,11 +521,12 @@ export const en: Content = {
     paragraphs: [
       "I treat data like a **cheat sheet** that shows what customers are actually thinking. Starting on e-commerce performance at Cafe24 and THE SMC GROUP taught me to build every campaign around a testable hypothesis.",
       "Moving to UM Worldwide (Spotify KR) and then in-house at **AirAsia** gave me the other half: managing regional brand campaigns, agency budgets, offline activations and cross-functional launches at scale.",
-      "Now based in **Pyrmont, Sydney** and working natively in **Korean and English**, I bring both sides together: brand storytelling that holds attention, backed by conversion, CRM and cost discipline.",
+      "Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (valid until Jul 2027, followed by 2-year Graduate Visa work rights) and working in **Korean and English**, I bring both sides together for Australia and APAC roles: brand storytelling that holds attention, backed by conversion, CRM and cost discipline.",
     ],
     factsLabel: "At a glance",
     facts: [
       { label: "Based in", value: "Pyrmont, Sydney, Australia" },
+      { label: "Work rights", value: "Full-time work rights in Australia (through Jul 2027, followed by 2-year Graduate Visa)" },
       { label: "Current role", value: "Senior Marketing Executive, AirAsia" },
       { label: "Languages", value: "Korean (Native), English (Professional)" },
       { label: "Credentials", value: "Accredited Search Ads Marketer (Grade 1), Google Ads, GAIQ" },
@@ -670,7 +671,7 @@ export const en: Content = {
     label: "Contact",
     heading: "Let's connect",
     headingAccent: "on marketing & growth.",
-    body: "Based in Sydney and always happy to connect on brand marketing, media planning or performance growth across APAC and Korea. Reach out by email or LinkedIn.",
+    body: "Based in Sydney with full-time Australian work rights, and always happy to connect on brand marketing, media planning or performance growth across Australia, Korea and APAC. Reach out by email or LinkedIn.",
     emailCta: "Email ChaeYoung",
     linkedinCta: "LinkedIn",
     instagramCta: "Instagram",
