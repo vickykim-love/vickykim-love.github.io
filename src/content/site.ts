@@ -7,7 +7,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/victoria-cy-kim/",
   instagram: "https://www.instagram.com/vickyful_/",
   /** Put a PDF in /public (e.g. public/resume.pdf) and set "resume.pdf". Empty = print-to-PDF fallback. */
-  resumeFile: "",
+  resumeFile: "ChaeYoung_Kim_Resume.pdf",
   /** Put a portrait in /public (e.g. public/vicky.jpg) and set "vicky.jpg". Empty = monogram placeholder. */
   photoFile: "vicky.jpg",
 } as const
