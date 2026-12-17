@@ -59,7 +59,7 @@ export const en: Content = {
     label: "Current role",
     title: "Senior\nMarketing Executive",
     company: "AirAsia",
-    meta: "Nov 2023 to present · Promoted Feb 2026 · Marketing (Korea)",
+    meta: "Nov 2023 to present · Promoted Feb 2026 · Hybrid",
     summary: [
       "I own Korea market growth across **AirAsia Airline**, the **AirAsia app** and **Trip.com OTA**, connecting brand moments with commercial revenue.",
       "Promoted to Senior Marketing Executive in February 2026 after lifting Korea web & app traffic **+47.8% YoY**, growing flown revenue **+23% YoY** and cutting agency production fees to zero.",
@@ -540,7 +540,7 @@ export const en: Content = {
         period: "Nov 2023 – Present",
         title: "Senior Marketing Executive",
         org: "AirAsia",
-        location: "Promoted from Marketing Executive (Feb 2026) · Marketing (Korea)",
+        location: "Promoted from Marketing Executive (Feb 2026) · Hybrid",
         current: true,
         bullets: [
           "Own Korea full-funnel marketing across AirAsia Airline, the AirAsia app and Trip.com OTA: tactical promotions, local paid media, KOLs, offline activations and ancillary growth.",
@@ -601,14 +601,13 @@ export const en: Content = {
       {
         name: "Analytics & operations",
         items: [
-          "Google Analytics",
-          "POS Sales Tracking",
+          "Google Analytics (GA4)",
+          "Web & App Funnel Tracking",
           "A/B Testing",
           "SEO & Localisation",
           "OTA Campaigns (Trip.com)",
           "Agency Negotiation",
           "Budget & Invoice Tracking",
-          "Microsoft Excel",
         ],
       },
       {
@@ -634,9 +633,6 @@ export const en: Content = {
           "CapCut",
           "Google Sheets",
           "Microsoft Excel",
-          "Microsoft Teams",
-          "Microsoft Outlook",
-          "Slack",
         ],
       },
     ],

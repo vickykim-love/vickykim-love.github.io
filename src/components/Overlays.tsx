@@ -26,7 +26,7 @@ export function EmailDialog() {
         if (!open) setCopied(false)
       }}
     >
-      <DialogContent className="gap-0 overflow-hidden rounded-2xl border-0 p-0 sm:max-w-md [&>button:last-child]:top-4 [&>button:last-child]:right-4 [&>button:last-child]:rounded-full [&>button:last-child]:bg-white/15 [&>button:last-child]:p-1.5 [&>button:last-child]:text-white [&>button:last-child]:opacity-100 [&>button:last-child]:hover:bg-white/25">
+      <DialogContent className="gap-0 overflow-hidden rounded-2xl border-0 p-0 sm:max-w-md [&>button:last-child]:top-3 [&>button:last-child]:right-3 [&>button:last-child]:bg-white/15 [&>button:last-child]:text-white [&>button:last-child]:opacity-100 [&>button:last-child]:hover:bg-white/25">
         <div className="relative bg-ink px-6 pt-7 pb-6 text-white">
           <div aria-hidden className="absolute bottom-0 left-0 h-1 w-24 bg-brand" />
           <span className="grid size-11 place-items-center rounded-xl bg-brand">

@@ -56,7 +56,7 @@ function Dashboard() {
   return (
     <div
       ref={ref}
-      className="w-[min(310px,calc(100vw-3rem))] rounded-2xl border border-line bg-white p-5 shadow-[0_24px_60px_-20px_rgb(35_37_41/0.4)] sm:w-[320px]"
+      className="mx-auto w-full max-w-[340px] rounded-2xl border border-line bg-white p-5 shadow-[0_24px_60px_-20px_rgb(35_37_41/0.4)] sm:w-[328px] lg:mx-0"
     >
       <p className="text-sm font-bold text-ink">{d.title}</p>
       <p className="text-xs text-subtle">{d.revenue}</p>
@@ -97,12 +97,12 @@ function Dashboard() {
           />
         ))}
       </div>
-      <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5">
+      <ul className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2">
         {d.channels.map((c, i) => (
-          <li key={c.name} className="flex items-center gap-1.5 text-[11px] text-body">
+          <li key={c.name} className="flex min-w-0 items-center gap-1.5 text-[11px] text-body">
             <span className="size-2 shrink-0 rounded-[2px]" style={{ background: CHANNEL_COLOURS[i] }} />
             <span className="truncate">{c.name}</span>
-            <span className="ml-auto font-semibold text-ink tabular-nums">{c.value}</span>
+            <span className="ml-auto shrink-0 font-semibold text-ink tabular-nums">{c.value}</span>
           </li>
         ))}
       </ul>
@@ -145,8 +145,8 @@ export function Hero() {
       <div aria-hidden className="absolute top-0 right-0 h-[90px] w-[150px] bg-brand sm:h-[120px] sm:w-[220px]" />
       <div aria-hidden className="absolute top-[90px] right-[150px] hidden h-[34px] w-[34px] bg-ink sm:top-[120px] sm:right-[220px] sm:block" />
 
-      <div className="wrap relative grid items-end gap-14 pt-14 pb-0 sm:pt-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10">
-        <div className="pb-12 lg:pb-20">
+      <div className="wrap relative grid items-end gap-10 pt-10 pb-0 sm:pt-20 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10">
+        <div className="pb-4 sm:pb-12 lg:pb-20">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p className="eyebrow inline-flex items-center gap-1.5 text-brand">
               <MapPinIcon className="size-3.5" /> {h.location}
@@ -181,15 +181,15 @@ export function Hero() {
             {h.specialties}
           </p>
 
-          <div className="no-print mt-8 flex flex-wrap gap-3 animate-in fade-in fill-mode-both delay-500 duration-700">
-            <Button onClick={openEmail} className="h-11 rounded-lg bg-brand px-5 font-semibold text-white hover:bg-brand-dark">
+          <div className="no-print mt-7 grid grid-cols-2 gap-2.5 animate-in fade-in fill-mode-both delay-500 duration-700 sm:mt-8 sm:flex sm:flex-wrap sm:gap-3">
+            <Button onClick={openEmail} className="col-span-2 h-11 rounded-lg bg-brand px-5 font-semibold text-white hover:bg-brand-dark sm:col-span-1">
               <MailIcon /> {h.ctaEmail}
             </Button>
             <Button
               variant="outline"
               nativeButton={false}
               render={<a href={site.linkedin} target="_blank" rel="noopener noreferrer" />}
-              className="h-11 rounded-lg border-2 border-ink px-5 font-semibold text-ink hover:bg-ink hover:text-white"
+              className="h-11 rounded-lg border-2 border-ink px-4 font-semibold text-ink hover:bg-ink hover:text-white sm:px-5"
             >
               <LinkedInIcon className="size-4" /> {h.ctaLinkedIn}
             </Button>
@@ -197,7 +197,7 @@ export function Hero() {
               variant="outline"
               nativeButton={false}
               render={<a href={site.instagram} target="_blank" rel="noopener noreferrer" />}
-              className="h-11 rounded-lg border-2 border-ink px-5 font-semibold text-ink hover:bg-ink hover:text-white"
+              className="h-11 rounded-lg border-2 border-ink px-4 font-semibold text-ink hover:bg-ink hover:text-white sm:px-5"
             >
               <InstagramIcon className="size-4" /> {h.ctaInstagram}
             </Button>
@@ -205,11 +205,11 @@ export function Hero() {
         </div>
 
         {/* visual */}
-        <div className="relative pb-16 lg:pb-20">
+        <div className="relative pb-12 sm:pb-16 lg:pb-20">
           <div className="animate-in fade-in zoom-in-95 fill-mode-both delay-200 duration-1000">
             <Portrait />
           </div>
-          <div className="relative z-10 -mt-32 animate-in fade-in slide-in-from-bottom-8 fill-mode-both delay-700 duration-1000 sm:-mt-48 lg:absolute lg:bottom-12 lg:-left-6 lg:mt-0 xl:-left-14">
+          <div className="relative z-10 -mt-16 px-2 animate-in fade-in slide-in-from-bottom-8 fill-mode-both delay-700 duration-1000 sm:-mt-32 sm:px-0 lg:absolute lg:bottom-12 lg:-left-6 lg:mt-0 xl:-left-14">
             <Dashboard />
           </div>
         </div>

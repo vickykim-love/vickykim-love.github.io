@@ -1,7 +1,7 @@
-import { useState } from "react"
-import { ArrowRightIcon, ArrowUpRightIcon, BadgeCheckIcon, ExpandIcon, MapPinIcon, PlayIcon, UsersIcon } from "lucide-react"
+import { useEffect, useRef, useState } from "react"
+import { ArrowRightIcon, ArrowUpRightIcon, BadgeCheckIcon, ExpandIcon, MapPinIcon, PlayIcon, UsersIcon, XIcon } from "lucide-react"
 import { InstagramIcon, RichText, SectionHeading } from "@/components/primitives"
-import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
+import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { asset } from "@/content/site"
 import type { CampaignItem, IgProfilePreview, ReelPreview } from "@/content/types"
@@ -33,15 +33,15 @@ function PhoneReelMockup({
       )}
     >
       {/* iPhone outer frame */}
-      <div className="relative overflow-hidden rounded-[32px] border-[5px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)]">
+      <div className="relative overflow-hidden rounded-[24px] border-[4px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)] sm:rounded-[32px] sm:border-[5px]">
         {/* Dynamic Island */}
         <span
           aria-hidden
-          className="pointer-events-none absolute top-2 left-1/2 z-20 h-3 w-14 -translate-x-1/2 rounded-full bg-ink"
+          className="pointer-events-none absolute top-1.5 left-1/2 z-20 h-2.5 w-11 -translate-x-1/2 rounded-full bg-ink sm:top-2 sm:h-3 sm:w-14"
         />
 
         {/* 9:16 screen */}
-        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[26px] bg-ink">
+        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[20px] bg-ink sm:rounded-[26px]">
           <img
             src={asset(reel.poster)}
             alt={`${title} — ${reel.handle}`}
@@ -52,11 +52,11 @@ function PhoneReelMockup({
           {/* Top & bottom legibility scrim */}
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/35 via-transparent via-45% to-black/82"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/40 via-transparent via-45% to-black/90"
           />
 
           {/* Top Reels indicator */}
-          <div className="absolute top-6 left-2.5 z-10 inline-flex items-center gap-1 rounded-full bg-black/50 px-2 py-0.5 text-[9.5px] font-semibold text-white backdrop-blur-sm">
+          <div className="absolute top-5 left-2 z-10 inline-flex items-center gap-1 rounded-full bg-black/55 px-2 py-0.5 text-[9.5px] font-semibold text-white backdrop-blur-sm sm:top-6 sm:left-2.5">
             <InstagramIcon className="size-2.5 shrink-0" />
             <span>{reel.badge ?? "Reels"}</span>
           </div>
@@ -94,15 +94,15 @@ function PhoneIgProfileMockup({
       aria-label={`${title} — open ${profile.handle} on Instagram`}
       className="group relative mx-auto block w-[168px] transition-transform duration-300 hover:-translate-y-1 sm:w-[178px]"
     >
-      <div className="relative overflow-hidden rounded-[32px] border-[5px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)]">
+      <div className="relative overflow-hidden rounded-[24px] border-[4px] border-ink bg-ink shadow-[0_20px_44px_-16px_rgb(35_37_41/0.42)] sm:rounded-[32px] sm:border-[5px]">
         {/* Dynamic Island */}
         <span
           aria-hidden
-          className="pointer-events-none absolute top-2 left-1/2 z-20 h-3 w-14 -translate-x-1/2 rounded-full bg-ink"
+          className="pointer-events-none absolute top-1.5 left-1/2 z-20 h-2.5 w-11 -translate-x-1/2 rounded-full bg-ink sm:top-2 sm:h-3 sm:w-14"
         />
 
         {/* 9:16 Instagram profile screen */}
-        <div className="relative flex aspect-[9/16] w-full flex-col overflow-hidden rounded-[26px] bg-white pt-6 text-left text-ink">
+        <div className="relative flex aspect-[9/16] w-full flex-col overflow-hidden rounded-[20px] bg-white pt-5 text-left text-ink sm:rounded-[26px] sm:pt-6">
           {/* Top handle bar */}
           <div className="flex items-center justify-center gap-1 border-b border-line/70 px-3 pb-1.5">
             <span className="truncate text-[10.5px] font-bold tracking-tight">{profile.handle}</span>
@@ -185,7 +185,7 @@ function CampaignCard({
           {item.igProfile ? (
             <PhoneIgProfileMockup profile={item.igProfile} title={plainTitle} />
           ) : reels.length > 0 ? (
-            <div className={cn("w-full", reels.length >= 2 && "grid grid-cols-2 items-center gap-3.5 sm:gap-5")}>
+            <div className={cn("w-full", reels.length >= 2 && "grid grid-cols-2 items-center gap-3 sm:gap-5")}>
               {reels.map((r) => (
                 <PhoneReelMockup
                   key={r.href}
@@ -239,8 +239,8 @@ function CampaignCard({
                     loading="lazy"
                     className={cn(
                       "w-full transition-transform duration-300 group-hover:scale-[1.02]",
-                      img.includes("veilment")
-                        ? "h-auto object-contain"
+                      img.includes("veilment") || img.includes("cafe24-furniture")
+                        ? "h-auto bg-panel/40 object-contain"
                         : cn(
                             "object-cover",
                             img.includes("photobooth") || img.includes("starfield") || img.includes("airasia-ad")
@@ -269,7 +269,7 @@ function CampaignCard({
       )}
 
       {/* Body */}
-      <div className="flex flex-1 flex-col p-6">
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
           <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
           {item.period && <span className="text-subtle tabular-nums">{item.period}</span>}
@@ -296,13 +296,17 @@ function CampaignCard({
               key={m.label}
               className={cn(
                 "min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
-                !wide && !spacious && item.metrics.length === 3 && idx === 0 && "col-span-2",
+                item.metrics.length === 3 && idx === 0 && (wide || spacious ? "max-sm:col-span-2" : "col-span-2"),
               )}
             >
               <dd
                 className={cn(
                   "leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
-                  !wide && !spacious && item.metrics.length === 3 && idx === 0 ? "text-2xl sm:text-[26px]" : "text-lg sm:text-xl",
+                  item.metrics.length === 3 && idx === 0
+                    ? wide || spacious
+                      ? "max-sm:text-2xl text-lg sm:text-xl"
+                      : "text-2xl sm:text-[26px]"
+                    : "text-lg sm:text-xl",
                 )}
               >
                 {m.value}
@@ -362,6 +366,15 @@ function CampaignDetailModal({
   onClose: () => void
   onZoom: (img: string, title: string) => void
 }) {
+  const closeBtnRef = useRef<HTMLButtonElement>(null)
+  const bodyRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (item && bodyRef.current) {
+      bodyRef.current.scrollTop = 0
+    }
+  }, [item])
+
   if (!item) return null
   const plainTitle = item.title.replace(/\n/g, " ")
   const images = item.gallery?.length ? item.gallery : item.cover ? [item.cover] : []
@@ -369,31 +382,46 @@ function CampaignDetailModal({
 
   return (
     <Dialog open={Boolean(item)} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-h-[88dvh] max-w-4xl gap-0 overflow-y-auto rounded-2xl border border-line bg-white p-0 sm:max-w-4xl">
-        {/* Header */}
-        <div className="border-b border-line bg-panel/60 px-6 py-6 sm:px-8">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold">
-            <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
-            {item.period && <span className="text-subtle tabular-nums">· {item.period}</span>}
+      <DialogContent
+        showCloseButton={false}
+        initialFocus={closeBtnRef}
+        className="flex max-h-[90dvh] max-w-4xl flex-col gap-0 overflow-hidden rounded-2xl border border-line bg-white p-0 sm:max-w-4xl"
+      >
+        {/* Pinned Header */}
+        <div className="shrink-0 border-b border-line bg-panel/60 px-5 py-4 sm:px-8 sm:py-6">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold">
+                <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
+                {item.period && <span className="text-subtle tabular-nums">· {item.period}</span>}
+              </div>
+              <DialogTitle className="mt-1.5 text-xl leading-tight font-extrabold tracking-[-0.02em] text-ink sm:mt-2 sm:text-[26px]">
+                {plainTitle}
+              </DialogTitle>
+            </div>
+            <DialogClose
+              ref={closeBtnRef}
+              aria-label="Close"
+              className="-mt-1 -mr-1 grid size-11 shrink-0 place-items-center rounded-full border border-line bg-white text-ink transition-colors hover:border-brand hover:text-brand"
+            >
+              <XIcon className="size-5" />
+            </DialogClose>
           </div>
-          <DialogTitle className="mt-2 text-2xl leading-tight font-extrabold tracking-[-0.02em] text-ink sm:text-[26px]">
-            {plainTitle}
-          </DialogTitle>
-          <DialogDescription className="mt-2.5 max-w-2xl text-[15px] leading-[1.68] text-body">
+          <DialogDescription className="mt-2 max-w-2xl text-[14px] leading-[1.6] text-body sm:mt-2.5 sm:text-[15px] sm:leading-[1.68]">
             {item.summary}
           </DialogDescription>
 
           {(item.details?.venue || item.details?.target) && (
-            <div className="mt-4 flex flex-wrap gap-2 text-xs font-medium text-body">
+            <div className="mt-3 flex flex-wrap gap-1.5 text-[11.5px] font-medium text-body sm:mt-4 sm:gap-2 sm:text-xs">
               {item.details.venue && (
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1">
-                  <MapPinIcon className="size-3.5 text-brand" />
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-1 sm:px-3">
+                  <MapPinIcon className="size-3.5 shrink-0 text-brand" />
                   {item.details.venue}
                 </span>
               )}
               {item.details.target && (
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1">
-                  <UsersIcon className="size-3.5 text-brand" />
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-1 sm:px-3">
+                  <UsersIcon className="size-3.5 shrink-0 text-brand" />
                   {item.details.target}
                 </span>
               )}
@@ -401,16 +429,27 @@ function CampaignDetailModal({
           )}
         </div>
 
-        {/* Body */}
-        <div className="space-y-8 px-6 py-6 sm:px-8 sm:py-7">
+        {/* Scrollable Body */}
+        <div ref={bodyRef} className="flex-1 space-y-6 overflow-y-auto overscroll-contain px-5 py-5 sm:space-y-8 sm:px-8 sm:py-7">
           {/* KPI Row */}
-          <dl className={cn("grid gap-2.5", item.metrics.length >= 3 ? "grid-cols-1 sm:grid-cols-3" : "grid-cols-2")}>
-            {item.metrics.map((m) => (
-              <div key={m.label} className="rounded-xl bg-panel/80 px-4 py-3.5">
-                <dd className="text-2xl leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums">
+          <dl
+            className={cn(
+              "grid gap-2 sm:gap-2.5",
+              item.metrics.length >= 3 ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-2",
+            )}
+          >
+            {item.metrics.map((m, idx) => (
+              <div
+                key={m.label}
+                className={cn(
+                  "rounded-xl bg-panel/80 px-3.5 py-3 sm:px-4 sm:py-3.5",
+                  item.metrics.length >= 3 && idx === 0 && "max-sm:col-span-2",
+                )}
+              >
+                <dd className="text-xl leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums sm:text-2xl">
                   {m.value}
                 </dd>
-                <dt className="mt-1.5 text-[12.5px] leading-[1.45] font-medium text-subtle">{m.label}</dt>
+                <dt className="mt-1.5 text-[12px] leading-[1.45] font-medium text-subtle sm:text-[12.5px]">{m.label}</dt>
               </div>
             ))}
           </dl>
@@ -418,7 +457,7 @@ function CampaignDetailModal({
           {/* Booth Programs */}
           {item.details?.programs && item.details.programs.length > 0 && (
             <div>
-              <h4 className="mb-3.5 text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
+              <h4 className="mb-3 text-xs font-bold tracking-[0.12em] text-subtle uppercase sm:mb-3.5 [:lang(ko)_&]:tracking-normal">
                 {item.details.programsTitle}
               </h4>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -448,24 +487,26 @@ function CampaignDetailModal({
           {/* Gallery & Videos */}
           {(videos.length > 0 || images.length > 0) && (
             <div>
-              <h4 className="mb-3.5 text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
+              <h4 className="mb-3 text-xs font-bold tracking-[0.12em] text-subtle uppercase sm:mb-3.5 [:lang(ko)_&]:tracking-normal">
                 {item.details?.mediaTitle ?? "On-site Gallery"}
               </h4>
               {videos.length >= 2 ? (
                 <div className="space-y-3">
-                  <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="grid grid-cols-2 gap-3">
                     {videos.map((v) => (
-                      <div key={v.src} className="overflow-hidden rounded-xl border border-line bg-ink">
-                        <video
-                          src={asset(v.src)}
-                          poster={v.poster ? asset(v.poster) : undefined}
-                          controls
-                          playsInline
-                          preload="metadata"
-                          className="max-h-[360px] w-full bg-ink object-cover"
-                        />
+                      <div key={v.src} className="overflow-hidden rounded-xl border border-line bg-panel">
+                        <div className="bg-ink">
+                          <video
+                            src={asset(v.src)}
+                            poster={v.poster ? asset(v.poster) : undefined}
+                            controls
+                            playsInline
+                            preload="metadata"
+                            className="mx-auto aspect-[9/16] max-h-[340px] w-full bg-ink object-cover"
+                          />
+                        </div>
                         {v.caption && (
-                          <p className="bg-panel px-3 py-2 text-xs font-semibold text-body">{v.caption}</p>
+                          <p className="px-3 py-2 text-[11.5px] leading-snug font-semibold text-body sm:text-xs">{v.caption}</p>
                         )}
                       </div>
                     ))}
@@ -509,7 +550,7 @@ function CampaignDetailModal({
                       controls
                       playsInline
                       preload="metadata"
-                      className="h-full max-h-[380px] w-full rounded-xl border border-line bg-ink object-cover sm:row-span-2"
+                      className="mx-auto aspect-[9/16] max-h-[380px] w-full rounded-xl border border-line bg-ink object-cover sm:row-span-2"
                     />
                   ))}
                   {images.map((img) => (
@@ -550,7 +591,7 @@ function CampaignDetailModal({
                   href={l.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-full border border-line bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-brand hover:text-brand"
+                  className="inline-flex min-h-10 items-center gap-1 rounded-full border border-line bg-white px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:border-brand hover:text-brand"
                 >
                   {l.label}
                   <ArrowUpRightIcon className="size-3.5" />
@@ -603,7 +644,7 @@ function CompactModalCard({
       )}
 
       {/* Clean scannable body */}
-      <div className="flex flex-1 flex-col p-6">
+      <div className="flex flex-1 flex-col p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
           <span className="text-brand uppercase tracking-[0.08em] [:lang(ko)_&]:tracking-normal">{item.brand}</span>
           {item.period && <span className="text-subtle tabular-nums">{item.period}</span>}
@@ -657,7 +698,7 @@ function CompactModalCard({
             <button
               type="button"
               onClick={() => onOpenDetail(item)}
-              className="group inline-flex w-full items-center justify-between rounded-xl border border-line bg-white px-4 py-2.5 text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
+              className="group inline-flex min-h-11 w-full items-center justify-between rounded-xl border border-line bg-white px-4 py-2.5 text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
             >
               <span>{item.detailCta ?? "View booth details"}</span>
               <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-0.5" />
@@ -680,12 +721,12 @@ export function Work() {
   const visible = w.categories.filter((c) => activeFilter === "__all" || c.id === activeFilter)
 
   return (
-    <section id="work" aria-labelledby="work-title" className="bg-white py-20 sm:py-28">
+    <section id="work" aria-labelledby="work-title" className="bg-white py-16 sm:py-24 lg:py-28">
       <div className="wrap">
         <SectionHeading label={w.label} id="work-title" />
 
-        <div className="mb-12 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-          <p className="max-w-xl text-[16.5px] leading-relaxed text-body">{w.intro}</p>
+        <div className="mb-10 flex flex-col gap-5 sm:mb-12 lg:flex-row lg:items-end lg:justify-between lg:gap-6">
+          <p className="max-w-xl text-[15.5px] leading-relaxed text-body sm:text-[16.5px]">{w.intro}</p>
           <ToggleGroup
             value={[activeFilter]}
             onValueChange={(v) => setFilter(v[0] ?? "__all")}
@@ -694,7 +735,7 @@ export function Work() {
           >
             <ToggleGroupItem
               value="__all"
-              className="h-10 flex-none rounded-full! border border-line bg-white px-4 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white"
+              className="h-11 flex-none rounded-full! border border-line bg-white px-3.5 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white sm:h-10 sm:px-4"
             >
               {w.all}
             </ToggleGroupItem>
@@ -702,7 +743,7 @@ export function Work() {
               <ToggleGroupItem
                 key={c.id}
                 value={c.id}
-                className="h-10 flex-none rounded-full! border border-line bg-white px-4 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white"
+                className="h-11 flex-none rounded-full! border border-line bg-white px-3.5 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white sm:h-10 sm:px-4"
               >
                 <span className="mr-1.5 font-bold opacity-60 tabular-nums">0{idx + 1}</span>
                 {c.label}
@@ -802,7 +843,7 @@ export function Work() {
 
       {/* Lightbox for expanding campaign creatives */}
       <Dialog open={Boolean(zoom)} onOpenChange={(o) => !o && setZoom(null)}>
-        <DialogContent className="max-h-[calc(100dvh-2rem)] max-w-4xl gap-0 overflow-hidden rounded-2xl border-0 bg-ink p-2 sm:max-w-4xl [&>button:last-child]:top-3 [&>button:last-child]:right-3 [&>button:last-child]:rounded-full [&>button:last-child]:bg-black/60 [&>button:last-child]:p-1.5 [&>button:last-child]:text-white [&>button:last-child]:opacity-100">
+        <DialogContent className="max-h-[calc(100dvh-2rem)] max-w-4xl gap-0 overflow-hidden rounded-2xl border-0 bg-ink p-2 sm:max-w-4xl [&>button:last-child]:top-3 [&>button:last-child]:right-3 [&>button:last-child]:bg-black/65 [&>button:last-child]:text-white [&>button:last-child]:opacity-100">
           <DialogTitle className="sr-only">{zoom?.title ?? "Campaign visual"}</DialogTitle>
           {zoom && (
             <img

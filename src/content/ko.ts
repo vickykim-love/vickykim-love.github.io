@@ -44,7 +44,7 @@ export const ko: Content = {
       channels: [
         { name: "코타키나발루", value: "+163%", share: 36 },
         { name: "시드니 노선", value: "+63%", share: 26 },
-        { name: "에이전시 수수료", value: "5%→0%", share: 20 },
+        { name: "제작 수수료", value: "5%→0%", share: 20 },
         { name: "KOL 정시 납품", value: "100%", share: 18 },
       ],
     },
@@ -59,7 +59,7 @@ export const ko: Content = {
     label: "현재 역할",
     title: "시니어\n마케팅 이그제큐티브",
     company: "AirAsia",
-    meta: "2023년 11월 – 현재 · 2026년 2월 승진 · Marketing (Korea)",
+    meta: "2023년 11월 – 현재 · 2026년 2월 승진 · 하이브리드",
     summary: [
       "**AirAsia 항공**, **AirAsia 앱**, **Trip.com OTA** 전반에서 한국 시장의 브랜드 접점을 실질적인 매출로 연결하는 풀퍼널 마케팅을 담당합니다.",
       "한국 웹·앱 트래픽 **+47.8% YoY**, 탑승 매출 **+23% YoY** 성장과 에이전시 제작 수수료 절감 성과를 바탕으로 2026년 2월 시니어 마케팅 이그제큐티브로 승진했습니다.",
@@ -540,7 +540,7 @@ export const ko: Content = {
         period: "2023.11 – 현재",
         title: "시니어 마케팅 이그제큐티브",
         org: "AirAsia",
-        location: "마케팅 이그제큐티브에서 승진 (2026.02) · Marketing (Korea)",
+        location: "마케팅 이그제큐티브에서 승진 (2026.02) · 하이브리드",
         current: true,
         bullets: [
           "항공, AirAsia 앱, Trip.com OTA 전반의 한국 풀퍼널 마케팅(전술 프로모션, 로컬 미디어, KOL, 오프라인 이벤트, 부가서비스)을 총괄합니다.",
@@ -601,14 +601,13 @@ export const ko: Content = {
       {
         name: "분석 & 운영",
         items: [
-          "Google Analytics",
-          "POS 매출 트래킹",
+          "Google Analytics (GA4)",
+          "웹·앱 전환 트래킹",
           "A/B 테스트",
           "SEO & 현지화",
           "OTA 캠페인 (Trip.com)",
           "에이전시 협상",
           "예산 & 인보이스 관리",
-          "Microsoft Excel",
         ],
       },
       {
@@ -634,9 +633,6 @@ export const ko: Content = {
           "캡컷 (CapCut)",
           "구글 시트 (Google Sheets)",
           "Microsoft Excel",
-          "Microsoft Teams",
-          "Microsoft Outlook",
-          "Slack",
         ],
       },
     ],
