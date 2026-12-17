@@ -149,9 +149,9 @@
     <!-- Apply saved language before paint to avoid a flash of the wrong <html lang> -->
     <script>
       try {
-        var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("vk-lang")
-        if (l === "ko") document.documentElement.lang = "ko"
-      } catch (e) {}
+        const l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("vk-lang");
+        if (l === "ko") document.documentElement.lang = "ko";
+      } catch {}
     </script>
   </head>
   <body>

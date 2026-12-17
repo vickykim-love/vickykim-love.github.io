@@ -1,708 +1,818 @@
-import type { Content } from "./types"
+import type { Content } from "./types";
 
 export const en: Content = {
-  meta: {
-    title: "ChaeYoung Kim, Brand & Performance Marketer",
-    description:
-      "ChaeYoung Kim is a Senior Marketing Executive at AirAsia, based in Sydney. Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC.",
-  },
-  a11y: {
-    skip: "Skip to content",
-    langToggle: "Change language",
-    openMenu: "Open menu",
-    closeMenu: "Close menu",
-  },
-  nav: {
-    role: "Current role",
-    work: "Work",
-    about: "About",
-    experience: "Experience",
-    skills: "Skills",
-    contact: "Contact",
-    resume: "Resume",
-  },
-  hero: {
-    location: "Sydney, Australia",
-    availability: "Senior Marketing Executive · AirAsia",
-    firstName: "ChaeYoung",
-    lastName: "Kim",
-    role: "Brand & Performance Marketer",
-    tagline: "Brand scale. Performance discipline.",
-    specialties:
-      "Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC, for AirAsia, Spotify KR, Cafe24 and LG H&H.",
-    ctaEmail: "Email ChaeYoung",
-    ctaLinkedIn: "LinkedIn",
-    ctaInstagram: "Instagram",
-    ctaResume: "Download resume",
-    photoAlt: "Portrait of ChaeYoung Kim",
-    dashboard: {
-      title: "AirAsia growth",
-      revenue: "Korea web & app traffic · Jan–Oct YoY",
-      revenueValue: "+47.8%",
-      revenueDelta: "2.61M → 3.86M",
-      channelsTitle: "Route & operational impact",
-      channels: [
-        { name: "Kota Kinabalu", value: "+163%", share: 36 },
-        { name: "Sydney route", value: "+63%", share: 26 },
-        { name: "Agency fee", value: "5%→0%", share: 20 },
-        { name: "KOL on-time", value: "100%", share: 18 },
-      ],
-    },
-  },
-  stats: [
-    { value: 640, prefix: "+", suffix: "%", label: "AirAsia ancillary revenue YoY (Korean UX)" },
-    { value: 5.1, decimals: 1, suffix: "M+", label: "GO OUT viral views (+94% WoW installs)" },
-    { value: 479, prefix: "+", suffix: "%", label: "Meta Reels ROAS lift (Cafe24 record month)" },
-    { value: 56, prefix: "−", suffix: "%", label: "Naver Search Ads CPC cut (ROAS → 190%)" },
-  ],
-  role: {
-    label: "Current role",
-    title: "Senior\nMarketing Executive",
-    company: "AirAsia",
-    meta: "Nov 2023 to present · Promoted Feb 2026 · Hybrid",
-    summary: [
-      "I own Korea market growth across **AirAsia Airline**, the **AirAsia app** and **Trip.com OTA**, connecting brand moments with commercial revenue.",
-      "Promoted to Senior Marketing Executive in February 2026 after lifting Korea web & app traffic **+47.8% YoY**, growing flown revenue **+23% YoY** and cutting agency production fees to zero.",
-    ],
-    highlightsLabel: "How I lead & drive impact",
-    highlights: [
-      {
-        title: "Team leadership & enablement",
-        metric: "Cross-functional · CRM + Creative",
-        body: "Trained the regional app marketing team hands-on in paid media (Google P-Max, Meta, TikTok, X, Naver SEM, Toss, Moloco) and unified CRM and Creative workflows to shorten campaign setup.",
-      },
-      {
-        title: "Route & Fly-Thru expansion",
-        metric: "Direct routes 43% → 50%",
-        body: "Grew direct-route revenue share +7pt, led Sabah & Malaysia Tourism co-funded pushes, and drove 2025 growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**.",
-      },
-      {
-        title: "KOL & on-ground activations",
-        metric: "44 KOLs · 120K+ visitors",
-        body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, Best Case out of **1,000+ across 8 countries**) alongside Starfield, GO OUT and Thai Festival (+105% Bangkok weekly sales).",
-      },
-      {
-        title: "Product & UX localisation",
-        metric: "Ancillary +477% bookings",
-        body: "Localised AirAsia's website and mobile app into natural Korean, partnered with Product on Korean airport search UX, and ran weekly ancillary pushes (**+640% YoY revenue**).",
-      },
-      {
-        title: "Budget, CRM & invoice governance",
-        metric: "Agency fee 5% → 0%",
-        body: "Negotiated local agency creation fees to 0%, exceeded owned CRM send targets (**106% eDM**, **121% push**), and built dedicated annual marketing and invoice trackers.",
-      },
-    ],
-    brandsLabel: "Brands I've grown",
-    brands: [
-      {
-        name: "AirAsia",
-        tag: "Brand & Performance · Current",
-        body: "Senior Marketing Executive leading Korea tactical sales, local media, KOLs, offline events and ancillary growth.",
-        href: "https://www.airasia.com",
-        linkLabel: "airasia.com",
-      },
-      {
-        name: "Spotify KR",
-        tag: "Media Planning · UM Worldwide",
-        body: "Main agency account: multi-channel media mix planning, performance execution, budget pacing and channel invoicing.",
-        href: "https://open.spotify.com",
-        linkLabel: "spotify.com",
-      },
-      {
-        name: "LG H&H · Veilment",
-        tag: "Brand & Performance · THE SMC GROUP",
-        body: "Trial Deal acquisition campaigns, male-targeted TPO Facebook creatives and 11st Hope Shopping promotions.",
-        href: "https://www.lgcaremall.com/product/list/10378",
-        linkLabel: "lgcaremall.com",
-      },
-    ],
-  },
-  work: {
-    label: "Selected work",
-    intro: "Representative campaigns grouped by marketing competency, with metrics, execution and creative proof visible upfront.",
-    all: "All (5)",
-    categories: [
-      {
-        id: "offline-events",
-        label: "Offline Events",
-        headline: "Offline Event & Booth Activation",
-        description: "End-to-end planning and on-site execution of brand booths that convert foot traffic into app installs, followers and route bookings.",
-        layout: "modal-cards",
-        campaigns: [
-          {
-            id: "airasia-goout",
-            brand: "AirAsia",
-            period: "Mar 2025",
-            title: "19th GO OUT CAMP\nKorea Brand Booth",
-            summary: "Outdoor festival booth at Mongsanpo Beach featuring destination shooting game, AirAsia photo booth and viral app download conversion.",
-            metrics: [
-              { value: "5.1M+", label: "Viral content views" },
-              { value: "+94%", label: "WoW app downloads" },
-              { value: "+750", label: "App installs" },
-            ],
-            highlights: [
-              "**Destination Shooting Game:** Visitors aimed a toy gun at AirAsia destination targets to win prizes, naturally introducing the route network and spotlighting hidden gems such as **Labuan Bajo** and **Langkawi**.",
-              "**AirAsia Photo Booth:** Let attendees choose their dream AirAsia destination as the photo backdrop, reinforcing brand recall while promoting **direct routes**.",
-              "Paired on-site booth energy (cabin crew activations & Bangkok ticket lucky draw) with viral content to convert festival buzz into AirAsia app downloads.",
-            ],
-            cover: "work/airasia-goout.jpg",
-            gallery: ["work/airasia-goout.jpg", "work/airasia-goout-photobooth.jpg"],
-            videos: [
-              { src: "work/airasia-goout-recap.mp4", poster: "work/airasia-goout-poster.jpg", caption: "On-site Booth Recap" },
-              { src: "work/airasia-goout-activity.mp4", poster: "work/airasia-goout-activity-poster.jpg", caption: "Main Stage Lucky Draw (Flight Ticket)" },
-            ],
-            mediaBadge: "2 videos · 2 photos",
-            detailCta: "View booth plan & video",
-            details: {
-              venue: "Mongsanpo Beach, Taean (19th GO OUT CAMP Korea)",
-              target: "Outdoor & camping lifestyle festival-goers",
-              programsTitle: "Booth Programs & Planning",
-              mediaTitle: "On-site Recap Video & Photos",
-              programs: [
-                {
-                  name: "Destination Shooting Game",
-                  mechanic: "Shoot AirAsia destination targets with a toy gun",
-                  reward: "On-site AirAsia giveaways",
-                  goal: "Naturally introduced AirAsia's broad route map while spotlighting lesser-known hidden gems like **Labuan Bajo** and **Langkawi**.",
-                },
-                {
-                  name: "AirAsia Photo Booth",
-                  mechanic: "Choose a dream AirAsia destination backdrop & print photo",
-                  reward: "Branded 'No Limits, All Dreams' photo print",
-                  goal: "Reinforced AirAsia brand recall through personalised destination prints while promoting **direct routes**.",
-                },
-                {
-                  name: "Cabin Crew & Lucky Draw",
-                  mechanic: "Cabin crew on-site activation + AirAsia app participation",
-                  reward: "Bangkok round-trip flight ticket draw",
-                  goal: "Paired live festival buzz with viral content release (**5.1M+ views**) to lift AirAsia app downloads **+94% WoW**.",
-                },
-              ],
-            },
-            links: [
-              { href: "https://newsroom.airasia.com/news/2025/3/20/-2025-", label: "AirAsia Newsroom" },
-              { href: "https://www.mk.co.kr/news/culture/11269687", label: "Maeil Business" },
-            ],
-            tags: ["Booth Activation", "Viral Content", "PR"],
-          },
-          {
-            id: "airasia-starfield",
-            brand: "AirAsia · Starfield Hanam",
-            period: "Jul 19–20, 2025",
-            title: "Starfield X AirAsia\nOffline Brand Pop-up",
-            summary: "Two-day mall pop-up at Starfield Hanam connecting 4 interactive booth zones directly to AirAsia app downloads and Kakao CRM leads.",
-            metrics: [
-              { value: "~6,000", label: "Booth visitors (~4,000 participants · 120K+ mall)" },
-              { value: "+2,742", label: "App QR scans" },
-              { value: "+1,097", label: "Kakao followers" },
-            ],
-            highlights: [
-              "**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting**, **Korean Photo Booth** and **Destination Jackpot Machine**.",
-              "**Purchase-incentivised Lucky Draw:** Completing all activities (or purchasing a flight in the AirAsia app for **5x entries**) unlocked draws for Bangkok flight vouchers and Shinsegae vouchers.",
-            ],
-            cover: "work/airasia-starfield-crowd.jpg",
-            gallery: [
-              "work/airasia-starfield-crowd.jpg",
-              "work/airasia-starfield-booth.jpg",
-              "work/airasia-starfield-slots.jpg",
-              "work/airasia-starfield-golf.jpg",
-            ],
-            mediaBadge: "4 photos",
-            detailCta: "View booth plan & photos",
-            details: {
-              venue: "Starfield Hanam — Gourmet Atrium (1F)",
-              target: "Family groups & Gen-Z weekend shoppers (120K+ mall footfall)",
-              programsTitle: "4-Zone Funnel-Linked Booth Plan",
-              mediaTitle: "On-site Crowd & Booth Zones",
-              programs: [
-                {
-                  name: "Golf-Putting",
-                  mechanic: "AirAsia app download or Kakao Channel follow",
-                  reward: "Custom AirAsia Golf Ball",
-                  goal: "Engaged family & weekend shoppers with a low-barrier physical game tied directly to app/CRM onboarding.",
-                },
-                {
-                  name: "Korean Photo Booth",
-                  mechanic: "Follow AirAsia KakaoTalk Channel",
-                  reward: "AirAsia 'Still Winning Still Gold' Life4Cuts strip",
-                  goal: "Targeted Gen-Z visitors to drive **+1,097 net Kakao followers** (51,180 → 52,277) and organic social sharing.",
-                },
-                {
-                  name: "Destination Jackpot Machine",
-                  mechanic: "AirAsia app download",
-                  reward: "Flight Ticket Bag Charm keyring",
-                  goal: "Gamified route discovery across AirAsia destinations while driving **+2,742 app QR scans**.",
-                },
-                {
-                  name: "Lucky Draw",
-                  mechanic: "Complete all booth zones or book a flight in the AirAsia app (5x entries)",
-                  reward: "Bangkok Flight Vouchers (x2) · Shinsegae 10K–30K KRW Vouchers",
-                  goal: "Incentivised full-booth completion and live ticket conversion; **100% of giveaways distributed** across ~4,000 participants.",
-                },
-              ],
-            },
-            links: [{ href: "https://blog.naver.com/uni-code_event/223961288543", label: "Pop-up Recap (Naver Blog)" }],
-            tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
-          },
-          {
-            id: "airasia-thai-festival",
-            brand: "AirAsia · Amazing Thailand",
-            period: "2024–2025",
-            title: "Thai Festival\nOn-ground Brand Booth",
-            summary: "Cultural festival booth in Seoul promoting daily Bangkok flights and Thailand Fly-Thru routes with capsule giveaways and printed route guides.",
-            metrics: [
-              { value: "+105%", label: "Bangkok weekly sales" },
-              { value: "7,261", label: "Event-week bookings (from 3,549)" },
-            ],
-            highlights: [
-              "Operated AirAsia's on-ground booth at Thai Festival to capture peak Thailand travel demand and grow membership sign-ups.",
-              "More than doubled Bangkok route weekly sales performance compared to an average week (**3,549 → 7,261**).",
-            ],
-            cover: "work/airasia-thai-booth.jpg",
-            gallery: [
-              "work/airasia-thai-booth.jpg",
-              "work/airasia-thai-crowd.jpg",
-              "work/airasia-thai-brochure.jpg",
-              "work/airasia-thai-gacha.jpg",
-            ],
-            mediaBadge: "4 photos",
-            detailCta: "View booth plan & photos",
-            details: {
-              venue: "Seoul (Thai Festival · Amazing Thailand Pavilion)",
-              target: "Thailand culture & travel enthusiasts in Korea",
-              programsTitle: "On-ground Booth Execution",
-              mediaTitle: "On-site Booth, Crowd & Collateral",
-              programs: [
-                {
-                  name: "Gachapon Capsule Event",
-                  mechanic: "On-site AirAsia app / membership participation to spin the capsule machine",
-                  reward: "AirAsia branded merchandise & summer hand fans",
-                  goal: "Drew continuous booth queues and turned festival foot traffic into AirAsia membership & app touchpoints.",
-                },
-                {
-                  name: "Bangkok & Fly-Thru Promo Collateral",
-                  mechanic: "Distributed Korean flight schedule & ancillary leaflets (Incheon–Bangkok daily)",
-                  reward: "Event-exclusive fares (Bangkok from 109,990 KRW · Krabi, Phuket, Chiang Mai, Chiang Rai)",
-                  goal: "Educated visitors on daily schedules and key add-ons (Premium Flatbed, Hot Seat, Quiet Zone, Fast Track), lifting Bangkok weekly sales **+105%** (**3,549 → 7,261**).",
-                },
-              ],
-            },
-            tags: ["Festival Booth", "Route Sales", "Membership"],
-          },
-        ],
-      },
-      {
-        id: "kol-aats",
-        label: "KOL & AATS",
-        headline: "KOL & Influencer Marketing (AirAsia Travel Squad)",
-        description: "Leading Korea's annual AirAsia Travel Squad (AATS) influencer programme from recruitment and trip coordination to breakout viral content.",
-        campaigns: [
-          {
-            id: "airasia-aats-kol",
-            brand: "AirAsia Travel Squad (AATS)",
-            period: "2025",
-            title: "Annual AirAsia Travel Squad (AATS) Programme",
-            summary: "Led Korea's annual AirAsia Travel Squad (AATS) across 7 international creator trips, 90 recruits and 44 influencers with 100% on-time delivery.",
-            metrics: [
-              { value: "779K+", label: "Best case · 1,000+ across 8 countries" },
-              { value: "44 KOLs", label: "7 trips · 90 recruits" },
-              { value: "100%", label: "On-time delivery" },
-            ],
-            highlights: [
-              "Served as Korea's annual **AirAsia Travel Squad (AATS)** lead, owning influencer recruitment, trip itineraries, creative briefs and publishing schedules.",
-              "Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
-              "**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
-            ],
-            reels: [
-              {
-                poster: "work/airasia-iloilo-reel.jpg",
-                href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
-                handle: "@jae9un.jpg",
-                caption: "779K+ views · Iloilo Fly-Thru Best Case",
-                badge: "Best Case",
-              },
-              {
-                poster: "work/airasia-aats-recruit-reel.jpg",
-                href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/",
-                handle: "@trip_dive",
-                caption: "AATS 2025 Korea Creator Recruitment",
-                badge: "Recruit",
-              },
-            ],
-            links: [
-              { href: "https://www.instagram.com/reel/DKhSNxNp4zo/", label: "Best Case Reel (@jae9un.jpg)" },
-              { href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/", label: "Recruitment Reel (@trip_dive)" },
-            ],
-            tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
-          },
-        ],
-      },
-      {
-        id: "paid-marketing",
-        label: "Paid Marketing",
-        headline: "Paid Marketing Execution & Optimisation",
-        description: "Hands-on Meta, Naver Search Ads and local paid media execution turning mall and channel data into ROAS and lower acquisition costs.",
-        campaigns: [
-          {
-            id: "cafe24-meta-reels",
-            brand: "Cafe24 · Fashion Client",
-            period: "2022",
-            title: "Meta Retargeting &\nReels Conversion Turnaround",
-            summary: "Launched Meta in-platform retargeting and Reels conversion ads (80% contribution) after the client declined external retargeting.",
-            metrics: [
-              { value: "+479%", label: "Meta ROAS lift" },
-              { value: "+71.4%", label: "Ad-driven GMV" },
-              { value: "1,062%", label: "Seasonal ad ROAS" },
-            ],
-            highlights: [
-              "Introduced Reels conversion campaigns and video vs. carousel A/B tests, hitting the client's **highest monthly Facebook revenue on record**.",
-              "Diagnosed an April CTR drop before the client flagged a delayed shoot, relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and grow monthly budget **+22%**.",
-            ],
-            tags: ["Meta Ads", "Instagram Reels", "A/B Testing"],
-          },
-          {
-            id: "cafe24-naver-sa",
-            brand: "Cafe24 · Furniture Client",
-            period: "2022",
-            title: "Naver Search Ads\nKeyword & CPC Restructuring",
-            summary: "Turned a high-involvement furniture brand's low-efficiency Naver SA account into a profitable conversion channel.",
-            metrics: [
-              { value: "−56%", label: "Average CPC cut" },
-              { value: "190%", label: "ROAS (from 40–60%)" },
-            ],
-            highlights: [
-              "Analysed mall search terms and converting SKUs to expand high-intent keywords and run copy A/B tests.",
-              "Rebalanced CPC bids by product price tier and fed converting Powerlink terms directly into Shopping Ads.",
-            ],
-            cover: "work/cafe24-furniture.jpg",
-            tags: ["Naver SA", "CPC Bidding", "Shopping Ads"],
-          },
-          {
-            id: "airasia-paid-media",
-            brand: "AirAsia",
-            period: "2024–2025",
-            title: "Paid Media\nExpansion & Route Scaling",
-            summary: "Scaled paid acquisition across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
-            metrics: [
-              { value: "+47.8%", label: "YoY traffic (3.86M)" },
-              { value: "+163%", label: "Kota Kinabalu YoY" },
-              { value: "5%→0%", label: "Agency creation fee" },
-            ],
-            highlights: [
-              "Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
-              "Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
-            ],
-            cover: "work/airasia-ad-bigsale.jpg",
-            gallery: ["work/airasia-ad-bigsale.jpg", "work/airasia-ad-asaf.jpg"],
-            tags: ["Toss", "Moloco", "Apple Search", "Naver SEM"],
-          },
-        ],
-      },
-      {
-        id: "web-localisation",
-        label: "Web Localisation",
-        headline: "Website & App UX Localisation",
-        description: "Removing language and search friction across AirAsia's official website and mobile app to lift Korean conversion and ancillary revenue.",
-        campaigns: [
-          {
-            id: "airasia-web-localisation",
-            brand: "AirAsia Web & App",
-            period: "2024–2025",
-            title: "AirAsia Website & App Localisation",
-            summary: "End-to-end Korean copy localisation, airport search UX optimisation with Product, and weekly ancillary conversion pushes.",
-            metrics: [
-              { value: "+640%", label: "Ancillary revenue YoY" },
-              { value: "+477%", label: "Ancillary bookings YoY" },
-              { value: "449K+", label: "2025 bookings (Jan–Oct)" },
-            ],
-            highlights: [
-              "Localised key English booking touchpoints across AirAsia.com and the mobile app (**seat upgrades, lounge access, landing pages, T&Cs, iOS App Store** and ancillary guides).",
-              "Partnered directly with the **Product team** on UI/UX bug reports and **Korean airport & destination search optimisation** so Korean users find routes faster.",
-              "Aligned promo fare availability with the Revenue team and exceeded owned CRM targets (**106% eDM**, **121% push**) around weekly ancillary fare pushes.",
-            ],
-            tags: ["UX Localisation", "Product Collaboration", "Ancillary CRO", "CRM"],
-          },
-        ],
-      },
-      {
-        id: "content-social",
-        label: "Content & Social",
-        headline: "Content Planning & Channel Operations",
-        description: "Insight-driven ad creative planning, TPO storytelling and social channel growth built around customer behaviour.",
-        campaigns: [
-          {
-            id: "lghh-veilment",
-            brand: "LG H&H · Veilment",
-            period: "2021",
-            title: "Trial Deal Creatives &\nBinghasu Male TPO Campaign",
-            summary: "Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
-            metrics: [
-              { value: "+431%", label: "First-purchase sign-ups" },
-              { value: "+364%", label: "Kakao Plus Friends" },
-              { value: "~330%", label: "Gym TPO ROAS" },
-            ],
-            highlights: [
-              "Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales).",
-              "Designed seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
-            ],
-            cover: "work/veilment-trial.jpg",
-            gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
-            tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
-          },
-          {
-            id: "vickyful-instagram",
-            brand: "Owned Channel · @vickyful_",
-            period: "Ongoing",
-            title: "Owned Channel\nTravel Reels (@vickyful_)",
-            summary: "Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
-            metrics: [
-              { value: "2.17M+", label: "Top Reel views" },
-              { value: "1.95M+", label: "#2 Reel · 12K+ likes" },
-              { value: "904K+", label: "#3 Reel views" },
-            ],
-            highlights: [
-              "Grew to **3,963 followers** in just **26 posts** with save- and share-first travel utility hooks (checked-luggage tracker **2.17M+**, hotel refund guide **1.95M+**, passport stamp app **730K+ / 2,591 comments**).",
-              "Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
-            ],
-            reel: {
-              poster: "work/vickyful-reel.jpg",
-              href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
-              handle: "@vickyful_",
-              caption: "2.17M+ views · Checked-luggage tip",
-            },
-            links: [
-              { href: "https://www.instagram.com/vickyful_/", label: "@vickyful_ Profile" },
-              { href: "https://www.instagram.com/reel/C-KSeUUSTvI/", label: "2.17M Reel" },
-              { href: "https://www.instagram.com/reel/C7RbaS-y4E0/", label: "1.95M Reel" },
-            ],
-            tags: ["Owned Channel", "Short-form", "Organic Growth"],
-          },
-          {
-            id: "airasia-instagram",
-            brand: "AirAsia",
-            period: "2024",
-            title: "AirAsia\nOfficial Instagram Ops",
-            summary: "Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
-            metrics: [
-              { value: "+14.3%", label: "Follower growth" },
-              { value: "13.6K", label: "Followers (from 11.9K)" },
-            ],
-            highlights: [
-              "Planned, produced and published Korean-market Reels and promotional feed content aligned with route launches and sales.",
-              "Grew the official account organically from **11.9K to 13.6K** followers over 12 months.",
-            ],
-            igProfile: {
-              href: "https://www.instagram.com/flyairasia/",
-              handle: "flyairasia",
-              displayName: "AirAsia",
-              statsLabel: "Global Official · Consolidated",
-              bio: "World's Best Low-Cost Airline. Unified global AirAsia Instagram.",
-              tiles: [
-                "work/airasia-goout.jpg",
-                "work/airasia-starfield-crowd.jpg",
-                "work/airasia-goout-photobooth.jpg",
-                "work/airasia-iloilo-reel.jpg",
-                "work/airasia-starfield-booth.jpg",
-                "work/airasia-aats-recruit-reel.jpg",
-              ],
-            },
-            footnote: "* Note: AirAsia HQ has since consolidated all regional accounts into one global Instagram (@flyairasia), so the former Korea account is no longer active.",
-            links: [{ href: "https://www.instagram.com/flyairasia/", label: "AirAsia Global (@flyairasia)" }],
-            tags: ["Instagram Reels", "Channel Ops", "Brand Voice"],
-          },
-        ],
-      },
-    ],
-  },
-  about: {
-    label: "About me",
-    greeting: "Hello, my name is",
-    name: "ChaeYoung Kim",
-    paragraphs: [
-      "I treat data like a **cheat sheet** that shows what customers are actually thinking. Starting on e-commerce performance at Cafe24 and THE SMC GROUP taught me to build every campaign around a testable hypothesis.",
-      "Moving to UM Worldwide (Spotify KR) and then in-house at **AirAsia** gave me the other half: managing regional brand campaigns, agency budgets, offline activations and cross-functional launches at scale.",
-      "Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (valid until Jul 2027, followed by 2-year Graduate Visa work rights) and working in **Korean and English**, I bring both sides together for Australia and APAC roles: brand storytelling that holds attention, backed by conversion, CRM and cost discipline.",
-    ],
-    factsLabel: "At a glance",
-    facts: [
-      { label: "Based in", value: "Pyrmont, Sydney, Australia" },
-      { label: "Work rights", value: "Full-time work rights in Australia (through Jul 2027, followed by 2-year Graduate Visa)" },
-      { label: "Current role", value: "Senior Marketing Executive, AirAsia" },
-      { label: "Languages", value: "Korean (Native), English (Professional)" },
-      { label: "Credentials", value: "Accredited Search Ads Marketer (Grade 1), Google Ads, GAIQ" },
-      { label: "Brands", value: "AirAsia, Spotify KR, LG H&H Veilment" },
-    ],
-  },
-  experience: {
-    label: "Experience",
-    present: "Present",
-    items: [
-      {
-        period: "Nov 2023 – Present",
-        title: "Senior Marketing Executive",
-        org: "AirAsia",
-        location: "Promoted from Marketing Executive (Feb 2026) · Hybrid",
-        current: true,
-        bullets: [
-          "Own Korea full-funnel marketing across AirAsia Airline, the AirAsia app and Trip.com OTA: tactical promotions, local paid media, KOLs, offline activations and ancillary growth.",
-          "Manage multi-channel budgets, agency negotiations and invoice governance with Airline, App and Finance teams while training regional teammates on paid media.",
-        ],
-      },
-      {
-        period: "Mar 2023 – Oct 2023",
-        title: "Communications Planner",
-        org: "UM Worldwide",
-        location: "Seoul, South Korea · Hybrid",
-        bullets: [
-          "Main client: **Spotify KR**. Owned media mix planning, performance execution and budget pacing across Google, Apple Search Ads, Naver, Moloco and social.",
-          "Managed channel invoicing, ongoing vs. campaign budget separation and quarterly close tracking.",
-        ],
-      },
-      {
-        period: "Sep 2021 – Dec 2022",
-        title: "Marketing Department Specialist",
-        org: "Cafe24",
-        location: "Seoul, South Korea · Hybrid",
-        bullets: [
-          "Built mall-data advertising strategies across fashion, beauty, furniture and luxury clients on Meta and Naver Search Ads.",
-          "Delivered **+71.4% ad GMV** (**+479% ROAS**) via Meta Reels/retargeting and cut Naver SA CPC by **56%** (ROAS 40–60% → **190%**).",
-        ],
-      },
-      {
-        period: "Mar 2021 – Jun 2021",
-        title: "Performance Marketer (Internship)",
-        org: "THE SMC GROUP",
-        location: "Seoul, South Korea",
-        bullets: [
-          "Client: **LG Household & Health Care (Veilment)**. Owned Facebook creative planning for Trial Deal (**+431%** sign-ups, **+364%** Kakao Friends) and male-targeted TPO campaigns (**~330% ROAS**).",
-        ],
-      },
-    ],
-  },
-  skills: {
-    label: "Skills & certifications",
-    groups: [
-      {
-        name: "Marketing & channels",
-        items: [
-          "Brand Marketing",
-          "Performance Marketing",
-          "Tactical Campaigns",
-          "Media Mix Planning",
-          "KOL & Influencer Marketing",
-          "CRM (eDM & Push)",
-          "Meta Ads & Reels",
-          "Google Ads & P-Max",
-          "TikTok & X Ads",
-          "Naver SEM & SA",
-          "Apple Search Ads",
-          "Toss & Moloco",
-        ],
-      },
-      {
-        name: "Analytics & operations",
-        items: [
-          "Google Analytics (GA4)",
-          "Web & App Funnel Tracking",
-          "A/B Testing",
-          "SEO & Localisation",
-          "OTA Campaigns (Trip.com)",
-          "Agency Negotiation",
-          "Budget & Invoice Tracking",
-        ],
-      },
-      {
-        name: "Leadership & strategy",
-        items: [
-          "Team Training & Enablement",
-          "Cross-functional Coordination",
-          "Marketing Strategy",
-          "Communications Planning",
-          "On-ground Event Activation",
-          "Copywriting",
-        ],
-      },
-      {
-        name: "Tools & platforms",
-        items: [
-          "Meta Ads Manager",
-          "Google Ads",
-          "Naver Search Ads",
-          "Naver Guaranteed Display Ads",
-          "Kakao Business Center",
-          "Upfluence",
-          "CapCut",
-          "Google Sheets",
-          "Microsoft Excel",
-        ],
-      },
-    ],
-    educationLabel: "Education",
-    education: [
-      {
-        school: "Gachon University",
-        degree: "B.A. English Language & Literature · B.A. Social Work (2015–2020)",
-        detail: "Double major · South Korea",
-      },
-      {
-        school: "Burton and South Derbyshire College",
-        degree: "Business, Marketing, and Related Support Services (2019)",
-        detail: "United Kingdom",
-      },
-      {
-        school: "University of Guam",
-        degree: "English Language and Literature (2017)",
-        detail: "Guam",
-      },
-    ],
-    certsLabel: "Certifications",
-    certs: [
-      "Nationally Accredited Search Ads Marketer, Grade 1 (KAIT, Korea)",
-      "Google Ads Display Certification",
-      "Google Analytics Individual Qualification (GAIQ)",
-    ],
-    languagesLabel: "Languages",
-    languages: [
-      { name: "Korean", level: "Native or bilingual" },
-      { name: "English", level: "Professional working" },
-    ],
-  },
-  contact: {
-    label: "Contact",
-    heading: "Let's connect",
-    headingAccent: "on marketing & growth.",
-    body: "Based in Sydney with full-time Australian work rights, and always happy to connect on brand marketing, media planning or performance growth across Australia, Korea and APAC. Reach out by email or LinkedIn.",
-    emailCta: "Email ChaeYoung",
-    linkedinCta: "LinkedIn",
-    instagramCta: "Instagram",
-    resumeCta: "Resume (PDF)",
-  },
-  emailDialog: {
-    title: "Email ChaeYoung",
-    description: "Copy the address or open a new message.",
-    copy: "Copy",
-    copied: "Email address copied",
-    openGmail: "Open in Gmail",
-    openMail: "Open in mail app",
-    close: "Close",
-  },
-  command: {
-    trigger: "Quick menu",
-    placeholder: "Jump to a section or run an action",
-    empty: "Nothing matches that.",
-    navigate: "Go to",
-    actions: "Actions",
-    language: "Language",
-    switchTo: "한국어로 보기",
-    copyEmail: "Copy email address",
-    emailMe: "Email ChaeYoung",
-    openLinkedIn: "Open LinkedIn",
-    openInstagram: "Open Instagram (@vickyful_)",
-    printResume: "Download resume",
-    backToTop: "Back to top",
-  },
-  footer: {
-    rights: "ChaeYoung Kim · Sydney, Australia",
-    backToTop: "Back to top",
-  },
-}
+	meta: {
+		title: "ChaeYoung Kim, Brand & Performance Marketer",
+		description:
+			"ChaeYoung Kim is a Senior Marketing Executive at AirAsia, based in Sydney. Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC.",
+	},
+	a11y: {
+		skip: "Skip to content",
+		langToggle: "Change language",
+		openMenu: "Open menu",
+		closeMenu: "Close menu",
+	},
+	nav: {
+		role: "Current role",
+		work: "Work",
+		about: "About",
+		experience: "Experience",
+		skills: "Skills",
+		contact: "Contact",
+		resume: "Resume",
+	},
+	hero: {
+		location: "Sydney, Australia",
+		availability: "Senior Marketing Executive · AirAsia",
+		firstName: "ChaeYoung",
+		lastName: "Kim",
+		role: "Brand & Performance Marketer",
+		tagline: "Brand scale. Performance discipline.",
+		specialties:
+			"Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC, for AirAsia, Spotify KR, Cafe24 and LG H&H.",
+		ctaEmail: "Email ChaeYoung",
+		ctaLinkedIn: "LinkedIn",
+		ctaInstagram: "Instagram",
+		ctaResume: "Download resume",
+		photoAlt: "Portrait of ChaeYoung Kim",
+		dashboard: {
+			title: "AirAsia growth",
+			revenue: "Korea web & app traffic · Jan–Oct YoY",
+			revenueValue: "+47.8%",
+			revenueDelta: "2.61M → 3.86M",
+			channelsTitle: "Route & operational impact",
+			channels: [
+				{ name: "Kota Kinabalu", value: "+163%", share: 36 },
+				{ name: "Sydney route", value: "+63%", share: 26 },
+				{ name: "Agency fee", value: "5%→0%", share: 20 },
+				{ name: "KOL on-time", value: "100%", share: 18 },
+			],
+		},
+	},
+	stats: [
+		{
+			value: 640,
+			prefix: "+",
+			suffix: "%",
+			label: "AirAsia ancillary revenue YoY (Korean UX)",
+		},
+		{
+			value: 5.1,
+			decimals: 1,
+			suffix: "M+",
+			label: "GO OUT viral views (+94% WoW installs)",
+		},
+		{
+			value: 479,
+			prefix: "+",
+			suffix: "%",
+			label: "Meta Reels ROAS lift (Cafe24 record month)",
+		},
+		{
+			value: 56,
+			prefix: "−",
+			suffix: "%",
+			label: "Naver Search Ads CPC cut (ROAS → 190%)",
+		},
+	],
+	role: {
+		label: "Current role",
+		title: "Senior\nMarketing Executive",
+		company: "AirAsia",
+		meta: "Nov 2023 to present · Promoted Feb 2026 · Hybrid",
+		summary: [
+			"I own Korea market growth across **AirAsia Airline**, the **AirAsia app** and **Trip.com OTA**, connecting brand moments with commercial revenue.",
+			"Promoted to Senior Marketing Executive in February 2026 after lifting Korea web & app traffic **+47.8% YoY**, growing flown revenue **+23% YoY** and cutting agency production fees to zero.",
+		],
+		highlightsLabel: "How I lead & drive impact",
+		highlights: [
+			{
+				title: "Team leadership & enablement",
+				metric: "Cross-functional · CRM + Creative",
+				body: "Trained the regional app marketing team hands-on in paid media (Google P-Max, Meta, TikTok, X, Naver SEM, Toss, Moloco) and unified CRM and Creative workflows to shorten campaign setup.",
+			},
+			{
+				title: "Route & Fly-Thru expansion",
+				metric: "Direct routes 43% → 50%",
+				body: "Grew direct-route revenue share +7pt, led Sabah & Malaysia Tourism co-funded pushes, and drove 2025 growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**.",
+			},
+			{
+				title: "KOL & on-ground activations",
+				metric: "44 KOLs · 120K+ visitors",
+				body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, Best Case out of **1,000+ across 8 countries**) alongside Starfield, GO OUT and Thai Festival (+105% Bangkok weekly sales).",
+			},
+			{
+				title: "Product & UX localisation",
+				metric: "Ancillary +477% bookings",
+				body: "Localised AirAsia's website and mobile app into natural Korean, partnered with Product on Korean airport search UX, and ran weekly ancillary pushes (**+640% YoY revenue**).",
+			},
+			{
+				title: "Budget, CRM & invoice governance",
+				metric: "Agency fee 5% → 0%",
+				body: "Negotiated local agency creation fees to 0%, exceeded owned CRM send targets (**106% eDM**, **121% push**), and built dedicated annual marketing and invoice trackers.",
+			},
+		],
+		brandsLabel: "Brands I've grown",
+		brands: [
+			{
+				name: "AirAsia",
+				tag: "Brand & Performance · Current",
+				body: "Senior Marketing Executive leading Korea tactical sales, local media, KOLs, offline events and ancillary growth.",
+				href: "https://www.airasia.com",
+				linkLabel: "airasia.com",
+			},
+			{
+				name: "Spotify KR",
+				tag: "Media Planning · UM Worldwide",
+				body: "Main agency account: multi-channel media mix planning, performance execution, budget pacing and channel invoicing.",
+				href: "https://open.spotify.com",
+				linkLabel: "spotify.com",
+			},
+			{
+				name: "LG H&H · Veilment",
+				tag: "Brand & Performance · THE SMC GROUP",
+				body: "Trial Deal acquisition campaigns, male-targeted TPO Facebook creatives and 11st Hope Shopping promotions.",
+				href: "https://www.lgcaremall.com/product/list/10378",
+				linkLabel: "lgcaremall.com",
+			},
+		],
+	},
+	work: {
+		label: "Selected work",
+		intro:
+			"Representative campaigns grouped by marketing competency, with metrics, execution and creative proof visible upfront.",
+		all: "All (5)",
+		categories: [
+			{
+				id: "offline-events",
+				label: "Offline Events",
+				headline: "Offline Event & Booth Activation",
+				description:
+					"End-to-end planning and on-site execution of brand booths that convert foot traffic into app installs, followers and route bookings.",
+				layout: "modal-cards",
+				campaigns: [
+					{
+						id: "airasia-goout",
+						brand: "AirAsia",
+						period: "Mar 2025",
+						title: "19th GO OUT CAMP\nKorea Brand Booth",
+						summary:
+							"Outdoor festival booth at Mongsanpo Beach featuring destination shooting game, AirAsia photo booth and viral app download conversion.",
+						metrics: [
+							{ value: "5.1M+", label: "Viral content views" },
+							{ value: "+94%", label: "WoW app downloads" },
+							{ value: "+750", label: "App installs" },
+						],
+						highlights: [
+							"**Destination Shooting Game:** Visitors aimed a toy gun at AirAsia destination targets to win prizes, naturally introducing the route network and spotlighting hidden gems such as **Labuan Bajo** and **Langkawi**.",
+							"**AirAsia Photo Booth:** Let attendees choose their dream AirAsia destination as the photo backdrop, reinforcing brand recall while promoting **direct routes**.",
+							"Paired on-site booth energy (cabin crew activations & Bangkok ticket lucky draw) with viral content to convert festival buzz into AirAsia app downloads.",
+						],
+						cover: "work/airasia-goout.jpg",
+						gallery: [
+							"work/airasia-goout.jpg",
+							"work/airasia-goout-photobooth.jpg",
+						],
+						videos: [
+							{
+								src: "work/airasia-goout-recap.mp4",
+								poster: "work/airasia-goout-poster.jpg",
+								caption: "On-site Booth Recap",
+							},
+							{
+								src: "work/airasia-goout-activity.mp4",
+								poster: "work/airasia-goout-activity-poster.jpg",
+								caption: "Main Stage Lucky Draw (Flight Ticket)",
+							},
+						],
+						mediaBadge: "2 videos · 2 photos",
+						detailCta: "View booth plan & video",
+						details: {
+							venue: "Mongsanpo Beach, Taean (19th GO OUT CAMP Korea)",
+							target: "Outdoor & camping lifestyle festival-goers",
+							programsTitle: "Booth Programs & Planning",
+							mediaTitle: "On-site Recap Video & Photos",
+							programs: [
+								{
+									name: "Destination Shooting Game",
+									mechanic: "Shoot AirAsia destination targets with a toy gun",
+									reward: "On-site AirAsia giveaways",
+									goal: "Naturally introduced AirAsia's broad route map while spotlighting lesser-known hidden gems like **Labuan Bajo** and **Langkawi**.",
+								},
+								{
+									name: "AirAsia Photo Booth",
+									mechanic:
+										"Choose a dream AirAsia destination backdrop & print photo",
+									reward: "Branded 'No Limits, All Dreams' photo print",
+									goal: "Reinforced AirAsia brand recall through personalised destination prints while promoting **direct routes**.",
+								},
+								{
+									name: "Cabin Crew & Lucky Draw",
+									mechanic:
+										"Cabin crew on-site activation + AirAsia app participation",
+									reward: "Bangkok round-trip flight ticket draw",
+									goal: "Paired live festival buzz with viral content release (**5.1M+ views**) to lift AirAsia app downloads **+94% WoW**.",
+								},
+							],
+						},
+						links: [
+							{
+								href: "https://newsroom.airasia.com/news/2025/3/20/-2025-",
+								label: "AirAsia Newsroom",
+							},
+							{
+								href: "https://www.mk.co.kr/news/culture/11269687",
+								label: "Maeil Business",
+							},
+						],
+						tags: ["Booth Activation", "Viral Content", "PR"],
+					},
+					{
+						id: "airasia-starfield",
+						brand: "AirAsia · Starfield Hanam",
+						period: "Jul 19–20, 2025",
+						title: "Starfield X AirAsia\nOffline Brand Pop-up",
+						summary:
+							"Two-day mall pop-up at Starfield Hanam connecting 4 interactive booth zones directly to AirAsia app downloads and Kakao CRM leads.",
+						metrics: [
+							{
+								value: "~6,000",
+								label: "Booth visitors (~4,000 participants · 120K+ mall)",
+							},
+							{ value: "+2,742", label: "App QR scans" },
+							{ value: "+1,097", label: "Kakao followers" },
+						],
+						highlights: [
+							"**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting**, **Korean Photo Booth** and **Destination Jackpot Machine**.",
+							"**Purchase-incentivised Lucky Draw:** Completing all activities (or purchasing a flight in the AirAsia app for **5x entries**) unlocked draws for Bangkok flight vouchers and Shinsegae vouchers.",
+						],
+						cover: "work/airasia-starfield-crowd.jpg",
+						gallery: [
+							"work/airasia-starfield-crowd.jpg",
+							"work/airasia-starfield-booth.jpg",
+							"work/airasia-starfield-slots.jpg",
+							"work/airasia-starfield-golf.jpg",
+						],
+						mediaBadge: "4 photos",
+						detailCta: "View booth plan & photos",
+						details: {
+							venue: "Starfield Hanam — Gourmet Atrium (1F)",
+							target:
+								"Family groups & Gen-Z weekend shoppers (120K+ mall footfall)",
+							programsTitle: "4-Zone Funnel-Linked Booth Plan",
+							mediaTitle: "On-site Crowd & Booth Zones",
+							programs: [
+								{
+									name: "Golf-Putting",
+									mechanic: "AirAsia app download or Kakao Channel follow",
+									reward: "Custom AirAsia Golf Ball",
+									goal: "Engaged family & weekend shoppers with a low-barrier physical game tied directly to app/CRM onboarding.",
+								},
+								{
+									name: "Korean Photo Booth",
+									mechanic: "Follow AirAsia KakaoTalk Channel",
+									reward: "AirAsia 'Still Winning Still Gold' Life4Cuts strip",
+									goal: "Targeted Gen-Z visitors to drive **+1,097 net Kakao followers** (51,180 → 52,277) and organic social sharing.",
+								},
+								{
+									name: "Destination Jackpot Machine",
+									mechanic: "AirAsia app download",
+									reward: "Flight Ticket Bag Charm keyring",
+									goal: "Gamified route discovery across AirAsia destinations while driving **+2,742 app QR scans**.",
+								},
+								{
+									name: "Lucky Draw",
+									mechanic:
+										"Complete all booth zones or book a flight in the AirAsia app (5x entries)",
+									reward:
+										"Bangkok Flight Vouchers (x2) · Shinsegae 10K–30K KRW Vouchers",
+									goal: "Incentivised full-booth completion and live ticket conversion; **100% of giveaways distributed** across ~4,000 participants.",
+								},
+							],
+						},
+						links: [
+							{
+								href: "https://blog.naver.com/uni-code_event/223961288543",
+								label: "Pop-up Recap (Naver Blog)",
+							},
+						],
+						tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
+					},
+					{
+						id: "airasia-thai-festival",
+						brand: "AirAsia · Amazing Thailand",
+						period: "2024–2025",
+						title: "Thai Festival\nOn-ground Brand Booth",
+						summary:
+							"Cultural festival booth in Seoul promoting daily Bangkok flights and Thailand Fly-Thru routes with capsule giveaways and printed route guides.",
+						metrics: [
+							{ value: "+105%", label: "Bangkok weekly sales" },
+							{ value: "7,261", label: "Event-week bookings (from 3,549)" },
+						],
+						highlights: [
+							"Operated AirAsia's on-ground booth at Thai Festival to capture peak Thailand travel demand and grow membership sign-ups.",
+							"More than doubled Bangkok route weekly sales performance compared to an average week (**3,549 → 7,261**).",
+						],
+						cover: "work/airasia-thai-booth.jpg",
+						gallery: [
+							"work/airasia-thai-booth.jpg",
+							"work/airasia-thai-crowd.jpg",
+							"work/airasia-thai-brochure.jpg",
+							"work/airasia-thai-gacha.jpg",
+						],
+						mediaBadge: "4 photos",
+						detailCta: "View booth plan & photos",
+						details: {
+							venue: "Seoul (Thai Festival · Amazing Thailand Pavilion)",
+							target: "Thailand culture & travel enthusiasts in Korea",
+							programsTitle: "On-ground Booth Execution",
+							mediaTitle: "On-site Booth, Crowd & Collateral",
+							programs: [
+								{
+									name: "Gachapon Capsule Event",
+									mechanic:
+										"On-site AirAsia app / membership participation to spin the capsule machine",
+									reward: "AirAsia branded merchandise & summer hand fans",
+									goal: "Drew continuous booth queues and turned festival foot traffic into AirAsia membership & app touchpoints.",
+								},
+								{
+									name: "Bangkok & Fly-Thru Promo Collateral",
+									mechanic:
+										"Distributed Korean flight schedule & ancillary leaflets (Incheon–Bangkok daily)",
+									reward:
+										"Event-exclusive fares (Bangkok from 109,990 KRW · Krabi, Phuket, Chiang Mai, Chiang Rai)",
+									goal: "Educated visitors on daily schedules and key add-ons (Premium Flatbed, Hot Seat, Quiet Zone, Fast Track), lifting Bangkok weekly sales **+105%** (**3,549 → 7,261**).",
+								},
+							],
+						},
+						tags: ["Festival Booth", "Route Sales", "Membership"],
+					},
+				],
+			},
+			{
+				id: "kol-aats",
+				label: "KOL & AATS",
+				headline: "KOL & Influencer Marketing (AirAsia Travel Squad)",
+				description:
+					"Leading Korea's annual AirAsia Travel Squad (AATS) influencer programme from recruitment and trip coordination to breakout viral content.",
+				campaigns: [
+					{
+						id: "airasia-aats-kol",
+						brand: "AirAsia Travel Squad (AATS)",
+						period: "2025",
+						title: "Annual AirAsia Travel Squad (AATS) Programme",
+						summary:
+							"Led Korea's annual AirAsia Travel Squad (AATS) across 7 international creator trips, 90 recruits and 44 influencers with 100% on-time delivery.",
+						metrics: [
+							{
+								value: "779K+",
+								label: "Best case · 1,000+ across 8 countries",
+							},
+							{ value: "44 KOLs", label: "7 trips · 90 recruits" },
+							{ value: "100%", label: "On-time delivery" },
+						],
+						highlights: [
+							"Served as Korea's annual **AirAsia Travel Squad (AATS)** lead, owning influencer recruitment, trip itineraries, creative briefs and publishing schedules.",
+							"Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
+							"**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
+						],
+						reels: [
+							{
+								poster: "work/airasia-iloilo-reel.jpg",
+								href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+								handle: "@jae9un.jpg",
+								caption: "779K+ views · Iloilo Fly-Thru Best Case",
+								badge: "Best Case",
+							},
+							{
+								poster: "work/airasia-aats-recruit-reel.jpg",
+								href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/",
+								handle: "@trip_dive",
+								caption: "AATS 2025 Korea Creator Recruitment",
+								badge: "Recruit",
+							},
+						],
+						links: [
+							{
+								href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
+								label: "Best Case Reel (@jae9un.jpg)",
+							},
+							{
+								href: "https://www.instagram.com/trip_dive/reel/DII_EzmT7FF/",
+								label: "Recruitment Reel (@trip_dive)",
+							},
+						],
+						tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
+					},
+				],
+			},
+			{
+				id: "paid-marketing",
+				label: "Paid Marketing",
+				headline: "Paid Marketing Execution & Optimisation",
+				description:
+					"Hands-on Meta, Naver Search Ads and local paid media execution turning mall and channel data into ROAS and lower acquisition costs.",
+				campaigns: [
+					{
+						id: "cafe24-meta-reels",
+						brand: "Cafe24 · Fashion Client",
+						period: "2022",
+						title: "Meta Retargeting &\nReels Conversion Turnaround",
+						summary:
+							"Launched Meta in-platform retargeting and Reels conversion ads (80% contribution) after the client declined external retargeting.",
+						metrics: [
+							{ value: "+479%", label: "Meta ROAS lift" },
+							{ value: "+71.4%", label: "Ad-driven GMV" },
+							{ value: "1,062%", label: "Seasonal ad ROAS" },
+						],
+						highlights: [
+							"Introduced Reels conversion campaigns and video vs. carousel A/B tests, hitting the client's **highest monthly Facebook revenue on record**.",
+							"Diagnosed an April CTR drop before the client flagged a delayed shoot, relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and grow monthly budget **+22%**.",
+						],
+						tags: ["Meta Ads", "Instagram Reels", "A/B Testing"],
+					},
+					{
+						id: "cafe24-naver-sa",
+						brand: "Cafe24 · Furniture Client",
+						period: "2022",
+						title: "Naver Search Ads\nKeyword & CPC Restructuring",
+						summary:
+							"Turned a high-involvement furniture brand's low-efficiency Naver SA account into a profitable conversion channel.",
+						metrics: [
+							{ value: "−56%", label: "Average CPC cut" },
+							{ value: "190%", label: "ROAS (from 40–60%)" },
+						],
+						highlights: [
+							"Analysed mall search terms and converting SKUs to expand high-intent keywords and run copy A/B tests.",
+							"Rebalanced CPC bids by product price tier and fed converting Powerlink terms directly into Shopping Ads.",
+						],
+						cover: "work/cafe24-furniture.jpg",
+						tags: ["Naver SA", "CPC Bidding", "Shopping Ads"],
+					},
+					{
+						id: "airasia-paid-media",
+						brand: "AirAsia",
+						period: "2024–2025",
+						title: "Paid Media\nExpansion & Route Scaling",
+						summary:
+							"Scaled paid acquisition across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
+						metrics: [
+							{ value: "+47.8%", label: "YoY traffic (3.86M)" },
+							{ value: "+163%", label: "Kota Kinabalu YoY" },
+							{ value: "5%→0%", label: "Agency creation fee" },
+						],
+						highlights: [
+							"Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
+							"Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
+						],
+						cover: "work/airasia-ad-bigsale.jpg",
+						gallery: [
+							"work/airasia-ad-bigsale.jpg",
+							"work/airasia-ad-asaf.jpg",
+						],
+						tags: ["Toss", "Moloco", "Apple Search", "Naver SEM"],
+					},
+				],
+			},
+			{
+				id: "web-localisation",
+				label: "Web Localisation",
+				headline: "Website & App UX Localisation",
+				description:
+					"Removing language and search friction across AirAsia's official website and mobile app to lift Korean conversion and ancillary revenue.",
+				campaigns: [
+					{
+						id: "airasia-web-localisation",
+						brand: "AirAsia Web & App",
+						period: "2024–2025",
+						title: "AirAsia Website & App Localisation",
+						summary:
+							"End-to-end Korean copy localisation, airport search UX optimisation with Product, and weekly ancillary conversion pushes.",
+						metrics: [
+							{ value: "+640%", label: "Ancillary revenue YoY" },
+							{ value: "+477%", label: "Ancillary bookings YoY" },
+							{ value: "449K+", label: "2025 bookings (Jan–Oct)" },
+						],
+						highlights: [
+							"Localised key English booking touchpoints across AirAsia.com and the mobile app (**seat upgrades, lounge access, landing pages, T&Cs, iOS App Store** and ancillary guides).",
+							"Partnered directly with the **Product team** on UI/UX bug reports and **Korean airport & destination search optimisation** so Korean users find routes faster.",
+							"Aligned promo fare availability with the Revenue team and exceeded owned CRM targets (**106% eDM**, **121% push**) around weekly ancillary fare pushes.",
+						],
+						tags: [
+							"UX Localisation",
+							"Product Collaboration",
+							"Ancillary CRO",
+							"CRM",
+						],
+					},
+				],
+			},
+			{
+				id: "content-social",
+				label: "Content & Social",
+				headline: "Content Planning & Channel Operations",
+				description:
+					"Insight-driven ad creative planning, TPO storytelling and social channel growth built around customer behaviour.",
+				campaigns: [
+					{
+						id: "lghh-veilment",
+						brand: "LG H&H · Veilment",
+						period: "2021",
+						title: "Trial Deal Creatives &\nBinghasu Male TPO Campaign",
+						summary:
+							"Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
+						metrics: [
+							{ value: "+431%", label: "First-purchase sign-ups" },
+							{ value: "+364%", label: "Kakao Plus Friends" },
+							{ value: "~330%", label: "Gym TPO ROAS" },
+						],
+						highlights: [
+							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales).",
+							"Designed seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
+						],
+						cover: "work/veilment-trial.jpg",
+						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
+						tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
+					},
+					{
+						id: "vickyful-instagram",
+						brand: "Owned Channel · @vickyful_",
+						period: "Ongoing",
+						title: "Owned Channel\nTravel Reels (@vickyful_)",
+						summary:
+							"Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
+						metrics: [
+							{ value: "2.17M+", label: "Top Reel views" },
+							{ value: "1.95M+", label: "#2 Reel · 12K+ likes" },
+							{ value: "904K+", label: "#3 Reel views" },
+						],
+						highlights: [
+							"Grew to **3,963 followers** in just **26 posts** with save- and share-first travel utility hooks (checked-luggage tracker **2.17M+**, hotel refund guide **1.95M+**, passport stamp app **730K+ / 2,591 comments**).",
+							"Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
+						],
+						reel: {
+							poster: "work/vickyful-reel.jpg",
+							href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
+							handle: "@vickyful_",
+							caption: "2.17M+ views · Checked-luggage tip",
+						},
+						links: [
+							{
+								href: "https://www.instagram.com/vickyful_/",
+								label: "@vickyful_ Profile",
+							},
+							{
+								href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
+								label: "2.17M Reel",
+							},
+							{
+								href: "https://www.instagram.com/reel/C7RbaS-y4E0/",
+								label: "1.95M Reel",
+							},
+						],
+						tags: ["Owned Channel", "Short-form", "Organic Growth"],
+					},
+					{
+						id: "airasia-instagram",
+						brand: "AirAsia",
+						period: "2024",
+						title: "AirAsia\nOfficial Instagram Ops",
+						summary:
+							"Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
+						metrics: [
+							{ value: "+14.3%", label: "Follower growth" },
+							{ value: "13.6K", label: "Followers (from 11.9K)" },
+						],
+						highlights: [
+							"Planned, produced and published Korean-market Reels and promotional feed content aligned with route launches and sales.",
+							"Grew the official account organically from **11.9K to 13.6K** followers over 12 months.",
+						],
+						igProfile: {
+							href: "https://www.instagram.com/flyairasia/",
+							handle: "flyairasia",
+							displayName: "AirAsia",
+							statsLabel: "Global Official · Consolidated",
+							bio: "World's Best Low-Cost Airline. Unified global AirAsia Instagram.",
+							tiles: [
+								"work/airasia-goout.jpg",
+								"work/airasia-starfield-crowd.jpg",
+								"work/airasia-goout-photobooth.jpg",
+								"work/airasia-iloilo-reel.jpg",
+								"work/airasia-starfield-booth.jpg",
+								"work/airasia-aats-recruit-reel.jpg",
+							],
+						},
+						footnote:
+							"* Note: AirAsia HQ has since consolidated all regional accounts into one global Instagram (@flyairasia), so the former Korea account is no longer active.",
+						links: [
+							{
+								href: "https://www.instagram.com/flyairasia/",
+								label: "AirAsia Global (@flyairasia)",
+							},
+						],
+						tags: ["Instagram Reels", "Channel Ops", "Brand Voice"],
+					},
+				],
+			},
+		],
+	},
+	about: {
+		label: "About me",
+		greeting: "Hello, my name is",
+		name: "ChaeYoung Kim",
+		paragraphs: [
+			"I treat data like a **cheat sheet** that shows what customers are actually thinking. Starting on e-commerce performance at Cafe24 and THE SMC GROUP taught me to build every campaign around a testable hypothesis.",
+			"Moving to UM Worldwide (Spotify KR) and then in-house at **AirAsia** gave me the other half: managing regional brand campaigns, agency budgets, offline activations and cross-functional launches at scale.",
+			"Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (valid until Jul 2027, followed by 2-year Graduate Visa work rights) and working in **Korean and English**, I bring both sides together for Australia and APAC roles: brand storytelling that holds attention, backed by conversion, CRM and cost discipline.",
+		],
+		factsLabel: "At a glance",
+		facts: [
+			{ label: "Based in", value: "Pyrmont, Sydney, Australia" },
+			{
+				label: "Work rights",
+				value:
+					"Full-time work rights in Australia (through Jul 2027, followed by 2-year Graduate Visa)",
+			},
+			{ label: "Current role", value: "Senior Marketing Executive, AirAsia" },
+			{ label: "Languages", value: "Korean (Native), English (Professional)" },
+			{
+				label: "Credentials",
+				value: "Accredited Search Ads Marketer (Grade 1), Google Ads, GAIQ",
+			},
+			{ label: "Brands", value: "AirAsia, Spotify KR, LG H&H Veilment" },
+		],
+	},
+	experience: {
+		label: "Experience",
+		present: "Present",
+		items: [
+			{
+				period: "Nov 2023 – Present",
+				title: "Senior Marketing Executive",
+				org: "AirAsia",
+				location: "Promoted from Marketing Executive (Feb 2026) · Hybrid",
+				current: true,
+				bullets: [
+					"Own Korea full-funnel marketing across AirAsia Airline, the AirAsia app and Trip.com OTA: tactical promotions, local paid media, KOLs, offline activations and ancillary growth.",
+					"Manage multi-channel budgets, agency negotiations and invoice governance with Airline, App and Finance teams while training regional teammates on paid media.",
+				],
+			},
+			{
+				period: "Mar 2023 – Oct 2023",
+				title: "Communications Planner",
+				org: "UM Worldwide",
+				location: "Seoul, South Korea · Hybrid",
+				bullets: [
+					"Main client: **Spotify KR**. Owned media mix planning, performance execution and budget pacing across Google, Apple Search Ads, Naver, Moloco and social.",
+					"Managed channel invoicing, ongoing vs. campaign budget separation and quarterly close tracking.",
+				],
+			},
+			{
+				period: "Sep 2021 – Dec 2022",
+				title: "Marketing Department Specialist",
+				org: "Cafe24",
+				location: "Seoul, South Korea · Hybrid",
+				bullets: [
+					"Built mall-data advertising strategies across fashion, beauty, furniture and luxury clients on Meta and Naver Search Ads.",
+					"Delivered **+71.4% ad GMV** (**+479% ROAS**) via Meta Reels/retargeting and cut Naver SA CPC by **56%** (ROAS 40–60% → **190%**).",
+				],
+			},
+			{
+				period: "Mar 2021 – Jun 2021",
+				title: "Performance Marketer (Internship)",
+				org: "THE SMC GROUP",
+				location: "Seoul, South Korea",
+				bullets: [
+					"Client: **LG Household & Health Care (Veilment)**. Owned Facebook creative planning for Trial Deal (**+431%** sign-ups, **+364%** Kakao Friends) and male-targeted TPO campaigns (**~330% ROAS**).",
+				],
+			},
+		],
+	},
+	skills: {
+		label: "Skills & certifications",
+		groups: [
+			{
+				name: "Marketing & channels",
+				items: [
+					"Brand Marketing",
+					"Performance Marketing",
+					"Tactical Campaigns",
+					"Media Mix Planning",
+					"KOL & Influencer Marketing",
+					"CRM (eDM & Push)",
+					"Meta Ads & Reels",
+					"Google Ads & P-Max",
+					"TikTok & X Ads",
+					"Naver SEM & SA",
+					"Apple Search Ads",
+					"Toss & Moloco",
+				],
+			},
+			{
+				name: "Analytics & operations",
+				items: [
+					"Google Analytics (GA4)",
+					"Web & App Funnel Tracking",
+					"A/B Testing",
+					"SEO & Localisation",
+					"OTA Campaigns (Trip.com)",
+					"Agency Negotiation",
+					"Budget & Invoice Tracking",
+				],
+			},
+			{
+				name: "Leadership & strategy",
+				items: [
+					"Team Training & Enablement",
+					"Cross-functional Coordination",
+					"Marketing Strategy",
+					"Communications Planning",
+					"On-ground Event Activation",
+					"Copywriting",
+				],
+			},
+			{
+				name: "Tools & platforms",
+				items: [
+					"Meta Ads Manager",
+					"Google Ads",
+					"Naver Search Ads",
+					"Naver Guaranteed Display Ads",
+					"Kakao Business Center",
+					"Upfluence",
+					"CapCut",
+					"Google Sheets",
+					"Microsoft Excel",
+				],
+			},
+		],
+		educationLabel: "Education",
+		education: [
+			{
+				school: "Gachon University",
+				degree:
+					"B.A. English Language & Literature · B.A. Social Work (2015–2020)",
+				detail: "Double major · South Korea",
+			},
+			{
+				school: "Burton and South Derbyshire College",
+				degree: "Business, Marketing, and Related Support Services (2019)",
+				detail: "United Kingdom",
+			},
+			{
+				school: "University of Guam",
+				degree: "English Language and Literature (2017)",
+				detail: "Guam",
+			},
+		],
+		certsLabel: "Certifications",
+		certs: [
+			"Nationally Accredited Search Ads Marketer, Grade 1 (KAIT, Korea)",
+			"Google Ads Display Certification",
+			"Google Analytics Individual Qualification (GAIQ)",
+		],
+		languagesLabel: "Languages",
+		languages: [
+			{ name: "Korean", level: "Native or bilingual" },
+			{ name: "English", level: "Professional working" },
+		],
+	},
+	contact: {
+		label: "Contact",
+		heading: "Let's connect",
+		headingAccent: "on marketing & growth.",
+		body: "Based in Sydney with full-time Australian work rights, and always happy to connect on brand marketing, media planning or performance growth across Australia, Korea and APAC. Reach out by email or LinkedIn.",
+		emailCta: "Email ChaeYoung",
+		linkedinCta: "LinkedIn",
+		instagramCta: "Instagram",
+		resumeCta: "Resume (PDF)",
+	},
+	emailDialog: {
+		title: "Email ChaeYoung",
+		description: "Copy the address or open a new message.",
+		copy: "Copy",
+		copied: "Email address copied",
+		openGmail: "Open in Gmail",
+		openMail: "Open in mail app",
+		close: "Close",
+	},
+	command: {
+		trigger: "Quick menu",
+		placeholder: "Jump to a section or run an action",
+		empty: "Nothing matches that.",
+		navigate: "Go to",
+		actions: "Actions",
+		language: "Language",
+		switchTo: "한국어로 보기",
+		copyEmail: "Copy email address",
+		emailMe: "Email ChaeYoung",
+		openLinkedIn: "Open LinkedIn",
+		openInstagram: "Open Instagram (@vickyful_)",
+		printResume: "Download resume",
+		backToTop: "Back to top",
+	},
+	footer: {
+		rights: "ChaeYoung Kim · Sydney, Australia",
+		backToTop: "Back to top",
+	},
+};
