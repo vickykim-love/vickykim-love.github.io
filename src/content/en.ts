@@ -235,6 +235,77 @@ export const en: Content = {
 						tags: ["Brand Partnership", "Paid Media", "KOL", "Event Ops"],
 					},
 					{
+						id: "airasia-starfield",
+						brand: "AirAsia · Starfield Hanam",
+						period: "Jul 19–20, 2025",
+						title: "Starfield X AirAsia Offline Brand Pop-up",
+						summary:
+							"Two-day mall pop-up at Starfield Hanam connecting 4 interactive booth zones directly to AirAsia app downloads and Kakao CRM leads.",
+						metrics: [
+							{
+								value: "~6,000",
+								label: "Booth visitors (~4,000 participants · 120K+ mall)",
+							},
+							{ value: "+2,742", label: "App QR scans" },
+							{ value: "+1,097", label: "Kakao followers" },
+						],
+						highlights: [
+							"**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting**, **Korean Photo Booth** and **Destination Jackpot Machine**.",
+							"**Purchase-incentivised Lucky Draw:** Completing all activities (or purchasing a flight in the AirAsia app for **5x entries**) unlocked draws for Bangkok flight vouchers and Shinsegae vouchers.",
+						],
+						cover: "work/airasia-starfield-crowd.jpg",
+						gallery: [
+							"work/airasia-starfield-crowd.jpg",
+							"work/airasia-starfield-booth.jpg",
+							"work/airasia-starfield-slots.jpg",
+							"work/airasia-starfield-golf.jpg",
+						],
+						mediaBadge: "4 photos",
+						detailCta: "View booth plan & photos",
+						details: {
+							venue: "Starfield Hanam — Gourmet Atrium (1F)",
+							target:
+								"Family groups & Gen-Z weekend shoppers (120K+ mall footfall)",
+							programsTitle: "4-Zone Funnel-Linked Booth Plan",
+							mediaTitle: "On-site Crowd & Booth Zones",
+							programs: [
+								{
+									name: "Golf-Putting",
+									mechanic: "AirAsia app download or Kakao Channel follow",
+									reward: "Custom AirAsia Golf Ball",
+									goal: "Engaged family & weekend shoppers with a low-barrier physical game tied directly to app/CRM onboarding.",
+								},
+								{
+									name: "Korean Photo Booth",
+									mechanic: "Follow AirAsia KakaoTalk Channel",
+									reward: "AirAsia 'Still Winning Still Gold' Life4Cuts strip",
+									goal: "Targeted Gen-Z visitors to drive **+1,097 net Kakao followers** (51,180 → 52,277) and organic social sharing.",
+								},
+								{
+									name: "Destination Jackpot Machine",
+									mechanic: "AirAsia app download",
+									reward: "Flight Ticket Bag Charm keyring",
+									goal: "Gamified route discovery across AirAsia destinations while driving **+2,742 app QR scans**.",
+								},
+								{
+									name: "Lucky Draw",
+									mechanic:
+										"Complete all booth zones or book a flight in the AirAsia app (5x entries)",
+									reward:
+										"Bangkok Flight Vouchers (x2) · Shinsegae 10K–30K KRW Vouchers",
+									goal: "Incentivised full-booth completion and live ticket conversion; **100% of giveaways distributed** across ~4,000 participants.",
+								},
+							],
+						},
+						links: [
+							{
+								href: "https://blog.naver.com/uni-code_event/223961288543",
+								label: "Pop-up Recap (Naver Blog)",
+							},
+						],
+						tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
+					},
+					{
 						id: "airasia-goout",
 						brand: "AirAsia · GO OUT CAMP",
 						period: "Mar 2025",
@@ -309,77 +380,6 @@ export const en: Content = {
 							},
 						],
 						tags: ["Booth Activation", "Viral Content", "PR"],
-					},
-					{
-						id: "airasia-starfield",
-						brand: "AirAsia · Starfield Hanam",
-						period: "Jul 19–20, 2025",
-						title: "Starfield X AirAsia Offline Brand Pop-up",
-						summary:
-							"Two-day mall pop-up at Starfield Hanam connecting 4 interactive booth zones directly to AirAsia app downloads and Kakao CRM leads.",
-						metrics: [
-							{
-								value: "~6,000",
-								label: "Booth visitors (~4,000 participants · 120K+ mall)",
-							},
-							{ value: "+2,742", label: "App QR scans" },
-							{ value: "+1,097", label: "Kakao followers" },
-						],
-						highlights: [
-							"**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting**, **Korean Photo Booth** and **Destination Jackpot Machine**.",
-							"**Purchase-incentivised Lucky Draw:** Completing all activities (or purchasing a flight in the AirAsia app for **5x entries**) unlocked draws for Bangkok flight vouchers and Shinsegae vouchers.",
-						],
-						cover: "work/airasia-starfield-crowd.jpg",
-						gallery: [
-							"work/airasia-starfield-crowd.jpg",
-							"work/airasia-starfield-booth.jpg",
-							"work/airasia-starfield-slots.jpg",
-							"work/airasia-starfield-golf.jpg",
-						],
-						mediaBadge: "4 photos",
-						detailCta: "View booth plan & photos",
-						details: {
-							venue: "Starfield Hanam — Gourmet Atrium (1F)",
-							target:
-								"Family groups & Gen-Z weekend shoppers (120K+ mall footfall)",
-							programsTitle: "4-Zone Funnel-Linked Booth Plan",
-							mediaTitle: "On-site Crowd & Booth Zones",
-							programs: [
-								{
-									name: "Golf-Putting",
-									mechanic: "AirAsia app download or Kakao Channel follow",
-									reward: "Custom AirAsia Golf Ball",
-									goal: "Engaged family & weekend shoppers with a low-barrier physical game tied directly to app/CRM onboarding.",
-								},
-								{
-									name: "Korean Photo Booth",
-									mechanic: "Follow AirAsia KakaoTalk Channel",
-									reward: "AirAsia 'Still Winning Still Gold' Life4Cuts strip",
-									goal: "Targeted Gen-Z visitors to drive **+1,097 net Kakao followers** (51,180 → 52,277) and organic social sharing.",
-								},
-								{
-									name: "Destination Jackpot Machine",
-									mechanic: "AirAsia app download",
-									reward: "Flight Ticket Bag Charm keyring",
-									goal: "Gamified route discovery across AirAsia destinations while driving **+2,742 app QR scans**.",
-								},
-								{
-									name: "Lucky Draw",
-									mechanic:
-										"Complete all booth zones or book a flight in the AirAsia app (5x entries)",
-									reward:
-										"Bangkok Flight Vouchers (x2) · Shinsegae 10K–30K KRW Vouchers",
-									goal: "Incentivised full-booth completion and live ticket conversion; **100% of giveaways distributed** across ~4,000 participants.",
-								},
-							],
-						},
-						links: [
-							{
-								href: "https://blog.naver.com/uni-code_event/223961288543",
-								label: "Pop-up Recap (Naver Blog)",
-							},
-						],
-						tags: ["Mall Pop-up", "QR Conversion", "Kakao CRM"],
 					},
 					{
 						id: "airasia-thai-festival",
@@ -497,6 +497,29 @@ export const en: Content = {
 					"Hands-on Meta, Naver Search Ads and local paid media execution turning mall and channel data into ROAS and lower acquisition costs.",
 				campaigns: [
 					{
+						id: "airasia-paid-media",
+						brand: "AirAsia",
+						period: "2024 – Present",
+						title: "Paid Media Execution, Monitoring & Route Scaling",
+						summary:
+							"Ongoing multi-channel paid media execution and performance monitoring across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads — cutting agency fees to zero.",
+						metrics: [
+							{ value: "+47.8%", label: "YoY traffic (3.86M)" },
+							{ value: "+163%", label: "Kota Kinabalu YoY" },
+							{ value: "5%→0%", label: "Agency creation fee" },
+						],
+						highlights: [
+							"Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
+							"Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
+						],
+						cover: "work/airasia-ad-bigsale.jpg",
+						gallery: [
+							"work/airasia-ad-bigsale.jpg",
+							"work/airasia-ad-asaf.jpg",
+						],
+						tags: ["Toss", "Moloco", "Apple Search", "Naver SEM"],
+					},
+					{
 						id: "cafe24-meta-reels",
 						brand: "Cafe24 · Fashion Client",
 						period: "Feb – Dec 2022",
@@ -599,29 +622,6 @@ export const en: Content = {
 						},
 						tags: ["Naver SA", "CPC Bidding", "Shopping Ads"],
 					},
-					{
-						id: "airasia-paid-media",
-						brand: "AirAsia",
-						period: "2024 – Present",
-						title: "Paid Media Execution, Monitoring & Route Scaling",
-						summary:
-							"Ongoing multi-channel paid media execution and performance monitoring across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads — cutting agency fees to zero.",
-						metrics: [
-							{ value: "+47.8%", label: "YoY traffic (3.86M)" },
-							{ value: "+163%", label: "Kota Kinabalu YoY" },
-							{ value: "5%→0%", label: "Agency creation fee" },
-						],
-						highlights: [
-							"Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
-							"Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
-						],
-						cover: "work/airasia-ad-bigsale.jpg",
-						gallery: [
-							"work/airasia-ad-bigsale.jpg",
-							"work/airasia-ad-asaf.jpg",
-						],
-						tags: ["Toss", "Moloco", "Apple Search", "Naver SEM"],
-					},
 				],
 			},
 			{
@@ -664,75 +664,6 @@ export const en: Content = {
 				description:
 					"Insight-driven ad creative planning, TPO storytelling and social channel growth built around customer behaviour.",
 				campaigns: [
-					{
-						id: "lghh-veilment",
-						brand: "LG H&H · Veilment",
-						period: "2021",
-						title: "Trial Deal Creatives & Binghasu Male TPO Campaign",
-						summary:
-							"Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
-						metrics: [
-							{ value: "+431%", label: "First-purchase sign-ups" },
-							{ value: "+364%", label: "Kakao Plus Friends" },
-							{ value: "~330%", label: "Gym TPO ROAS" },
-						],
-						highlights: [
-							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales), contributing to the **highest operating profit on the 3rd Brand Day event**.",
-							"Planned monthly brand event concepts and seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
-						],
-						cover: "work/veilment-trial.jpg",
-						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
-						detailCta: "Read Problem · Action · Result",
-						details: {
-							casesTitle: "Consumer Insight & Creative Case Studies (2 Cases)",
-							mediaTitle: "Campaign Creatives",
-							cases: [
-								{
-									badge: "Case 01 · Trial Deal",
-									title: "200ml Kakao One-Tap Trial Deal & CRM Funnel",
-									contribution:
-										"Male Consumer Research 20% · Facebook Ad Creative 100%",
-									problem: [
-										"Rising customer fatigue and message blocks from frequent promotional alerts.",
-										"Narrow male audience caused by Veilment's traditionally feminine tone and manner, dragging down overall ad efficiency.",
-										"Low new-customer sign-up rate despite a high repeat purchase rate — requiring root-cause diagnosis of entry barriers.",
-									],
-									action: [
-										'**Root-Cause Research:** Internal perception research showed LG H&H body wash was seen as *"budget / holiday gift"* while premium line Veilment had low awareness, making full-price entry steep; male interviews revealed men rarely chose body wash themselves (female household members made the purchase).',
-										"**Offer & CRM Design:** Built on the high repurchase rate to launch a low-barrier **200ml sample Trial Deal**, gated behind **KakaoTalk one-tap sign-up** to expand the owned CRM pool.",
-										"**Facebook Creative Planning (100%):** Featured **global sales proof** to lift awareness and trust, surfaced the **KakaoTalk login condition** intuitively to drive Plus Friend sign-ups, and presented the **concrete net trial price** clearly.",
-									],
-									result: [
-										"**+431% increase in first-purchase sign-ups** (strictly counting users who signed up and completed a first purchase).",
-										"**+364% growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
-										"Generated **17.84% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **155% ROAS** with sustained new-user acquisition.",
-										"Triggered a **2-week post-purchase CRM message** to Trial Deal buyers to drive **full-size product upsells**.",
-									],
-								},
-								{
-									badge: "Case 02 · Binghasu Cooling",
-									title: "Glacier Water Cooling Line — Male TPO Campaign",
-									contribution:
-										"Contribution 30% · Facebook Ad Copy & Content Planning",
-									problem: [
-										"Launching a new cooling and functional body wash line (Binghasu) that emphasised **performance over fragrance**.",
-										"Needed a distinct marketing angle highlighting functional cooling benefits, breaking away from the fragrance-led positioning of the existing Veilment line.",
-									],
-									action: [
-										"**Segment Discovery & Copy A/B Testing:** Ran market research and copy A/B tests, uncovering a real pain point (*avoiding cold showers even in hot weather*) and validating that **men preferred cooling functionality significantly more than women**.",
-										"**TPO (Time, Place, Occasion) Content Planning:** Planned and executed situational Facebook creatives tied to everyday discomforts and seasonal moments — *tropical nights disrupting sleep, post-outdoor heat, and humid rainy days*.",
-										"**Male-Focused Gym & Workout Hooks:** Created dedicated **gym and post-exercise content** to directly attract and convert male shoppers.",
-									],
-									result: [
-										"Successfully identified a **new male target segment** and validated cooling performance as a high-converting selling point.",
-										"Hit the **highest daily sales record in May**, with Facebook content contributing **over 30% of monthly sales**.",
-										"Gym & exercise-related TPO content achieved **~330% monthly ROAS**.",
-									],
-								},
-							],
-						},
-						tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
-					},
 					{
 						id: "vickyful-instagram",
 						brand: "Owned Channel · @vickyful_",
@@ -810,6 +741,75 @@ export const en: Content = {
 							},
 						],
 						tags: ["Instagram Reels", "Channel Ops", "Brand Voice"],
+					},
+					{
+						id: "lghh-veilment",
+						brand: "LG H&H · Veilment",
+						period: "2021",
+						title: "Trial Deal Creatives & Binghasu Male TPO Campaign",
+						summary:
+							"Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
+						metrics: [
+							{ value: "+431%", label: "First-purchase sign-ups" },
+							{ value: "+364%", label: "Kakao Plus Friends" },
+							{ value: "~330%", label: "Gym TPO ROAS" },
+						],
+						highlights: [
+							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales), contributing to the **highest operating profit on the 3rd Brand Day event**.",
+							"Planned monthly brand event concepts and seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
+						],
+						cover: "work/veilment-trial.jpg",
+						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
+						detailCta: "Read Problem · Action · Result",
+						details: {
+							casesTitle: "Consumer Insight & Creative Case Studies (2 Cases)",
+							mediaTitle: "Campaign Creatives",
+							cases: [
+								{
+									badge: "Case 01 · Trial Deal",
+									title: "200ml Kakao One-Tap Trial Deal & CRM Funnel",
+									contribution:
+										"Male Consumer Research 20% · Facebook Ad Creative 100%",
+									problem: [
+										"Rising customer fatigue and message blocks from frequent promotional alerts.",
+										"Narrow male audience caused by Veilment's traditionally feminine tone and manner, dragging down overall ad efficiency.",
+										"Low new-customer sign-up rate despite a high repeat purchase rate — requiring root-cause diagnosis of entry barriers.",
+									],
+									action: [
+										'**Root-Cause Research:** Internal perception research showed LG H&H body wash was seen as *"budget / holiday gift"* while premium line Veilment had low awareness, making full-price entry steep; male interviews revealed men rarely chose body wash themselves (female household members made the purchase).',
+										"**Offer & CRM Design:** Built on the high repurchase rate to launch a low-barrier **200ml sample Trial Deal**, gated behind **KakaoTalk one-tap sign-up** to expand the owned CRM pool.",
+										"**Facebook Creative Planning (100%):** Featured **global sales proof** to lift awareness and trust, surfaced the **KakaoTalk login condition** intuitively to drive Plus Friend sign-ups, and presented the **concrete net trial price** clearly.",
+									],
+									result: [
+										"**+431% increase in first-purchase sign-ups** (strictly counting users who signed up and completed a first purchase).",
+										"**+364% growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
+										"Generated **17.84% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **155% ROAS** with sustained new-user acquisition.",
+										"Triggered a **2-week post-purchase CRM message** to Trial Deal buyers to drive **full-size product upsells**.",
+									],
+								},
+								{
+									badge: "Case 02 · Binghasu Cooling",
+									title: "Glacier Water Cooling Line — Male TPO Campaign",
+									contribution:
+										"Contribution 30% · Facebook Ad Copy & Content Planning",
+									problem: [
+										"Launching a new cooling and functional body wash line (Binghasu) that emphasised **performance over fragrance**.",
+										"Needed a distinct marketing angle highlighting functional cooling benefits, breaking away from the fragrance-led positioning of the existing Veilment line.",
+									],
+									action: [
+										"**Segment Discovery & Copy A/B Testing:** Ran market research and copy A/B tests, uncovering a real pain point (*avoiding cold showers even in hot weather*) and validating that **men preferred cooling functionality significantly more than women**.",
+										"**TPO (Time, Place, Occasion) Content Planning:** Planned and executed situational Facebook creatives tied to everyday discomforts and seasonal moments — *tropical nights disrupting sleep, post-outdoor heat, and humid rainy days*.",
+										"**Male-Focused Gym & Workout Hooks:** Created dedicated **gym and post-exercise content** to directly attract and convert male shoppers.",
+									],
+									result: [
+										"Successfully identified a **new male target segment** and validated cooling performance as a high-converting selling point.",
+										"Hit the **highest daily sales record in May**, with Facebook content contributing **over 30% of monthly sales**.",
+										"Gym & exercise-related TPO content achieved **~330% monthly ROAS**.",
+									],
+								},
+							],
+						},
+						tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
 					},
 				],
 			},
