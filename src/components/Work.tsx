@@ -866,8 +866,8 @@ function CompactModalCard({
 
 	return (
 		<article className="flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition-colors hover:border-ink/30">
-			{/* Representative cover image */}
-			{item.cover && (
+			{/* Representative cover image (or editorial typographic banner if no photo yet) */}
+			{item.cover ? (
 				<button
 					type="button"
 					onClick={() => hasDetail && onOpenDetail(item)}
@@ -888,6 +888,36 @@ function CompactModalCard({
 							{(item.video || item.videos?.length) && (
 								<PlayIcon className="size-3 fill-current" />
 							)}
+							{item.mediaBadge}
+						</span>
+					)}
+				</button>
+			) : (
+				<button
+					type="button"
+					onClick={() => hasDetail && onOpenDetail(item)}
+					aria-label={`${plainTitle} — ${item.detailCta ?? "View details"}`}
+					className="group relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden border-b border-line bg-ink p-6 text-left text-white"
+				>
+					<span
+						aria-hidden
+						className="absolute top-0 right-0 h-16 w-28 bg-brand transition-transform duration-500 group-hover:scale-105"
+					/>
+					<span className="relative text-[11px] font-bold tracking-[0.14em] text-white/70 uppercase">
+						{item.brand}
+					</span>
+					<div className="relative">
+						<p className="display whitespace-pre-line text-2xl leading-[1.08] font-black tracking-[-0.02em] text-white sm:text-[26px]">
+							{item.title}
+						</p>
+						{item.details?.venue && (
+							<p className="mt-2 text-xs font-medium text-white/70">
+								{item.details.venue}
+							</p>
+						)}
+					</div>
+					{item.mediaBadge && (
+						<span className="absolute right-3 bottom-3 inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">
 							{item.mediaBadge}
 						</span>
 					)}
@@ -1062,7 +1092,12 @@ export function Work() {
 								</div>
 
 								{cat.layout === "modal-cards" ? (
-									<div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+									<div
+										className={cn(
+											"grid gap-5 md:grid-cols-2",
+											count !== 4 && "lg:grid-cols-3",
+										)}
+									>
 										{cat.campaigns.map((camp) => (
 											<CompactModalCard
 												key={camp.id}

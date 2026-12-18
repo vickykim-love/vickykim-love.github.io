@@ -137,12 +137,64 @@ export const en: Content = {
 		categories: [
 			{
 				id: "offline-events",
-				label: "Offline Events",
-				headline: "Offline Event & Booth Activation",
+				label: "Events & Partnerships",
+				headline: "Offline Events & Brand Partnerships",
 				description:
-					"End-to-end planning and on-site execution of brand booths that convert foot traffic into app installs, followers and route bookings.",
+					"End-to-end festival partnerships, promotional landing pages, paid media, KOL invitations and on-site brand booths that turn cultural moments into measurable engagement.",
 				layout: "modal-cards",
 				campaigns: [
+					{
+						id: "airasia-waterbomb-sokcho",
+						brand: "AirAsia · Official Sponsor",
+						period: "Jul – Aug 2026",
+						title: "AirAsia X\nWATERBOMB SOKCHO 2026",
+						summary:
+							"End-to-end partnership campaign ownership for AirAsia's official sponsorship of Waterbomb Sokcho — spanning influencer invitations, promo landing page planning, paid media execution, and compliant giveaway operations.",
+						metrics: [
+							{ value: "End-to-End", label: "KOL · Page · Paid · Event Ops" },
+							{ value: "100%", label: "Fraud-filtered & T&C verified" },
+						],
+						highlights: [
+							"Invited and coordinated **influencers to attend Waterbomb Sokcho** to amplify festival visibility and organic social buzz for AirAsia.",
+							"Planned the **promotional landing page** and owned the **paid media mix & execution** driving targeted traffic into the ticket giveaway campaign.",
+							"Managed the full **giveaway event mechanics, prize T&C review, and strict entry auditing** — filtering out fraudulent and duplicate submissions end-to-end.",
+						],
+						mediaBadge: "Partnership Scope",
+						detailCta: "View full campaign scope",
+						details: {
+							venue:
+								"Hanwha Resort Seorak Sorano, Sokcho (WATERBOMB SOKCHO 2026)",
+							target: "Gen-Z & millennial summer music festival audience",
+							programsTitle: "End-to-End Partnership Ownership",
+							mediaTitle: "Campaign Media",
+							programs: [
+								{
+									name: "Influencer Invitations & Hosting",
+									mechanic: "Curated and invited creators to Waterbomb Sokcho",
+									goal: "Selected and coordinated festival-fit influencers on behalf of AirAsia to maximise on-site social coverage and lifestyle brand affinity.",
+								},
+								{
+									name: "Promotional Landing Page Planning",
+									mechanic:
+										"End-to-end promo page structure, messaging & entry UX",
+									goal: "Planned the dedicated Waterbomb Sokcho promotional page to connect ticket-giveaway incentives clearly with AirAsia flight booking journeys.",
+								},
+								{
+									name: "Paid Media Mix & Execution",
+									mechanic:
+										"Multi-channel paid acquisition to promo landing page",
+									goal: "Designed the paid media mix and executed live campaign delivery to drive high-intent festival traffic into the promotional page.",
+								},
+								{
+									name: "Giveaway Governance, Fraud Audit & T&Cs",
+									mechanic:
+										"Event mechanics, prize T&C verification & entry screening",
+									goal: "Owned the full giveaway operation — verifying all prize **Terms & Conditions (T&Cs)** and **thoroughly auditing entries to filter out fraudulent / invalid submissions** before winner selection.",
+								},
+							],
+						},
+						tags: ["Brand Partnership", "Paid Media", "KOL", "Event Ops"],
+					},
 					{
 						id: "airasia-goout",
 						brand: "AirAsia",
