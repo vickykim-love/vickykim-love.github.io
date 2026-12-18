@@ -139,13 +139,10 @@ export interface Content {
 		ctaInstagram: string;
 		ctaResume: string;
 		photoAlt: string;
-		dashboard: {
-			title: string;
-			revenue: string;
-			revenueValue: string;
-			revenueDelta: string;
-			channelsTitle: string;
-			channels: { name: string; value: string; share: number }[];
+		badge: {
+			status: string;
+			languages: string;
+			subtitle: string;
 		};
 	};
 	stats: Stat[];

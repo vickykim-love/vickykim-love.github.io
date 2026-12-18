@@ -29,24 +29,16 @@ export const ko: Content = {
 		role: "브랜드 & 퍼포먼스 마케터",
 		tagline: "브랜드의 스케일, 퍼포먼스의 정밀함.",
 		specialties:
-			"소비자 인사이트, 페이드 미디어, KOL, 오프라인 팝업을 측정 가능한 매출로 연결하는 풀퍼널 마케터입니다. AirAsia, Spotify KR, Cafe24, LG생활건강과 함께 한국과 APAC 시장을 잇습니다.",
+			"소비자 인사이트, 페이드 미디어, KOL, 오프라인 팝업을 측정 가능한 매출로 연결하는 풀퍼널 마케터입니다. AirAsia 인하우스와 에이전시(Spotify KR · LG생활건강 · 이커머스 브랜드)를 거치며 한국과 APAC 시장을 잇고 있습니다.",
 		ctaEmail: "이메일 보내기",
 		ctaLinkedIn: "LinkedIn",
 		ctaInstagram: "Instagram",
 		ctaResume: "이력서 다운로드",
 		photoAlt: "ChaeYoung Kim 프로필 사진",
-		dashboard: {
-			title: "AirAsia 성장 지표",
-			revenue: "한국 웹·앱 트래픽 · 1–10월 YoY",
-			revenueValue: "+47.8%",
-			revenueDelta: "261만 → 386만",
-			channelsTitle: "노선 & 운영 임팩트",
-			channels: [
-				{ name: "코타키나발루", value: "+163%", share: 36 },
-				{ name: "시드니 노선", value: "+63%", share: 26 },
-				{ name: "제작 수수료", value: "5%→0%", share: 20 },
-				{ name: "KOL 정시 납품", value: "100%", share: 18 },
-			],
+		badge: {
+			status: "시드니 · 풀타임 합법 근무 가능",
+			languages: "EN / KO",
+			subtitle: "인하우스: AirAsia · 담당 브랜드: Spotify KR, LG생활건강",
 		},
 	},
 	stats: [

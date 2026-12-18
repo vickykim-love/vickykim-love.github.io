@@ -1,178 +1,19 @@
-import { ArrowUpRightIcon, MailIcon, MapPinIcon } from "lucide-react";
-import CountUp from "@/components/CountUp";
+import { MailIcon, MapPinIcon } from "lucide-react";
 import { InstagramIcon, LinkedInIcon } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import { asset, site } from "@/content/site";
-import { useInView } from "@/hooks/use-scroll";
 import { useLang } from "@/i18n/LanguageProvider";
 import { useActions } from "@/lib/actions";
-import { cn } from "@/lib/utils";
-
-const CHANNEL_COLOURS = ["var(--brand)", "var(--ink)", "#8a8e96", "#c9cbd1"];
-const SPARK = [
-	18, 22, 20, 27, 25, 31, 29, 36, 34, 41, 39, 47, 45, 53, 58, 56, 64, 70,
-];
-
-function Sparkline({ play }: { play: boolean }) {
-	const w = 280;
-	const h = 76;
-	const max = Math.max(...SPARK);
-	const min = Math.min(...SPARK);
-	const pts = SPARK.map((v, i) => [
-		(i / (SPARK.length - 1)) * w,
-		h - ((v - min) / (max - min)) * (h - 10) - 5,
-	]);
-	const line = pts
-		.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`)
-		.join(" ");
-	const area = `${line} L${w},${h} L0,${h} Z`;
-	const [lx, ly] = pts[pts.length - 1];
-	return (
-		<svg
-			viewBox={`0 0 ${w} ${h}`}
-			className="h-[76px] w-full overflow-visible"
-			aria-hidden
-		>
-			<defs>
-				<linearGradient id="spark-fill" x1="0" x2="0" y1="0" y2="1">
-					<stop offset="0%" stopColor="var(--brand)" stopOpacity="0.22" />
-					<stop offset="100%" stopColor="var(--brand)" stopOpacity="0" />
-				</linearGradient>
-			</defs>
-			{[0.25, 0.5, 0.75].map((g) => (
-				<line
-					key={g}
-					x1="0"
-					x2={w}
-					y1={h * g}
-					y2={h * g}
-					stroke="var(--line)"
-					strokeDasharray="3 4"
-				/>
-			))}
-			<path
-				d={area}
-				fill="url(#spark-fill)"
-				className={cn(
-					"transition-opacity delay-700 duration-1000",
-					play ? "opacity-100" : "opacity-0",
-				)}
-			/>
-			<path
-				d={line}
-				fill="none"
-				stroke="var(--brand)"
-				strokeWidth="2.5"
-				strokeLinecap="round"
-				strokeLinejoin="round"
-				pathLength={1}
-				strokeDasharray="1"
-				strokeDashoffset={play ? 0 : 1}
-				style={{
-					transition: "stroke-dashoffset 1.8s cubic-bezier(.3,.7,.2,1) .2s",
-				}}
-			/>
-			<circle
-				cx={lx}
-				cy={ly}
-				r="4.5"
-				fill="var(--brand)"
-				className={cn(
-					"transition-opacity delay-[1.9s]",
-					play ? "opacity-100" : "opacity-0",
-				)}
-			/>
-		</svg>
-	);
-}
-
-function Dashboard() {
-	const { t } = useLang();
-	const d = t.hero.dashboard;
-	const [ref, inView] = useInView<HTMLDivElement>();
-	return (
-		<div
-			ref={ref}
-			className="mx-auto w-full max-w-[340px] rounded-2xl border border-line bg-white p-5 shadow-[0_24px_60px_-20px_rgb(35_37_41/0.4)] sm:w-[328px] lg:mx-0"
-		>
-			<p className="text-sm font-bold text-ink">{d.title}</p>
-			<p className="text-xs text-subtle">{d.revenue}</p>
-			<div className="flex items-baseline gap-2">
-				<span className="display mt-2 text-3xl font-black text-ink tabular-nums">
-					{(() => {
-						const m = d.revenueValue.match(
-							/^([^0-9]*)([0-9]+(?:\.[0-9]+)?)(.*)$/,
-						);
-						if (!m) return d.revenueValue;
-						return (
-							<>
-								{m[1]}
-								<CountUp
-									to={Number(m[2])}
-									decimals={(m[2].split(".")[1] ?? "").length}
-									duration={1.4}
-									easing="spring"
-									trigger="load"
-								/>
-								{m[3]}
-							</>
-						);
-					})()}
-				</span>
-				<span className="inline-flex items-center text-xs font-bold text-brand">
-					<ArrowUpRightIcon className="size-3.5" />
-					{d.revenueDelta}
-				</span>
-			</div>
-			<div className="mt-2">
-				<Sparkline play={inView} />
-			</div>
-			<p className="mt-4 mb-2 text-[11px] font-semibold text-subtle">
-				{d.channelsTitle}
-			</p>
-			<div className="flex h-2 overflow-hidden rounded-full bg-panel">
-				{d.channels.map((c, i) => (
-					<span
-						key={c.name}
-						title={`${c.name} · ${c.value}`}
-						className="h-full transition-[width] duration-1000 ease-out"
-						style={{
-							width: inView ? `${c.share}%` : "0%",
-							transitionDelay: `${600 + i * 150}ms`,
-							background: CHANNEL_COLOURS[i],
-						}}
-					/>
-				))}
-			</div>
-			<ul className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2">
-				{d.channels.map((c, i) => (
-					<li
-						key={c.name}
-						className="flex min-w-0 items-center gap-1.5 text-[11px] text-body"
-					>
-						<span
-							className="size-2 shrink-0 rounded-[2px]"
-							style={{ background: CHANNEL_COLOURS[i] }}
-						/>
-						<span className="truncate">{c.name}</span>
-						<span className="ml-auto shrink-0 font-semibold text-ink tabular-nums">
-							{c.value}
-						</span>
-					</li>
-				))}
-			</ul>
-		</div>
-	);
-}
 
 function Portrait() {
 	const { t } = useLang();
+	const b = t.hero.badge;
 	return (
-		<div className="relative mx-auto aspect-[1/1] w-full max-w-[420px] sm:aspect-[4/5] lg:mr-0">
+		<div className="relative mx-auto aspect-[4/5] w-full max-w-[400px] lg:mr-0">
 			{/* offset frame */}
 			<div
 				aria-hidden
-				className="absolute inset-0 translate-x-4 translate-y-4 rounded-[28px] border-2 border-ink"
+				className="absolute inset-0 translate-x-3.5 translate-y-3.5 rounded-[28px] border-2 border-ink sm:translate-x-4 sm:translate-y-4"
 			/>
 			<div className="relative h-full overflow-hidden rounded-[28px] bg-ink">
 				{site.photoFile ? (
@@ -195,6 +36,22 @@ function Portrait() {
 						</div>
 					</div>
 				)}
+
+				{/* Minimal editorial caption badge */}
+				<div className="absolute right-3.5 bottom-3.5 left-3.5 rounded-2xl border border-white/80 bg-white/94 px-3.5 py-2.5 shadow-[0_16px_36px_-14px_rgb(17_19_24/0.45)] backdrop-blur-md animate-in fade-in slide-in-from-bottom-4 fill-mode-both delay-500 duration-700 sm:px-4 sm:py-3">
+					<div className="flex items-center justify-between gap-2 text-[11.5px] font-bold text-ink">
+						<span className="inline-flex min-w-0 items-center gap-1.5 truncate">
+							<span className="size-1.5 shrink-0 rounded-full bg-brand" />
+							<span className="truncate">{b.status}</span>
+						</span>
+						<span className="shrink-0 text-[10.5px] font-bold tracking-[0.06em] text-brand">
+							{b.languages}
+						</span>
+					</div>
+					<p className="mt-0.5 truncate text-[11px] font-medium text-subtle">
+						{b.subtitle}
+					</p>
+				</div>
 			</div>
 		</div>
 	);
@@ -301,9 +158,6 @@ export function Hero() {
 				<div className="relative pb-12 sm:pb-16 lg:pb-20">
 					<div className="animate-in fade-in zoom-in-95 fill-mode-both delay-200 duration-1000">
 						<Portrait />
-					</div>
-					<div className="relative z-10 -mt-16 px-2 animate-in fade-in slide-in-from-bottom-8 fill-mode-both delay-700 duration-1000 sm:-mt-32 sm:px-0 lg:absolute lg:bottom-12 lg:-left-6 lg:mt-0 xl:-left-14">
-						<Dashboard />
 					</div>
 				</div>
 			</div>

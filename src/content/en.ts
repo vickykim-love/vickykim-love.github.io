@@ -29,24 +29,16 @@ export const en: Content = {
 		role: "Brand & Performance Marketer",
 		tagline: "Brand scale. Performance discipline.",
 		specialties:
-			"Full-funnel brand & performance marketer turning consumer insights, paid media, KOLs and offline activations into measurable revenue — across AirAsia, Spotify KR, Cafe24 and LG H&H.",
+			"Full-funnel brand & performance marketer turning consumer insights, paid media, KOLs and offline activations into measurable revenue — in-house at AirAsia and across agency clients including Spotify KR, LG H&H and e-commerce brands.",
 		ctaEmail: "Email ChaeYoung",
 		ctaLinkedIn: "LinkedIn",
 		ctaInstagram: "Instagram",
 		ctaResume: "Download resume",
 		photoAlt: "Portrait of ChaeYoung Kim",
-		dashboard: {
-			title: "AirAsia growth",
-			revenue: "Korea web & app traffic · Jan–Oct YoY",
-			revenueValue: "+47.8%",
-			revenueDelta: "2.61M → 3.86M",
-			channelsTitle: "Route & operational impact",
-			channels: [
-				{ name: "Kota Kinabalu", value: "+163%", share: 36 },
-				{ name: "Sydney route", value: "+63%", share: 26 },
-				{ name: "Agency fee", value: "5%→0%", share: 20 },
-				{ name: "KOL on-time", value: "100%", share: 18 },
-			],
+		badge: {
+			status: "Sydney · Full-time Work Rights",
+			languages: "EN / KO",
+			subtitle: "In-house: AirAsia · Clients: Spotify KR, LG H&H",
 		},
 	},
 	stats: [
