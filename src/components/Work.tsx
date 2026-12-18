@@ -1091,38 +1091,40 @@ export function Work() {
 			<div className="wrap">
 				<SectionHeading label={w.label} id="work-title" />
 
-				<div className="mb-10 flex flex-col gap-5 sm:mb-12 lg:flex-row lg:items-end lg:justify-between lg:gap-6">
-					<p className="max-w-xl text-[15.5px] leading-relaxed text-body sm:text-[16.5px]">
+				<div className="mb-10 sm:mb-12">
+					<p className="text-[16px] leading-[1.65] text-body sm:text-[17px]">
 						{w.intro}
 					</p>
-					<ToggleGroup
-						value={[activeFilter]}
-						onValueChange={(v) => setFilter(v[0] ?? "__all")}
-						className="no-print flex flex-wrap gap-2"
-						aria-label="Filter experience categories"
-					>
-						<ToggleGroupItem
-							value="__all"
-							className="h-11 flex-none rounded-full! border border-line bg-white px-3.5 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white sm:h-10 sm:px-4"
+					<div className="no-print -mx-5 mt-6 overflow-x-auto px-5 pb-1 sm:mx-0 sm:px-0">
+						<ToggleGroup
+							value={[activeFilter]}
+							onValueChange={(v) => setFilter(v[0] ?? "__all")}
+							className="inline-flex w-max items-center gap-2"
+							aria-label="Filter experience categories"
 						>
-							{w.all}
-						</ToggleGroupItem>
-						{w.categories.map((c, idx) => (
 							<ToggleGroupItem
-								key={c.id}
-								value={c.id}
-								className="h-11 flex-none rounded-full! border border-line bg-white px-3.5 text-xs font-semibold text-body hover:border-ink hover:bg-white hover:text-ink data-[pressed]:border-ink data-[pressed]:bg-ink data-[pressed]:text-white sm:h-10 sm:px-4"
+								value="__all"
+								className="h-10 flex-none cursor-pointer whitespace-nowrap rounded-full! border-0 bg-panel px-4 text-[13px] font-semibold text-body transition-colors hover:bg-line/70 hover:text-ink data-[pressed]:bg-ink data-[pressed]:text-white data-[pressed]:shadow-sm"
 							>
-								<span className="mr-1.5 font-bold opacity-60 tabular-nums">
-									0{idx + 1}
-								</span>
-								{c.label}
-								<span className="ml-1.5 text-[10.5px] font-semibold opacity-55 tabular-nums">
-									{c.campaigns.length}
-								</span>
+								{w.all}
 							</ToggleGroupItem>
-						))}
-					</ToggleGroup>
+							{w.categories.map((c, idx) => (
+								<ToggleGroupItem
+									key={c.id}
+									value={c.id}
+									className="h-10 flex-none cursor-pointer whitespace-nowrap rounded-full! border-0 bg-panel px-4 text-[13px] font-semibold text-body transition-colors hover:bg-line/70 hover:text-ink data-[pressed]:bg-ink data-[pressed]:text-white data-[pressed]:shadow-sm"
+								>
+									<span className="mr-1.5 text-[11.5px] font-bold opacity-55 tabular-nums">
+										0{idx + 1}
+									</span>
+									{c.label}
+									<span className="ml-1.5 text-[11px] font-semibold opacity-50 tabular-nums">
+										{c.campaigns.length}
+									</span>
+								</ToggleGroupItem>
+							))}
+						</ToggleGroup>
+					</div>
 				</div>
 
 				<div className="space-y-16 sm:space-y-20">
