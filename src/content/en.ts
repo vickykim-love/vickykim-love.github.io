@@ -204,6 +204,10 @@ export const en: Content = {
 								href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
 							},
 							{
+								label: "Waterbomb Official Instagram",
+								href: "https://www.instagram.com/p/DcNn_YHCaoq/",
+							},
+							{
 								label: "AirAsia Newsroom",
 								href: "https://newsroom.airasia.com/news/2026/8/24/-2026-",
 							},

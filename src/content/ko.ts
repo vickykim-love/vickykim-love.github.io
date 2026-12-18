@@ -203,6 +203,10 @@ export const ko: Content = {
 								href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
 							},
 							{
+								label: "워터밤 공식 인스타그램",
+								href: "https://www.instagram.com/p/DcNn_YHCaoq/",
+							},
+							{
 								label: "에어아시아 뉴스룸",
 								href: "https://newsroom.airasia.com/news/2026/8/24/-2026-",
 							},
