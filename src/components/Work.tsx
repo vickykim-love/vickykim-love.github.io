@@ -190,11 +190,13 @@ function CampaignCard({
 	wide,
 	spacious,
 	onZoom,
+	onOpenDetail,
 }: {
 	item: CampaignItem;
 	wide: boolean;
 	spacious?: boolean;
 	onZoom: (img: string, title: string) => void;
+	onOpenDetail?: (item: CampaignItem) => void;
 }) {
 	const images = item.gallery?.length
 		? item.gallery
@@ -416,6 +418,20 @@ function CampaignCard({
 					</p>
 				)}
 
+				{/* Detail modal CTA (for Problem · Action · Result case studies) */}
+				{item.details && onOpenDetail && (
+					<div className="mt-5 border-t border-line/70 pt-4">
+						<button
+							type="button"
+							onClick={() => onOpenDetail(item)}
+							className="group inline-flex w-full cursor-pointer items-center justify-between rounded-xl border border-line bg-panel/70 px-4 py-3 text-left text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
+						>
+							<span>{item.detailCta ?? "Read Problem · Action · Result"}</span>
+							<ArrowUpRightIcon className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+						</button>
+					</div>
+				)}
+
 				{/* External links only (tags removed to keep cards clean and uncluttered) */}
 				{item.links && item.links.length > 0 && (
 					<div
@@ -560,6 +576,110 @@ function CampaignDetailModal({
 							</div>
 						))}
 					</dl>
+
+					{/* Problem · Action · Result Case Studies */}
+					{item.details?.cases && item.details.cases.length > 0 && (
+						<div className="space-y-4">
+							{item.details.casesTitle && (
+								<h4 className="text-xs font-bold tracking-[0.12em] text-subtle uppercase [:lang(ko)_&]:tracking-normal">
+									{item.details.casesTitle}
+								</h4>
+							)}
+							{item.details.cases.map((cs) => (
+								<div
+									key={cs.badge + cs.title}
+									className="overflow-hidden rounded-2xl border border-line bg-white"
+								>
+									<div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-panel/60 px-4 py-3 sm:px-5 sm:py-3.5">
+										<div className="flex flex-wrap items-center gap-2">
+											<span className="rounded-md bg-brand px-2 py-0.5 text-[11px] font-extrabold tracking-wide text-white uppercase">
+												{cs.badge}
+											</span>
+											<h5 className="text-[15px] font-extrabold tracking-[-0.01em] text-ink sm:text-[16px]">
+												{cs.title}
+											</h5>
+										</div>
+										{cs.contribution && (
+											<span className="text-[11.5px] font-semibold text-subtle">
+												{cs.contribution}
+											</span>
+										)}
+									</div>
+
+									<div className="divide-y divide-line/80">
+										{/* Problem */}
+										<div className="grid gap-1.5 px-4 py-3.5 sm:grid-cols-[5.5rem_1fr] sm:gap-4 sm:px-5 sm:py-4">
+											<span className="text-[11px] font-extrabold tracking-[0.1em] text-subtle uppercase sm:pt-0.5">
+												Problem
+											</span>
+											<ul className="space-y-1.5">
+												{cs.problem.map((line) => (
+													<li
+														key={line}
+														className="flex gap-2 text-[13.5px] leading-[1.62] text-body"
+													>
+														<span
+															aria-hidden
+															className="mt-[9px] size-1 shrink-0 rounded-full bg-subtle/70"
+														/>
+														<span>
+															<RichText text={line} />
+														</span>
+													</li>
+												))}
+											</ul>
+										</div>
+
+										{/* Action */}
+										<div className="grid gap-1.5 px-4 py-3.5 sm:grid-cols-[5.5rem_1fr] sm:gap-4 sm:px-5 sm:py-4">
+											<span className="text-[11px] font-extrabold tracking-[0.1em] text-ink uppercase sm:pt-0.5">
+												Action
+											</span>
+											<ul className="space-y-1.5">
+												{cs.action.map((line) => (
+													<li
+														key={line}
+														className="flex gap-2 text-[13.5px] leading-[1.62] text-body"
+													>
+														<span
+															aria-hidden
+															className="mt-[9px] size-1 shrink-0 rounded-full bg-ink"
+														/>
+														<span>
+															<RichText text={line} />
+														</span>
+													</li>
+												))}
+											</ul>
+										</div>
+
+										{/* Result */}
+										<div className="grid gap-1.5 bg-brand-tint/45 px-4 py-3.5 sm:grid-cols-[5.5rem_1fr] sm:gap-4 sm:px-5 sm:py-4">
+											<span className="text-[11px] font-extrabold tracking-[0.1em] text-brand uppercase sm:pt-0.5">
+												Result
+											</span>
+											<ul className="space-y-1.5">
+												{cs.result.map((line) => (
+													<li
+														key={line}
+														className="flex gap-2 text-[13.5px] leading-[1.62] text-ink"
+													>
+														<span
+															aria-hidden
+															className="mt-[9px] size-1 shrink-0 rounded-full bg-brand"
+														/>
+														<span>
+															<RichText text={line} />
+														</span>
+													</li>
+												))}
+											</ul>
+										</div>
+									</div>
+								</div>
+							))}
+						</div>
+					)}
 
 					{/* Booth Programs */}
 					{item.details?.programs && item.details.programs.length > 0 && (
@@ -959,6 +1079,7 @@ export function Work() {
 												item={camp}
 												wide={true}
 												onZoom={(src, title) => setZoom({ src, title })}
+												onOpenDetail={(selected) => setDetail(selected)}
 											/>
 										))}
 									</div>
@@ -968,6 +1089,7 @@ export function Work() {
 											item={cat.campaigns[0]}
 											wide={true}
 											onZoom={(src, title) => setZoom({ src, title })}
+											onOpenDetail={(selected) => setDetail(selected)}
 										/>
 										<div className="grid gap-5 md:grid-cols-2">
 											{cat.campaigns.slice(1).map((camp) => (
@@ -977,6 +1099,7 @@ export function Work() {
 													wide={false}
 													spacious={true}
 													onZoom={(src, title) => setZoom({ src, title })}
+													onOpenDetail={(selected) => setDetail(selected)}
 												/>
 											))}
 										</div>
@@ -999,6 +1122,7 @@ export function Work() {
 												wide={count === 1}
 												spacious={count === 2}
 												onZoom={(src, title) => setZoom({ src, title })}
+												onOpenDetail={(selected) => setDetail(selected)}
 											/>
 										))}
 									</div>

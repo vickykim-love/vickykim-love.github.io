@@ -416,19 +416,61 @@ export const en: Content = {
 					{
 						id: "cafe24-meta-reels",
 						brand: "Cafe24 · Fashion Client",
-						period: "2022",
+						period: "Feb – Dec 2022",
 						title: "Meta Retargeting &\nReels Conversion Turnaround",
 						summary:
-							"Launched Meta in-platform retargeting and Reels conversion ads (80% contribution) after the client declined external retargeting.",
+							"Diagnosed conversion bottlenecks from mall & ad data — pivoting into Meta in-platform retargeting, Reels conversions, and prior-year summer winners.",
 						metrics: [
 							{ value: "+479%", label: "Meta ROAS lift" },
 							{ value: "+71.4%", label: "Ad-driven GMV" },
 							{ value: "1,062%", label: "Seasonal ad ROAS" },
 						],
 						highlights: [
-							"Introduced Reels conversion campaigns and video vs. carousel A/B tests, hitting the client's **highest monthly Facebook revenue on record**.",
-							"Diagnosed an April CTR drop before the client flagged a delayed shoot, relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and grow monthly budget **+22%**.",
+							"Replaced a declined Criteo proposal with **in-platform Meta retargeting & Reels conversion ads** (80% contribution), hitting the client's **highest monthly Facebook revenue on record**.",
+							"Spotted an early-April CTR drop before the client disclosed a COVID-delayed shoot — relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and lift monthly budget **+22%**.",
 						],
+						detailCta: "Read Problem · Action · Result (2 Cases)",
+						details: {
+							casesTitle: "Data-Driven Case Breakdown",
+							cases: [
+								{
+									badge: "Case 01",
+									title: "In-Platform Meta Retargeting & Reels Conversion",
+									contribution: "80% Contribution · Meta Strategy & Creative",
+									problem: [
+										"Conversion rates began rebounding in Feb 2022 after COVID with **new sign-ups growing +23% MoM** across Q1–Q2, yet there was no structured channel to bring visitors back.",
+										"Proposed external retargeting (**Criteo**), but the client declined due to low trust in third-party retargeting networks.",
+									],
+									action: [
+										"Proposed and launched an **in-platform Meta retargeting campaign** to recapture warm mall traffic without external ad networks.",
+										"Introduced **Instagram Reels conversion ads** to sustain fresh upper-funnel traffic and ran **Video vs. Carousel A/B tests** to isolate winning formats.",
+										"Built a pre- vs. 2-week post-scaling performance report to substantiate incremental budget requests.",
+									],
+									result: [
+										"Client approved budget expansion — lifting **ad-driven GMV +71.4%** vs. prior agency handover.",
+										"Delivered the client's **highest monthly Facebook revenue on record** alongside a **+479% ROAS lift**.",
+									],
+								},
+								{
+									badge: "Case 02",
+									title:
+										"Proactive CTR Diagnosis & Prior-Year Summer SKU Pivot",
+									contribution: "Storefront Audit & Rapid Creative Turnaround",
+									problem: [
+										"Detected a downward CTR trend in early April and audited the client's mall and Instagram feed — finding dark winter palettes and long-sleeve / 9-length items still dominating despite spring seasonality.",
+										"Upon reporting the audit, the client revealed their model had contracted COVID-19, delaying the new summer collection shoot.",
+									],
+									action: [
+										"Proposed immediately promoting **in-stock top-selling summer SKUs from the prior year (Mar–Apr)** instead of waiting for the delayed shoot.",
+										"Pulled the prior-year sales-ranked SKU list from the client and produced fresh Facebook creatives around proven winners.",
+									],
+									result: [
+										"Achieved **1,062% ROAS within 2 days** of launch, defending the account against a planned ad spend cut and growing monthly budget **+22%**.",
+										"Earned deep client trust by diagnosing the production bottleneck proactively before the client even raised it.",
+									],
+								},
+							],
+						},
 						tags: ["Meta Ads", "Instagram Reels", "A/B Testing"],
 					},
 					{

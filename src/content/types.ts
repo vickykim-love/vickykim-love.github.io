@@ -58,12 +58,23 @@ export interface BoothProgram {
 	goal: string;
 }
 
+export interface CaseStudyBlock {
+	badge: string;
+	title: string;
+	contribution?: string;
+	problem: RichText[];
+	action: RichText[];
+	result: RichText[];
+}
+
 export interface CampaignDetails {
 	venue?: string;
 	target?: string;
-	programsTitle: string;
-	mediaTitle: string;
-	programs: BoothProgram[];
+	programsTitle?: string;
+	mediaTitle?: string;
+	programs?: BoothProgram[];
+	casesTitle?: string;
+	cases?: CaseStudyBlock[];
 }
 
 export interface CampaignItem {
