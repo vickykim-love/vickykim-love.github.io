@@ -434,18 +434,18 @@ export const en: Content = {
 			},
 			{
 				id: "kol-aats",
-				label: "KOL & AATS",
-				headline: "KOL & Influencer Marketing (AirAsia Travel Squad)",
+				label: "KOL & Influencer",
+				headline: "KOL & Influencer Marketing",
 				description:
-					"Leading Korea's annual AirAsia Travel Squad (AATS) influencer programme from recruitment and trip coordination to breakout viral content.",
+					"Leading Korea's annual creator programme — AirAsia Travel Squad (AATS) — from recruitment and overseas trips to breakout viral content.",
 				campaigns: [
 					{
 						id: "airasia-aats-kol",
-						brand: "AirAsia Travel Squad (AATS)",
+						brand: "AirAsia · AATS",
 						period: "2025",
-						title: "Annual AirAsia Travel Squad (AATS) Programme",
+						title: "AATS 2025 Korea Programme",
 						summary:
-							"Led Korea's annual AirAsia Travel Squad (AATS) across 7 international creator trips, 90 recruits and 44 influencers with 100% on-time delivery.",
+							"Managed 7 international creator trips, 90 recruits, and 44 influencers across the year with 100% on-time delivery.",
 						metrics: [
 							{
 								value: "779K+",
@@ -455,9 +455,9 @@ export const en: Content = {
 							{ value: "100%", label: "On-time delivery" },
 						],
 						highlights: [
-							"Served as Korea's annual **AirAsia Travel Squad (AATS)** lead, owning influencer recruitment, trip itineraries, creative briefs and publishing schedules.",
+							"Owned **end-to-end Korea operations** — creator recruitment, overseas trip itineraries, creative briefs, and publishing schedules.",
 							"Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
-							"**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ cases across 8 participating countries**, reaching **779K+ views** on Instagram.",
+							"**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ entries across 8 countries**, reaching **779K+ views** on Instagram.",
 						],
 						reels: [
 							{
@@ -485,7 +485,7 @@ export const en: Content = {
 								label: "Recruitment Reel (@trip_dive)",
 							},
 						],
-						tags: ["AirAsia Travel Squad", "AATS Lead", "Best Case · Fly-Thru"],
+						tags: ["KOL Marketing", "AATS Lead", "Best Case · Fly-Thru"],
 					},
 				],
 			},

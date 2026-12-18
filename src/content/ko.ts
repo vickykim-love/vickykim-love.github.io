@@ -430,27 +430,27 @@ export const ko: Content = {
 			},
 			{
 				id: "kol-aats",
-				label: "KOL & AATS",
-				headline: "KOL & 인플루언서 마케팅 (AirAsia Travel Squad)",
+				label: "KOL & 인플루언서",
+				headline: "KOL & 인플루언서 마케팅",
 				description:
-					"한국 시장 연간 AirAsia Travel Squad(AATS) 인플루언서 프로그램을 총괄하며 모집·투어 운영부터 바이럴 베스트 케이스 발굴까지 이끌었습니다.",
+					"에어아시아 연간 크리에이터 프로그램 AirAsia Travel Squad(AATS)의 한국 리드로서 모집·해외 투어부터 바이럴 베스트 케이스 발굴까지 총괄했습니다.",
 				campaigns: [
 					{
 						id: "airasia-aats-kol",
-						brand: "AirAsia Travel Squad (AATS)",
+						brand: "AirAsia · AATS",
 						period: "2025",
-						title: "연간 AirAsia Travel Squad (AATS) 프로그램",
+						title: "AATS 2025 연간 크리에이터 프로그램",
 						summary:
-							"AirAsia Travel Squad(AATS) 연간 리드로서 총 7회 해외 투어, 90명 크루, 44명 인플루언서 일정을 100% 정시 납품으로 완수했습니다.",
+							"총 7회 해외 투어, 90명 크루, 44명 인플루언서 일정을 100% 정시 납품으로 완수했습니다.",
 						metrics: [
 							{ value: "77.9만+", label: "8개국 1,000명+ 중 우수사례" },
 							{ value: "44명", label: "7회 투어 · 90명 크루" },
 							{ value: "100%", label: "정시 납품률" },
 						],
 						highlights: [
-							"**AirAsia Travel Squad(AATS)** 한국 연간 리드로서 인플루언서 모집, 해외 투어 일정, 콘텐츠 브리프, 발행 스케줄을 엔드투엔드로 총괄했습니다.",
+							"인플루언서 모집, 해외 투어 일정, 콘텐츠 브리프, 발행 스케줄까지 **한국 운영 전반을 엔드투엔드로 총괄**했습니다.",
 							"사전 커뮤니케이션과 마일스톤 관리로 현장·납품 이슈를 선제 차단해 **100% 정시 납품**을 달성했습니다.",
-							"**베스트 케이스 — 재구언(@jae9un.jpg · 일로일로 Fly-Thru):** AATS에 참여한 **8개국 1,000명 이상의 케이스 중 공식 우수사례**로 선별되었으며 단일 **77.9만+ 조회수**를 기록했습니다.",
+							"**베스트 케이스 — 재구언(@jae9un.jpg · 일로일로 Fly-Thru):** **8개국 1,000명+ 케이스 중 공식 우수사례**로 선별되었으며 단일 **77.9만+ 조회수**를 기록했습니다.",
 						],
 						reels: [
 							{
@@ -478,7 +478,7 @@ export const ko: Content = {
 								label: "모집 릴스 (트립다이브)",
 							},
 						],
-						tags: ["AirAsia Travel Squad", "AATS 리드", "베스트 케이스"],
+						tags: ["KOL 마케팅", "AATS 리드", "베스트 케이스"],
 					},
 				],
 			},
