@@ -145,7 +145,7 @@ export const en: Content = {
 				campaigns: [
 					{
 						id: "airasia-waterbomb-sokcho",
-						brand: "AirAsia · Official Sponsor",
+						brand: "AirAsia · Waterbomb Sokcho",
 						period: "Jul – Aug 2026",
 						title: "AirAsia X\nWATERBOMB SOKCHO 2026",
 						summary:
@@ -216,7 +216,7 @@ export const en: Content = {
 					},
 					{
 						id: "airasia-goout",
-						brand: "AirAsia",
+						brand: "AirAsia · GO OUT CAMP",
 						period: "Mar 2025",
 						title: "19th GO OUT CAMP\nKorea Brand Booth",
 						summary:

@@ -145,7 +145,7 @@ export const ko: Content = {
 				campaigns: [
 					{
 						id: "airasia-waterbomb-sokcho",
-						brand: "AirAsia · 공식 스폰서",
+						brand: "AirAsia · 워터밤 속초",
 						period: "2026.07 – 08",
 						title: "에어아시아 X\n워터밤 속초 2026",
 						summary:
@@ -215,7 +215,7 @@ export const ko: Content = {
 					},
 					{
 						id: "airasia-goout",
-						brand: "AirAsia",
+						brand: "AirAsia · 고아웃 캠프",
 						period: "2025.03",
 						title: "제19회 GO OUT CAMP\n코리아 브랜드 부스",
 						summary:
@@ -359,7 +359,7 @@ export const ko: Content = {
 					},
 					{
 						id: "airasia-thai-festival",
-						brand: "AirAsia · 태국관광청 협업",
+						brand: "AirAsia · 태국관광청",
 						period: "2024–2025",
 						title: "타이 페스티벌\n현장 브랜드 부스",
 						summary:
