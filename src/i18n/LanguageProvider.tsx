@@ -1,8 +1,8 @@
+import { useMemoizedFn, useTitle } from "ahooks";
 import {
 	createContext,
 	type ReactNode,
 	use,
-	useCallback,
 	useEffect,
 	useMemo,
 	useState,
@@ -41,7 +41,9 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 	const [lang, setLangState] = useState<Lang>(readInitialLang);
 	const t = dictionaries[lang];
 
-	const setLang = useCallback((next: Lang) => {
+	useTitle(t.meta.title);
+
+	const setLang = useMemoizedFn((next: Lang) => {
 		const apply = () => flushSync(() => setLangState(next));
 		const reduce = window.matchMedia(
 			"(prefers-reduced-motion: reduce)",
@@ -51,17 +53,13 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 		} else {
 			apply();
 		}
-	}, []);
+	});
 
-	const toggleLang = useCallback(
-		() => setLang(lang === "en" ? "ko" : "en"),
-		[lang, setLang],
-	);
+	const toggleLang = useMemoizedFn(() => setLang(lang === "en" ? "ko" : "en"));
 
-	// Sync <html lang>, title, meta description, storage and a shareable ?lang= URL.
+	// Sync <html lang>, meta description, storage and a shareable ?lang= URL.
 	useEffect(() => {
 		document.documentElement.lang = lang;
-		document.title = t.meta.title;
 		document
 			.querySelector('meta[name="description"]')
 			?.setAttribute("content", t.meta.description);

@@ -1,3 +1,4 @@
+import { useBoolean } from "ahooks";
 import { CommandIcon, DownloadIcon, MenuIcon, XIcon } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
@@ -61,14 +62,15 @@ export function Nav() {
 	const { t } = useLang();
 	const { scrollTo, setCommandOpen, openEmail, downloadResume } = useActions();
 	const active = useScrollSpy(SECTION_IDS);
-	const [menuOpen, setMenuOpen] = useState(false);
+	const [menuOpen, { set: setMenuOpen, setFalse: closeMenu }] =
+		useBoolean(false);
 	const [isMac] = useState(() => /Mac|iPhone|iPad/.test(navigator.userAgent));
 
 	const links = SECTION_IDS.map((id) => ({ id, label: t.nav[id] }));
 
 	const go = (id: string) => (e: React.MouseEvent) => {
 		e.preventDefault();
-		setMenuOpen(false);
+		closeMenu();
 		scrollTo(id);
 	};
 
@@ -81,7 +83,7 @@ export function Nav() {
 				<button
 					type="button"
 					onClick={() => {
-						setMenuOpen(false);
+						closeMenu();
 						scrollTo("top");
 					}}
 					className="shrink-0 cursor-pointer rounded-sm"
@@ -187,7 +189,7 @@ export function Nav() {
 								<LanguageToggle className="w-fit" />
 								<Button
 									onClick={() => {
-										setMenuOpen(false);
+										closeMenu();
 										openEmail();
 									}}
 									className="h-11 rounded-lg bg-brand font-semibold text-white hover:bg-brand-dark"

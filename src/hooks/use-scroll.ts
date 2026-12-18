@@ -1,41 +1,38 @@
+import {
+	useEventListener,
+	useInViewport,
+	useMount,
+	useThrottleFn,
+} from "ahooks";
 import { type RefObject, useEffect, useRef, useState } from "react";
 
 /** True once the element has scrolled into view (fires once). */
 export function useInView<T extends Element>(
-	options?: IntersectionObserverInit,
+	options?: Parameters<typeof useInViewport>[1],
 ): [RefObject<T | null>, boolean] {
 	const ref = useRef<T>(null);
-	const [inView, setInView] = useState(
+	const [seen, setSeen] = useState(
 		() => typeof IntersectionObserver === "undefined",
 	);
+	const [inViewport] = useInViewport(ref, {
+		rootMargin: "0px 0px -10% 0px",
+		threshold: 0.12,
+		...options,
+	});
 
 	useEffect(() => {
-		const el = ref.current;
-		if (!el || inView) return;
-		const io = new IntersectionObserver(
-			([entry]) => {
-				if (entry.isIntersecting) {
-					setInView(true);
-					io.disconnect();
-				}
-			},
-			{ rootMargin: "0px 0px -10% 0px", threshold: 0.12, ...options },
-		);
-		io.observe(el);
-		return () => io.disconnect();
-	}, [inView, options]);
+		if (inViewport && !seen) setSeen(true);
+	}, [inViewport, seen]);
 
-	return [ref, inView];
+	return [ref, seen];
 }
 
 /** Returns the id of the section currently under the sticky nav. */
 export function useScrollSpy(ids: readonly string[], offset = 120) {
 	const [active, setActive] = useState<string | null>(null);
 
-	useEffect(() => {
-		let raf = 0;
-		const update = () => {
-			raf = 0;
+	const { run: update } = useThrottleFn(
+		() => {
 			let current: string | null = null;
 			for (const id of ids) {
 				const el = document.getElementById(id);
@@ -49,19 +46,13 @@ export function useScrollSpy(ids: readonly string[], offset = 120) {
 				current = ids[ids.length - 1];
 			}
 			setActive(current);
-		};
-		const onScroll = () => {
-			if (!raf) raf = requestAnimationFrame(update);
-		};
-		update();
-		window.addEventListener("scroll", onScroll, { passive: true });
-		window.addEventListener("resize", onScroll);
-		return () => {
-			window.removeEventListener("scroll", onScroll);
-			window.removeEventListener("resize", onScroll);
-			cancelAnimationFrame(raf);
-		};
-	}, [ids, offset]);
+		},
+		{ wait: 60 },
+	);
+
+	useMount(update);
+	useEventListener("scroll", update, { passive: true });
+	useEventListener("resize", update);
 
 	return active;
 }

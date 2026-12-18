@@ -1,4 +1,5 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { useKeyPress, useMount } from "ahooks";
+import { lazy, Suspense, useState } from "react";
 import { About } from "@/components/About";
 import { Contact, Footer } from "@/components/Contact";
 import { CurrentRole } from "@/components/CurrentRole";
@@ -22,29 +23,23 @@ function useCommandShortcut() {
 	const [mounted, setMounted] = useState(false);
 	if (commandOpen && !mounted) setMounted(true); // mount once, keep mounted for exit animations
 
-	useEffect(() => {
-		const onKey = (e: KeyboardEvent) => {
-			if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-				e.preventDefault();
-				setCommandOpen(!commandOpen);
-			}
-		};
-		window.addEventListener("keydown", onKey);
-		return () => window.removeEventListener("keydown", onKey);
-	}, [commandOpen, setCommandOpen]);
+	useKeyPress(["meta.k", "ctrl.k"], (e) => {
+		e.preventDefault();
+		setCommandOpen(!commandOpen);
+	});
 
-	useEffect(() => {
+	useMount(() => {
 		const idle =
 			window.requestIdleCallback ??
 			((cb: () => void) => window.setTimeout(cb, 2000));
 		idle(() => void loadCommandMenu());
-	}, []);
+	});
 
 	return mounted;
 }
 
 function useConsoleHello() {
-	useEffect(() => {
+	useMount(() => {
 		console.log(
 			"%cChaeYoung%c.%cKim%c  👋  Thanks for peeking under the hood. Press ⌘K / Ctrl+K for the quick menu.",
 			"font:900 20px Archivo, sans-serif;color:#232529",
@@ -52,7 +47,7 @@ function useConsoleHello() {
 			"font:900 20px Archivo, sans-serif;color:#232529",
 			"font:13px sans-serif;color:#6b6f78",
 		);
-	}, []);
+	});
 }
 
 export default function App() {

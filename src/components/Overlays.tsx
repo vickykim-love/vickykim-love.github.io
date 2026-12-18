@@ -1,3 +1,4 @@
+import { useBoolean, useInViewport, useScroll } from "ahooks";
 import {
 	CopyIcon,
 	DownloadIcon,
@@ -5,7 +6,6 @@ import {
 	MailIcon,
 	SendIcon,
 } from "lucide-react";
-import { useEffect, useState } from "react";
 import { LinkedInIcon } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import {
@@ -26,7 +26,8 @@ import { cn } from "@/lib/utils";
 export function EmailDialog() {
 	const { t } = useLang();
 	const { emailOpen, setEmailOpen, copyEmail } = useActions();
-	const [copied, setCopied] = useState(false);
+	const [copied, { setTrue: markCopied, setFalse: resetCopied }] =
+		useBoolean(false);
 	const d = t.emailDialog;
 
 	const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(site.email)}`;
@@ -36,7 +37,7 @@ export function EmailDialog() {
 			open={emailOpen}
 			onOpenChange={(open) => {
 				setEmailOpen(open);
-				if (!open) setCopied(false);
+				if (!open) resetCopied();
 			}}
 		>
 			<DialogContent className="gap-0 overflow-hidden rounded-2xl border-0 p-0 sm:max-w-md [&>button:last-child]:top-3 [&>button:last-child]:right-3 [&>button:last-child]:bg-white/15 [&>button:last-child]:text-white [&>button:last-child]:opacity-100 [&>button:last-child]:hover:bg-white/25">
@@ -65,7 +66,7 @@ export function EmailDialog() {
 						<Button
 							onClick={async () => {
 								await copyEmail();
-								setCopied(true);
+								markCopied();
 							}}
 							className={cn(
 								"h-9 rounded-lg px-3 font-semibold",
@@ -118,20 +119,14 @@ export function EmailDialog() {
 export function MobileBar() {
 	const { t } = useLang();
 	const { openEmail, downloadResume } = useActions();
-	const [show, setShow] = useState(false);
+	const scroll = useScroll(document);
 
-	useEffect(() => {
-		const onScroll = () => {
-			const contact = document.getElementById("contact");
-			const contactVisible = contact
-				? contact.getBoundingClientRect().top < window.innerHeight - 80
-				: false;
-			setShow(window.scrollY > 480 && !contactVisible);
-		};
-		onScroll();
-		window.addEventListener("scroll", onScroll, { passive: true });
-		return () => window.removeEventListener("scroll", onScroll);
-	}, []);
+	const contact =
+		typeof document !== "undefined" ? document.getElementById("contact") : null;
+	const contactVisible = contact
+		? contact.getBoundingClientRect().top < window.innerHeight - 80
+		: false;
+	const show = (scroll?.top ?? 0) > 480 && !contactVisible;
 
 	return (
 		<div
@@ -163,25 +158,12 @@ export function MobileBar() {
 export function ContactFab() {
 	const { t } = useLang();
 	const { openEmail } = useActions();
-	const [docked, setDocked] = useState(false);
-
-	useEffect(() => {
-		const target = document.getElementById("hero-ctas");
-		if (!target) return;
-
-		const observer = new IntersectionObserver(
-			([entry]) => {
-				setDocked(!entry.isIntersecting && entry.boundingClientRect.top < 80);
-			},
-			{
-				rootMargin: "-68px 0px 0px 0px",
-				threshold: 0,
-			},
-		);
-
-		observer.observe(target);
-		return () => observer.disconnect();
-	}, []);
+	const [heroCtasInView] = useInViewport(
+		() => document.getElementById("hero-ctas"),
+		{ rootMargin: "-68px 0px 0px 0px", threshold: 0 },
+	);
+	const scroll = useScroll(document);
+	const docked = heroCtasInView === false && (scroll?.top ?? 0) > 120;
 
 	return (
 		<aside

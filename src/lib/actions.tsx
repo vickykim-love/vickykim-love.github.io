@@ -1,11 +1,5 @@
-import {
-	createContext,
-	type ReactNode,
-	use,
-	useCallback,
-	useMemo,
-	useState,
-} from "react";
+import { useMemoizedFn } from "ahooks";
+import { createContext, type ReactNode, use, useMemo, useState } from "react";
 import { toast } from "sonner";
 import { asset, site } from "@/content/site";
 import { useLang } from "@/i18n/LanguageProvider";
@@ -28,9 +22,9 @@ export function ActionsProvider({ children }: { children: ReactNode }) {
 	const [emailOpen, setEmailOpen] = useState(false);
 	const [commandOpen, setCommandOpen] = useState(false);
 
-	const openEmail = useCallback(() => setEmailOpen(true), []);
+	const openEmail = useMemoizedFn(() => setEmailOpen(true));
 
-	const copyEmail = useCallback(async () => {
+	const copyEmail = useMemoizedFn(async () => {
 		try {
 			await navigator.clipboard.writeText(site.email);
 		} catch {
@@ -43,18 +37,18 @@ export function ActionsProvider({ children }: { children: ReactNode }) {
 			input.remove();
 		}
 		toast.success(t.emailDialog.copied, { description: site.email });
-	}, [t]);
+	});
 
-	const downloadResume = useCallback(() => {
+	const downloadResume = useMemoizedFn(() => {
 		if (site.resumeFile) {
 			window.open(asset(site.resumeFile), "_blank", "noopener");
 		} else {
 			// No PDF yet → the page has a print stylesheet that doubles as a résumé.
 			window.print();
 		}
-	}, []);
+	});
 
-	const scrollTo = useCallback((id: string) => {
+	const scrollTo = useMemoizedFn((id: string) => {
 		if (id === "top") {
 			window.scrollTo({ top: 0, behavior: "smooth" });
 			history.replaceState(
@@ -68,7 +62,7 @@ export function ActionsProvider({ children }: { children: ReactNode }) {
 		if (!el) return;
 		el.scrollIntoView({ behavior: "smooth", block: "start" });
 		history.replaceState(null, "", `#${id}`);
-	}, []);
+	});
 
 	const value = useMemo(
 		() => ({
