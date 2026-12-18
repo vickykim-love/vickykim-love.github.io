@@ -479,7 +479,7 @@ export const en: Content = {
 						period: "2022",
 						title: "Naver Search Ads\nKeyword & CPC Restructuring",
 						summary:
-							"Turned a high-involvement furniture brand's low-efficiency Naver SA account into a profitable conversion channel.",
+							"High-involvement furniture Search Ads were previously run only for traffic — turned into a profitable conversion channel through keyword & AOV bid analysis.",
 						metrics: [
 							{ value: "−56%", label: "Average CPC cut" },
 							{ value: "190%", label: "ROAS (from 40–60%)" },
@@ -489,6 +489,31 @@ export const en: Content = {
 							"Rebalanced CPC bids by product price tier and fed converting Powerlink terms directly into Shopping Ads.",
 						],
 						cover: "work/cafe24-furniture.jpg",
+						detailCta: "Read Problem · Action · Result",
+						details: {
+							casesTitle: "Data-Driven Case Breakdown",
+							cases: [
+								{
+									badge: "Case Study",
+									title: "High-Involvement Furniture Naver SA Turnaround",
+									contribution: "Naver Powerlink · Shopping Ads · CPC Bidding",
+									problem: [
+										"High keyword CPCs inherent to the high-involvement furniture category.",
+										"Wasted ad spend from non-converting clicks that did not contribute to purchases.",
+										"Declining account efficiency amid intensifying Search Ads competition (baseline **40–60% ROAS**).",
+									],
+									action: [
+										"Restructured Search Ads campaigns and ran structured **ad-copy A/B tests**.",
+										"Expanded high-intent keywords based on **converting SKUs and organic mall search query data**.",
+										"Audited bids on **budget-overconsuming ad groups**: lowered CPCs on keywords overpriced relative to product AOV, and raised CPCs on **high-AOV SKUs that converted within the past 30 days**.",
+										"Extracted **converting Powerlink keywords** and fed them directly into **Naver Shopping Ads creatives**.",
+									],
+									result: [
+										"Cut **average CPC by 56%** while lifting **ROAS to 190%** (up from **40–60%** prior to management).",
+									],
+								},
+							],
+						},
 						tags: ["Naver SA", "CPC Bidding", "Shopping Ads"],
 					},
 					{
