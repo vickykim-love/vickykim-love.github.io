@@ -29,7 +29,7 @@ export const en: Content = {
 		role: "Brand & Performance Marketer",
 		tagline: "Brand scale. Performance discipline.",
 		specialties:
-			"Turning brand campaigns, local media and KOL activations into measurable revenue across Korea and APAC, for AirAsia, Spotify KR, Cafe24 and LG H&H.",
+			"Full-funnel brand & performance marketer turning consumer insights, paid media, KOLs and offline activations into measurable revenue — across AirAsia, Spotify KR, Cafe24 and LG H&H.",
 		ctaEmail: "Email ChaeYoung",
 		ctaLinkedIn: "LinkedIn",
 		ctaInstagram: "Instagram",
@@ -717,9 +717,9 @@ export const en: Content = {
 		greeting: "Hello, my name is",
 		name: "ChaeYoung Kim",
 		paragraphs: [
-			"I treat data like a **cheat sheet** that shows what customers are actually thinking. Starting on e-commerce performance at Cafe24 and THE SMC GROUP taught me to build every campaign around a testable hypothesis.",
-			"Moving to UM Worldwide (Spotify KR) and then in-house at **AirAsia** gave me the other half: managing regional brand campaigns, agency budgets, offline activations and cross-functional launches at scale.",
-			"Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (valid until Jul 2027, followed by 2-year Graduate Visa work rights) and working in **Korean and English**, I bring both sides together for Australia and APAC roles: brand storytelling that holds attention, backed by conversion, CRM and cost discipline.",
+			"I start every growth challenge by **diagnosing the real bottleneck before spending a dollar**. From catching a client's unannounced shoot delay through an April CTR drop (**1,062% ROAS in 2 days**) to restructuring high-involvement Naver Search Ads (**−56% CPC, 190% ROAS**) and unlocking male trial demand for LG H&H (**+431% first-purchase sign-ups**), my foundation at THE SMC GROUP and Cafe24 trained me to connect customer behaviour directly to revenue.",
+			"At UM Worldwide (**Spotify KR**) and in-house at **AirAsia**, I scaled that discipline across the full funnel — linking **5.1M+-view** offline activations (GO OUT, Starfield Hanam), a 44-creator KOL squad (global Best Case out of 1,000+), and Korean web/app UX localisation (**+640% YoY ancillary revenue**) to **+47.8% YoY traffic** and **+23% flown revenue**, while cutting agency creation fees from 5% to **0%**. I also run my own travel Reels channel (**@vickyful_**, **2.17M+** top organic views) to keep my short-form hook and retention instincts sharp.",
+			"Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (until Jul 2027, followed by 2-year Graduate Visa work rights) and working bilingually in **English and Korean**, I bring senior brand-building and hands-on performance execution together for Australia and APAC teams.",
 		],
 		factsLabel: "At a glance",
 		facts: [
