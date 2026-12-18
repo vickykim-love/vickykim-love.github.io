@@ -606,16 +606,12 @@ export const ko: Content = {
 						},
 						links: [
 							{
-								href: "https://www.facebook.com/alittlebeat1/",
-								label: "어리틀빗 페이스북",
+								href: "https://alittle-b.com",
+								label: "공식 쇼핑몰 (alittle-b.com)",
 							},
 							{
 								href: "https://www.instagram.com/_alittlebeat",
 								label: "인스타그램 (@_alittlebeat)",
-							},
-							{
-								href: "https://alittle-b.com",
-								label: "공식 쇼핑몰",
 							},
 						],
 						tags: ["Meta Ads", "Instagram Reels", "A/B 테스트"],

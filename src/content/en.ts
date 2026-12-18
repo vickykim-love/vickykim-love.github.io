@@ -615,16 +615,12 @@ export const en: Content = {
 						},
 						links: [
 							{
-								href: "https://www.facebook.com/alittlebeat1/",
-								label: "Alittlebeat Facebook",
+								href: "https://alittle-b.com",
+								label: "Official Mall (alittle-b.com)",
 							},
 							{
 								href: "https://www.instagram.com/_alittlebeat",
 								label: "Instagram (@_alittlebeat)",
-							},
-							{
-								href: "https://alittle-b.com",
-								label: "Official Mall",
 							},
 						],
 						tags: ["Meta Ads", "Instagram Reels", "A/B Testing"],
