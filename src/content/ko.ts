@@ -595,10 +595,10 @@ export const ko: Content = {
 					{
 						id: "airasia-paid-media",
 						brand: "AirAsia",
-						period: "2024–2025",
-						title: "페이드 미디어 확장 & 노선 성장",
+						period: "2024 – 현재",
+						title: "페이드 미디어 집행·모니터링 & 노선 성장",
 						summary:
-							"Google P-Max·Meta·TikTok·X·네이버 검색/보장형광고·카카오·토스·몰로코·애플 서치애즈로 페이드 매체를 확장하고 에이전시 제작 수수료를 0%로 낮췄습니다.",
+							"Google P-Max·Meta·TikTok·X·네이버 검색/보장형광고·카카오·토스·몰로코·애플 서치애즈 전반의 페이드 미디어 집행과 성과 모니터링을 상시 운영하며 에이전시 제작 수수료를 0%로 낮췄습니다.",
 						metrics: [
 							{ value: "+47.8%", label: "트래픽 YoY (386만)" },
 							{ value: "+163%", label: "코타키나발루 YoY" },

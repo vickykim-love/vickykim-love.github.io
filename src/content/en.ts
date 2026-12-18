@@ -602,10 +602,10 @@ export const en: Content = {
 					{
 						id: "airasia-paid-media",
 						brand: "AirAsia",
-						period: "2024–2025",
-						title: "Paid Media Expansion & Route Scaling",
+						period: "2024 – Present",
+						title: "Paid Media Execution, Monitoring & Route Scaling",
 						summary:
-							"Scaled paid acquisition across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads while cutting agency fees to zero.",
+							"Ongoing multi-channel paid media execution and performance monitoring across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads — cutting agency fees to zero.",
 						metrics: [
 							{ value: "+47.8%", label: "YoY traffic (3.86M)" },
 							{ value: "+163%", label: "Kota Kinabalu YoY" },
