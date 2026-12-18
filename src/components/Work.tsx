@@ -770,6 +770,7 @@ function CampaignDetailModal({
 															"aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]",
 															img.includes("photobooth") ||
 																img.includes("starfield") ||
+																img.includes("waterbomb") ||
 																img.includes("thai-brochure") ||
 																img.includes("thai-booth")
 																? "object-center"
@@ -880,7 +881,10 @@ function CompactModalCard({
 						loading="lazy"
 						className={cn(
 							"h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]",
-							item.cover.includes("starfield") ? "object-center" : "object-top",
+							item.cover.includes("starfield") ||
+								item.cover.includes("waterbomb")
+								? "object-center"
+								: "object-top",
 						)}
 					/>
 					{item.mediaBadge && (

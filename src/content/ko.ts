@@ -159,13 +159,18 @@ export const ko: Content = {
 							"**홍보 랜딩페이지 기획**부터 **페이드 미디어 믹스 설계 및 광고 집행**까지 직접 수행해 프로모션 유입을 극대화했습니다.",
 							"**이벤트 기획, 상품 T&C(약관) 검토, 응모자 전수 검수**까지 맡아 부정 응모자를 꼼꼼히 필터링하며 공정하고 안전하게 캠페인을 완수했습니다.",
 						],
-						mediaBadge: "파트너십 총괄",
-						detailCta: "캠페인 상세 스코프 보기",
+						cover: "work/airasia-waterbomb-booth.jpg",
+						gallery: [
+							"work/airasia-waterbomb-booth.jpg",
+							"work/airasia-waterbomb-promo.jpg",
+						],
+						mediaBadge: "사진 2장",
+						detailCta: "캠페인 상세 스코프·사진 보기",
 						details: {
 							venue: "강원도 속초 한화리조트 설악 쏘라노 (워터밤 속초 2026)",
 							target: "Gen-Z & 밀레니얼 여름 뮤직 페스티벌 타깃",
 							programsTitle: "파트너십 End-to-End 수행 영역",
-							mediaTitle: "캠페인 자료",
+							mediaTitle: "현장 브랜드 부스 & 프로모션 응모 페이지",
 							programs: [
 								{
 									name: "인플루언서 초청 및 운영",
@@ -175,8 +180,9 @@ export const ko: Content = {
 								},
 								{
 									name: "홍보 랜딩페이지 기획",
-									mechanic: "프로모션 페이지 구성·메시지·응모 UX 설계",
-									goal: "워터밤 속초 티켓 프로모션과 에어아시아 항공권 구매 여정이 자연스럽게 연결되도록 홍보 페이지를 기획했습니다.",
+									mechanic:
+										"프로모션 페이지 구성·메시지·티켓 럭키드로우 UX 설계 (50명 · 총 100매)",
+									goal: "에어아시아 탑승객 대상 워터밤 속초 티켓 프로모션과 항공권 구매 여정이 자연스럽게 연결되도록 홍보 페이지를 기획했습니다.",
 								},
 								{
 									name: "페이드 미디어 믹스 & 집행",
@@ -191,6 +197,16 @@ export const ko: Content = {
 								},
 							],
 						},
+						links: [
+							{
+								label: "이벤트 응모 페이지",
+								href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
+							},
+							{
+								label: "에어아시아 뉴스룸",
+								href: "https://newsroom.airasia.com/news/2026/8/24/-2026-",
+							},
+						],
 						tags: ["브랜드 파트너십", "페이드 미디어", "KOL", "이벤트 운영"],
 					},
 					{

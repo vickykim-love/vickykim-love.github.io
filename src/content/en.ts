@@ -159,14 +159,19 @@ export const en: Content = {
 							"Planned the **promotional landing page** and owned the **paid media mix & execution** driving targeted traffic into the ticket giveaway campaign.",
 							"Managed the full **giveaway event mechanics, prize T&C review, and strict entry auditing** — filtering out fraudulent and duplicate submissions end-to-end.",
 						],
-						mediaBadge: "Partnership Scope",
-						detailCta: "View full campaign scope",
+						cover: "work/airasia-waterbomb-booth.jpg",
+						gallery: [
+							"work/airasia-waterbomb-booth.jpg",
+							"work/airasia-waterbomb-promo.jpg",
+						],
+						mediaBadge: "2 photos",
+						detailCta: "View campaign scope & photos",
 						details: {
 							venue:
 								"Hanwha Resort Seorak Sorano, Sokcho (WATERBOMB SOKCHO 2026)",
 							target: "Gen-Z & millennial summer music festival audience",
 							programsTitle: "End-to-End Partnership Ownership",
-							mediaTitle: "Campaign Media",
+							mediaTitle: "On-site Booth & Promotional Landing Page",
 							programs: [
 								{
 									name: "Influencer Invitations & Hosting",
@@ -176,8 +181,8 @@ export const en: Content = {
 								{
 									name: "Promotional Landing Page Planning",
 									mechanic:
-										"End-to-end promo page structure, messaging & entry UX",
-									goal: "Planned the dedicated Waterbomb Sokcho promotional page to connect ticket-giveaway incentives clearly with AirAsia flight booking journeys.",
+										"End-to-end promo page structure, messaging & ticket lucky draw UX (50 winners · 100 tickets)",
+									goal: "Planned the dedicated Waterbomb Sokcho promotional landing page to connect passenger ticket-giveaway incentives clearly with AirAsia flight booking journeys.",
 								},
 								{
 									name: "Paid Media Mix & Execution",
@@ -193,6 +198,16 @@ export const en: Content = {
 								},
 							],
 						},
+						links: [
+							{
+								label: "Campaign Landing Page",
+								href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
+							},
+							{
+								label: "AirAsia Newsroom",
+								href: "https://newsroom.airasia.com/news/2026/8/24/-2026-",
+							},
+						],
 						tags: ["Brand Partnership", "Paid Media", "KOL", "Event Ops"],
 					},
 					{
