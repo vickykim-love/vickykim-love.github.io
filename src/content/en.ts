@@ -684,11 +684,11 @@ export const en: Content = {
 						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
 						detailCta: "Read Problem · Action · Result",
 						details: {
-							casesTitle: "Consumer Insight & Creative Case Study",
+							casesTitle: "Consumer Insight & Creative Case Studies (2 Cases)",
 							mediaTitle: "Campaign Creatives",
 							cases: [
 								{
-									badge: "Trial Deal",
+									badge: "Case 01 · Trial Deal",
 									title: "200ml Kakao One-Tap Trial Deal & CRM Funnel",
 									contribution:
 										"Male Consumer Research 20% · Facebook Ad Creative 100%",
@@ -707,6 +707,26 @@ export const en: Content = {
 										"**+364% growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
 										"Generated **17.84% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **155% ROAS** with sustained new-user acquisition.",
 										"Triggered a **2-week post-purchase CRM message** to Trial Deal buyers to drive **full-size product upsells**.",
+									],
+								},
+								{
+									badge: "Case 02 · Binghasu Cooling",
+									title: "Glacier Water Cooling Line — Male TPO Campaign",
+									contribution:
+										"Contribution 30% · Facebook Ad Copy & Content Planning",
+									problem: [
+										"Launching a new cooling and functional body wash line (Binghasu) that emphasised **performance over fragrance**.",
+										"Needed a distinct marketing angle highlighting functional cooling benefits, breaking away from the fragrance-led positioning of the existing Veilment line.",
+									],
+									action: [
+										"**Segment Discovery & Copy A/B Testing:** Ran market research and copy A/B tests, uncovering a real pain point (*avoiding cold showers even in hot weather*) and validating that **men preferred cooling functionality significantly more than women**.",
+										"**TPO (Time, Place, Occasion) Content Planning:** Planned and executed situational Facebook creatives tied to everyday discomforts and seasonal moments — *tropical nights disrupting sleep, post-outdoor heat, and humid rainy days*.",
+										"**Male-Focused Gym & Workout Hooks:** Created dedicated **gym and post-exercise content** to directly attract and convert male shoppers.",
+									],
+									result: [
+										"Successfully identified a **new male target segment** and validated cooling performance as a high-converting selling point.",
+										"Hit the **highest daily sales record in May**, with Facebook content contributing **over 30% of monthly sales**.",
+										"Gym & exercise-related TPO content achieved **~330% monthly ROAS**.",
 									],
 								},
 							],
