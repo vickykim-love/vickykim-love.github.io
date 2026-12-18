@@ -516,8 +516,8 @@ export const ko: Content = {
 							{ value: "~330%", label: "운동 TPO ROAS" },
 						],
 						highlights: [
-							"남성 고객 리서치로 가격 진입장벽을 파악해 200ml 카카오 간편가입 체험딜을 기획, 자사몰 매출의 **17.8%**를 견인했습니다.",
-							"열대야·운동 후 등 계절 TPO 페이스북 콘텐츠로 5월 역대 최고 일 매출(**월 매출 30%+ FB 기여**)을 달성했습니다.",
+							"남성 고객 리서치로 가격 진입장벽을 파악해 200ml 카카오 간편가입 체험딜을 기획, 자사몰 매출의 **17.8%**를 견인하며 **3차 브랜드데이 역대 최고 영업이익** 달성에 기여했습니다.",
+							"월간 브랜드 이벤트 콘셉트와 열대야·운동 후 계절 TPO 페이스북 콘텐츠를 기획해 5월 역대 최고 일 매출(**월 매출 30%+ FB 기여**)을 달성했습니다.",
 						],
 						cover: "work/veilment-trial.jpg",
 						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
@@ -662,8 +662,9 @@ export const ko: Content = {
 				org: "Cafe24",
 				location: "대한민국 서울 · 하이브리드",
 				bullets: [
-					"패션·뷰티·가구·명품 업종의 자사몰 데이터를 기반으로 Meta 및 네이버 검색광고(SA) 전략을 수립·집행했습니다.",
-					"Meta 리타겟팅·릴스로 **광고거래액 +71.4%(ROAS +479%)**, 네이버 SA 최적화로 **평균 CPC 56% 절감(ROAS 40–60% → 190%)**을 달성했습니다.",
+					"패션·뷰티·가구·명품·액세서리 업종의 자사몰 데이터를 기반으로 Meta, Google Ads, 네이버 검색광고(SA) 전략을 수립·집행했습니다.",
+					"클라이언트 계정에 **Google P-Max** 캠페인과 A/B 테스트를 도입해 Google Ads 효율을 최적화했습니다.",
+					"Meta 리타겟팅·릴스로 **광고거래액 +71.4%(ROAS +479%, 역대 최고 월 매출)**, 네이버 SA 최적화로 **평균 CPC 56% 절감(ROAS +120% 상승, 190% 달성)**을 이끌었습니다.",
 				],
 			},
 			{
@@ -672,7 +673,7 @@ export const ko: Content = {
 				org: "THE SMC GROUP (더에스엠씨)",
 				location: "대한민국 서울",
 				bullets: [
-					"담당 브랜드: **LG생활건강 벨먼**. 카카오 간편가입 체험딜(**가입률 +431%**, **카플친 +364%**) 및 남성 타깃 TPO 페이스북 소재(**ROAS ~330%**)를 기획했습니다.",
+					"담당 브랜드: **LG생활건강 벨먼**. 월간 브랜드 이벤트 기획 및 카카오 간편가입 체험딜(**가입률 +431%**, **카플친 +364%**)으로 **3차 브랜드데이 역대 최고 영업이익**을 달성하고, 남성 타깃 TPO 페이스북 소재(**ROAS ~330%**)를 기획했습니다.",
 				],
 			},
 		],
@@ -743,9 +744,9 @@ export const ko: Content = {
 				detail: "복수전공 · 대한민국",
 			},
 			{
-				school: "Burton and South Derbyshire College",
-				degree: "비즈니스·마케팅 과정 (2019)",
-				detail: "영국",
+				school: "Burton and South Derbyshire College (BSDC)",
+				degree: "비즈니스·마케팅 과정 (2019.01–05)",
+				detail: "교환학생 · 영국",
 			},
 			{
 				school: "University of Guam",

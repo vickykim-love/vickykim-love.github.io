@@ -527,8 +527,8 @@ export const en: Content = {
 							{ value: "~330%", label: "Gym TPO ROAS" },
 						],
 						highlights: [
-							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales).",
-							"Designed seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
+							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales), contributing to the **highest operating profit on the 3rd Brand Day event**.",
+							"Planned monthly brand event concepts and seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
 						],
 						cover: "work/veilment-trial.jpg",
 						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
@@ -673,8 +673,9 @@ export const en: Content = {
 				org: "Cafe24",
 				location: "Seoul, South Korea · Hybrid",
 				bullets: [
-					"Built mall-data advertising strategies across fashion, beauty, furniture and luxury clients on Meta and Naver Search Ads.",
-					"Delivered **+71.4% ad GMV** (**+479% ROAS**) via Meta Reels/retargeting and cut Naver SA CPC by **56%** (ROAS 40–60% → **190%**).",
+					"Built mall-data advertising strategies across fashion, beauty, furniture, luxury and accessories clients on Meta, Google Ads and Naver Search Ads.",
+					"Introduced **Google P-Max** campaigns with structured A/B testing to optimise client Google Ads performance.",
+					"Delivered **+71.4% ad GMV** (**+479% ROAS**, record monthly revenue) via Meta Reels/retargeting and cut Naver SA CPC by **56%** (**+120% ROAS** lift, reaching **190%**).",
 				],
 			},
 			{
@@ -683,7 +684,7 @@ export const en: Content = {
 				org: "THE SMC GROUP",
 				location: "Seoul, South Korea",
 				bullets: [
-					"Client: **LG Household & Health Care (Veilment)**. Owned Facebook creative planning for Trial Deal (**+431%** sign-ups, **+364%** Kakao Friends) and male-targeted TPO campaigns (**~330% ROAS**).",
+					"Client: **LG Household & Health Care (Veilment)**. Planned monthly brand event concepts and owned Facebook creative for the Trial Deal (**+431%** sign-ups, **+364%** Kakao Friends), achieving the **highest operating profit on the 3rd Brand Day** and **~330% ROAS** on male-targeted TPO campaigns.",
 				],
 			},
 		],
@@ -755,9 +756,10 @@ export const en: Content = {
 				detail: "Double major · South Korea",
 			},
 			{
-				school: "Burton and South Derbyshire College",
-				degree: "Business, Marketing, and Related Support Services (2019)",
-				detail: "United Kingdom",
+				school: "Burton and South Derbyshire College (BSDC)",
+				degree:
+					"Business, Marketing, and Related Support Services (Jan–May 2019)",
+				detail: "Exchange Student · United Kingdom",
 			},
 			{
 				school: "University of Guam",
