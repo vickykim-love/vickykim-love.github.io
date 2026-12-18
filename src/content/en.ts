@@ -556,11 +556,11 @@ export const en: Content = {
 					},
 					{
 						id: "cafe24-meta-reels",
-						brand: "Cafe24 · Fashion Client",
+						brand: "Cafe24 · Alittlebeat",
 						period: "Feb – Dec 2022",
 						title: "Meta Retargeting & Reels Conversion Turnaround",
 						summary:
-							"Diagnosed conversion bottlenecks from mall & ad data — pivoting into Meta in-platform retargeting, Reels conversions, and prior-year summer winners.",
+							"Diagnosed conversion bottlenecks from Alittlebeat's mall & ad data — pivoting into Meta in-platform retargeting, Reels conversions, and prior-year summer winners.",
 						metrics: [
 							{ value: "+479%", label: "Meta ROAS lift" },
 							{ value: "+71.4%", label: "Ad-driven GMV" },
@@ -570,6 +570,7 @@ export const en: Content = {
 							"Replaced a declined Criteo proposal with **in-platform Meta retargeting & Reels conversion ads** (80% contribution), hitting the client's **highest monthly Facebook revenue on record**.",
 							"Spotted an early-April CTR drop before the client disclosed a COVID-delayed shoot — relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and lift monthly budget **+22%**.",
 						],
+						cover: "work/cafe24-alittlebeat.jpg",
 						detailCta: "Read Problem · Action · Result (2 Cases)",
 						details: {
 							casesTitle: "Data-Driven Case Breakdown",
@@ -612,6 +613,20 @@ export const en: Content = {
 								},
 							],
 						},
+						links: [
+							{
+								href: "https://www.facebook.com/alittlebeat1/",
+								label: "Alittlebeat Facebook",
+							},
+							{
+								href: "https://www.instagram.com/_alittlebeat",
+								label: "Instagram (@_alittlebeat)",
+							},
+							{
+								href: "https://alittle-b.com",
+								label: "Official Mall",
+							},
+						],
 						tags: ["Meta Ads", "Instagram Reels", "A/B Testing"],
 					},
 					{

@@ -548,11 +548,11 @@ export const ko: Content = {
 					},
 					{
 						id: "cafe24-meta-reels",
-						brand: "Cafe24 · 패션 A사",
+						brand: "Cafe24 · 어리틀빗 (Alittlebeat)",
 						period: "2022.02 – 2022.12",
 						title: "Meta 리타겟팅 & 릴스 전환 캠페인",
 						summary:
-							"자사몰·광고 데이터에서 병목을 진단해 Meta 내부 리타겟팅·릴스 전환 전략과 전년도 여름 인기상품 피벗으로 매출을 반전시켰습니다.",
+							"어리틀빗 자사몰·광고 데이터에서 병목을 진단해 Meta 내부 리타겟팅·릴스 전환 전략과 전년도 여름 인기상품 피벗으로 매출을 반전시켰습니다.",
 						metrics: [
 							{ value: "+479%", label: "Meta ROAS 상승" },
 							{ value: "+71.4%", label: "광고거래액 증가" },
@@ -562,6 +562,7 @@ export const ko: Content = {
 							"크리테오 거절 이후 **Meta 내부 리타겟팅·릴스 전환 캠페인**(기여도 80%)을 제안·집행해 **페이스북 역대 최고 월 매출**을 달성했습니다.",
 							"4월 초 CTR 하락 원인을 선제 진단해 전년도 여름 인기 상품 소재를 재집행, **2일 만에 ROAS 1,062%** 및 월 예산 **+22% 증액**을 이끌었습니다.",
 						],
+						cover: "work/cafe24-alittlebeat.jpg",
 						detailCta: "Problem · Action · Result 상세 보기 (2 Cases)",
 						details: {
 							casesTitle: "데이터 기반 문제 해결 과정",
@@ -603,6 +604,20 @@ export const ko: Content = {
 								},
 							],
 						},
+						links: [
+							{
+								href: "https://www.facebook.com/alittlebeat1/",
+								label: "어리틀빗 페이스북",
+							},
+							{
+								href: "https://www.instagram.com/_alittlebeat",
+								label: "인스타그램 (@_alittlebeat)",
+							},
+							{
+								href: "https://alittle-b.com",
+								label: "공식 쇼핑몰",
+							},
+						],
 						tags: ["Meta Ads", "Instagram Reels", "A/B 테스트"],
 					},
 					{
