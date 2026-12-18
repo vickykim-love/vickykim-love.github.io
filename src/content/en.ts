@@ -583,7 +583,7 @@ export const en: Content = {
 									problem: [
 										"High keyword CPCs inherent to the high-involvement furniture category.",
 										"Wasted ad spend from non-converting clicks that did not contribute to purchases.",
-										"Declining account efficiency amid intensifying Search Ads competition (baseline **40–60% ROAS**).",
+										"Declining account efficiency amid intensifying Search Ads competition.",
 									],
 									action: [
 										"Restructured Search Ads campaigns and ran structured **ad-copy A/B tests**.",
@@ -737,7 +737,7 @@ export const en: Content = {
 						id: "vickyful-instagram",
 						brand: "Owned Channel · @vickyful_",
 						period: "Ongoing",
-						title: "Owned Channel\nTravel Reels (@vickyful_)",
+						title: "Travel Reels\nCreator Channel",
 						summary:
 							"Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
 						metrics: [
@@ -746,7 +746,7 @@ export const en: Content = {
 							{ value: "904K+", label: "#3 Reel views" },
 						],
 						highlights: [
-							"Grew to **3,963 followers** in just **26 posts** with save- and share-first travel utility hooks (checked-luggage tracker **2.17M+**, hotel refund guide **1.95M+**, passport stamp app **730K+ / 2,591 comments**).",
+							"Grew to **3,963 followers** in just **26 posts** using save- and share-first travel utility formats (checked-luggage tracker, hotel refund guide, and passport stamp app — **2,591 comments**).",
 							"Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
 						],
 						reel: {
