@@ -1,3 +1,4 @@
+import { useEventListener } from "ahooks";
 import {
 	ArrowRightIcon,
 	ArrowUpRightIcon,
@@ -1074,6 +1075,17 @@ export function Work() {
 	const [zoom, setZoom] = useState<{ src: string; title: string } | null>(null);
 	const [detail, setDetail] = useState<CampaignItem | null>(null);
 
+	useEventListener("portfolio:jump-category", (event) => {
+		const categoryId = (event as CustomEvent<string>).detail;
+		if (!categoryId) return;
+		setFilter("__all");
+		window.requestAnimationFrame(() => {
+			document
+				.getElementById(`work-${categoryId}`)
+				?.scrollIntoView({ behavior: "smooth", block: "start" });
+		});
+	});
+
 	const activeFilter =
 		filter === "__all" || w.categories.some((c) => c.id === filter)
 			? filter
@@ -1134,7 +1146,7 @@ export function Work() {
 						).padStart(2, "0");
 						const count = cat.campaigns.length;
 						return (
-							<div key={cat.id} className="scroll-mt-24">
+							<div key={cat.id} id={`work-${cat.id}`} className="scroll-mt-24">
 								<div className="mb-6 flex flex-col gap-2 border-b border-line pb-4 sm:flex-row sm:items-end sm:justify-between">
 									<div>
 										<div className="flex items-center gap-3">

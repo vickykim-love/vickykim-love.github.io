@@ -4,11 +4,15 @@ export type Lang = "en" | "ko";
 export type RichText = string;
 
 export interface Stat {
+	categoryId: string;
+	categoryNumber: string;
+	category: string;
 	value: number;
 	prefix?: string;
 	suffix?: string;
 	decimals?: number;
 	label: string;
+	context: string;
 }
 
 export interface Highlight {
@@ -146,6 +150,10 @@ export interface Content {
 			languages: string;
 			subtitle: string;
 		};
+	};
+	statsHeader: {
+		eyebrow: string;
+		subtitle: string;
 	};
 	stats: Stat[];
 	about: {

@@ -41,30 +41,65 @@ export const en: Content = {
 			subtitle: "In-house: AirAsia · Clients: Spotify KR, LG H&H",
 		},
 	},
+	statsHeader: {
+		eyebrow: "Core impact by discipline",
+		subtitle:
+			"Signature results across five marketing pillars — select any card to jump to the case study.",
+	},
 	stats: [
 		{
-			value: 640,
-			prefix: "+",
-			suffix: "%",
-			label: "AirAsia ancillary revenue YoY (Korean UX)",
-		},
-		{
+			categoryId: "offline-events",
+			categoryNumber: "01",
+			category: "Events & Partnerships",
 			value: 5.1,
 			decimals: 1,
 			suffix: "M+",
-			label: "GO OUT viral views (+94% WoW installs)",
+			label: "Viral reach & +94% WoW app installs",
+			context:
+				"Planned and ran AirAsia's GO OUT CAMP, Starfield pop-up & Waterbomb Sokcho partnerships end-to-end.",
 		},
 		{
+			categoryId: "kol-aats",
+			categoryNumber: "02",
+			category: "KOL & Influencer",
+			value: 779,
+			suffix: "K+",
+			label: "Best Case among 1,000+ KOLs in 8 markets",
+			context:
+				"Led AirAsia Travel Squad Korea across 7 overseas trips and 44 creators with 100% on-time delivery.",
+		},
+		{
+			categoryId: "paid-marketing",
+			categoryNumber: "03",
+			category: "Paid Marketing",
 			value: 479,
 			prefix: "+",
 			suffix: "%",
-			label: "Meta Reels ROAS lift (Cafe24 record month)",
+			label: "Meta Reels ROAS lift · −56% Naver CPC",
+			context:
+				"Restructured paid funnels for record monthly sales and scaled AirAsia Korea traffic +47.8% YoY.",
 		},
 		{
-			value: 56,
-			prefix: "−",
+			categoryId: "web-localisation",
+			categoryNumber: "04",
+			category: "Web & App UX",
+			value: 640,
+			prefix: "+",
 			suffix: "%",
-			label: "Naver Search Ads CPC cut (ROAS → 190%)",
+			label: "Ancillary revenue YoY (+477% bookings)",
+			context:
+				"Localised AirAsia web & app into natural Korean, fixed airport search UX and ran weekly ancillary promos.",
+		},
+		{
+			categoryId: "content-social",
+			categoryNumber: "05",
+			category: "Content & Social",
+			value: 2.17,
+			decimals: 2,
+			suffix: "M+",
+			label: "Top organic Reel · 3,963 followers in 26 posts",
+			context:
+				"Grew self-run travel Reels channel @vickyful_ from scratch and lifted AirAsia KR Instagram +14.3% YoY.",
 		},
 	],
 	role: {

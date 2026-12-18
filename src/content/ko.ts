@@ -41,30 +41,64 @@ export const ko: Content = {
 			subtitle: "인하우스: AirAsia · 담당 브랜드: Spotify KR, LG생활건강",
 		},
 	},
+	statsHeader: {
+		eyebrow: "영역별 핵심 성과",
+		subtitle:
+			"5가지 마케팅 역량별 대표 성과입니다. 카드를 클릭하면 해당 프로젝트로 바로 이동합니다.",
+	},
 	stats: [
 		{
-			value: 640,
-			prefix: "+",
-			suffix: "%",
-			label: "AirAsia 부가서비스 매출 YoY (한국어 UX)",
+			categoryId: "offline-events",
+			categoryNumber: "01",
+			category: "이벤트 & 파트너십",
+			value: 510,
+			suffix: "만+",
+			label: "바이럴 조회수 · 앱 설치 WoW +94%",
+			context:
+				"에어아시아 고아웃캠프·스타필드 팝업·워터밤 속초 파트너십 기획부터 현장 운영까지 총괄",
 		},
 		{
-			value: 5.1,
+			categoryId: "kol-aats",
+			categoryNumber: "02",
+			category: "KOL & 인플루언서",
+			value: 77.9,
 			decimals: 1,
-			suffix: "M+",
-			label: "GO OUT 바이럴 조회수 (앱 설치 WoW +94%)",
+			suffix: "만+",
+			label: "8개국 1,000명+ 중 공식 우수사례 선정",
+			context:
+				"AirAsia Travel Squad 한국 연간 리드 · 해외 투어 7회·44명 인플루언서 100% 정시 납품",
 		},
 		{
+			categoryId: "paid-marketing",
+			categoryNumber: "03",
+			category: "페이드 마케팅",
 			value: 479,
 			prefix: "+",
 			suffix: "%",
-			label: "Meta 릴스 ROAS 상승 (역대 최고 월 매출)",
+			label: "Meta 릴스 ROAS 상승 · 네이버 CPC −56%",
+			context:
+				"이커머스 퍼널·키워드 구조 재편 및 에어아시아 한국 페이드 미디어 운영 (트래픽 +47.8% YoY)",
 		},
 		{
-			value: 56,
-			prefix: "−",
+			categoryId: "web-localisation",
+			categoryNumber: "04",
+			category: "웹사이트 & 앱 UX",
+			value: 640,
+			prefix: "+",
 			suffix: "%",
-			label: "네이버 검색광고 CPC 절감 (ROAS 190%)",
+			label: "부가서비스 매출 YoY (예약 +477%)",
+			context:
+				"에어아시아 웹·앱 한국어 카피 현지화, 공항 검색 UX 개선 및 주간 부가서비스 프로모션 운영",
+		},
+		{
+			categoryId: "content-social",
+			categoryNumber: "05",
+			category: "콘텐츠 & 소셜",
+			value: 217,
+			suffix: "만+",
+			label: "단일 릴스 조회수 · 26개 게시물로 팔로워 3,963명",
+			context:
+				"여행 릴스 채널 @vickyful_ 직접 육성 및 에어아시아 한국 공식 인스타그램 팔로워 +14.3% 성장",
 		},
 	],
 	role: {
