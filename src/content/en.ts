@@ -599,6 +599,35 @@ export const en: Content = {
 						],
 						cover: "work/veilment-trial.jpg",
 						gallery: ["work/veilment-trial.jpg", "work/veilment-tpo.jpg"],
+						detailCta: "Read Problem · Action · Result",
+						details: {
+							casesTitle: "Consumer Insight & Creative Case Study",
+							mediaTitle: "Campaign Creatives",
+							cases: [
+								{
+									badge: "Trial Deal",
+									title: "200ml Kakao One-Tap Trial Deal & CRM Funnel",
+									contribution:
+										"Male Consumer Research 20% · Facebook Ad Creative 100%",
+									problem: [
+										"Rising customer fatigue and message blocks from frequent promotional alerts.",
+										"Narrow male audience caused by Veilment's traditionally feminine tone and manner, dragging down overall ad efficiency.",
+										"Low new-customer sign-up rate despite a high repeat purchase rate — requiring root-cause diagnosis of entry barriers.",
+									],
+									action: [
+										'**Root-Cause Research:** Internal perception research showed LG H&H body wash was seen as *"budget / holiday gift"* while premium line Veilment had low awareness, making full-price entry steep; male interviews revealed men rarely chose body wash themselves (female household members made the purchase).',
+										"**Offer & CRM Design:** Built on the high repurchase rate to launch a low-barrier **200ml sample Trial Deal**, gated behind **KakaoTalk one-tap sign-up** to expand the owned CRM pool.",
+										"**Facebook Creative Planning (100%):** Featured **global sales proof** to lift awareness and trust, surfaced the **KakaoTalk login condition** intuitively to drive Plus Friend sign-ups, and presented the **concrete net trial price** clearly.",
+									],
+									result: [
+										"**+431% increase in first-purchase sign-ups** (strictly counting users who signed up and completed a first purchase).",
+										"**+364% growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
+										"Generated **17.84% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **155% ROAS** with sustained new-user acquisition.",
+										"Triggered a **2-week post-purchase CRM message** to Trial Deal buyers to drive **full-size product upsells**.",
+									],
+								},
+							],
+						},
 						tags: ["Creative Planning", "Copywriting", "Kakao CRM"],
 					},
 					{
