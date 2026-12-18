@@ -60,7 +60,7 @@ export function Experience() {
 										{item.location}
 									</span>
 								</p>
-								<ul className="mt-4 max-w-[66ch] space-y-2.5">
+								<ul className="mt-4 max-w-[80ch] space-y-2.5">
 									{item.bullets.map((b) => (
 										<li
 											key={b}

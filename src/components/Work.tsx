@@ -523,7 +523,7 @@ function CampaignDetailModal({
 							<XIcon className="size-5" />
 						</DialogClose>
 					</div>
-					<DialogDescription className="mt-2 max-w-2xl text-[14px] leading-[1.6] text-body sm:mt-2.5 sm:text-[15px] sm:leading-[1.68]">
+					<DialogDescription className="mt-2 max-w-3xl text-[14px] leading-[1.6] text-body sm:mt-2.5 sm:text-[15px] sm:leading-[1.68]">
 						{item.summary}
 					</DialogDescription>
 
@@ -1117,6 +1117,9 @@ export function Work() {
 									0{idx + 1}
 								</span>
 								{c.label}
+								<span className="ml-1.5 text-[10.5px] font-semibold opacity-55 tabular-nums">
+									{c.campaigns.length}
+								</span>
 							</ToggleGroupItem>
 						))}
 					</ToggleGroup>
@@ -1140,7 +1143,7 @@ export function Work() {
 												{cat.headline}
 											</h3>
 										</div>
-										<p className="mt-2 max-w-2xl text-[15px] leading-[1.65] text-body">
+										<p className="mt-2 text-[15px] leading-[1.65] text-body">
 											{cat.description}
 										</p>
 									</div>

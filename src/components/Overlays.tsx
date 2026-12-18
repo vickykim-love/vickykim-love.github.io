@@ -169,7 +169,7 @@ export function ContactFab() {
 		<aside
 			aria-label={t.hero.ctaEmail}
 			className={cn(
-				"no-print fixed top-[76px] right-4 z-40 hidden flex-col items-end gap-2.5 sm:flex md:right-6",
+				"no-print fixed top-[76px] right-2.5 z-40 hidden flex-col items-end gap-2 sm:flex xl:right-4 2xl:right-6 2xl:gap-2.5",
 				docked ? "pointer-events-auto" : "pointer-events-none",
 			)}
 		>
@@ -179,7 +179,7 @@ export function ContactFab() {
 				onClick={openEmail}
 				aria-label={t.hero.ctaEmail}
 				className={cn(
-					"group relative flex size-11 cursor-pointer items-center justify-center rounded-full bg-brand text-white shadow-[0_10px_24px_-6px_rgb(215_25_31/0.45)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand",
+					"group relative flex size-10 cursor-pointer items-center justify-center rounded-full bg-brand text-white shadow-[0_10px_24px_-6px_rgb(215_25_31/0.45)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand 2xl:size-11",
 					docked
 						? "translate-x-0 translate-y-0 scale-100 opacity-100"
 						: "-translate-y-4 translate-x-2 scale-90 opacity-0",
@@ -191,7 +191,7 @@ export function ContactFab() {
 				>
 					{t.hero.ctaEmail}
 				</span>
-				<MailIcon className="size-[18px]" />
+				<MailIcon className="size-[17px] 2xl:size-[18px]" />
 			</button>
 
 			{/* LinkedIn FAB (Bottom) */}
@@ -201,7 +201,7 @@ export function ContactFab() {
 				rel="noopener noreferrer"
 				aria-label={t.hero.ctaLinkedIn}
 				className={cn(
-					"group relative flex size-11 cursor-pointer items-center justify-center rounded-full border border-line bg-white/95 text-ink shadow-[0_10px_24px_-8px_rgb(17_19_24/0.22)] backdrop-blur-md transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] delay-75 hover:scale-105 hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink",
+					"group relative flex size-10 cursor-pointer items-center justify-center rounded-full border border-line bg-white/95 text-ink shadow-[0_10px_24px_-8px_rgb(17_19_24/0.22)] backdrop-blur-md transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] delay-75 hover:scale-105 hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink 2xl:size-11",
 					docked
 						? "translate-x-0 translate-y-0 scale-100 opacity-100"
 						: "-translate-y-4 translate-x-2 scale-90 opacity-0",
@@ -213,7 +213,7 @@ export function ContactFab() {
 				>
 					{t.hero.ctaLinkedIn}
 				</span>
-				<LinkedInIcon className="size-[18px]" />
+				<LinkedInIcon className="size-[17px] 2xl:size-[18px]" />
 			</a>
 		</aside>
 	);

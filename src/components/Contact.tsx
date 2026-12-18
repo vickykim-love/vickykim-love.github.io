@@ -44,7 +44,7 @@ export function Contact() {
 				</div>
 
 				<div className="mt-10 grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
-					<p className="max-w-2xl text-[17px] leading-relaxed text-white/75">
+					<p className="max-w-3xl text-[17px] leading-relaxed text-white/75">
 						{c.body}
 					</p>
 					<div className="no-print flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-stretch">
