@@ -150,10 +150,30 @@ export const ko: Content = {
 						title: "에어아시아 X\n워터밤 속초 2026",
 						summary:
 							"에어아시아가 공식 스폰서로 참여한 워터밤 속초 파트너십에서 인플루언서 초청, 홍보 페이지 기획, 페이드 미디어 믹스·집행, 부정 응모 검수 및 상품 T&C 검증까지 전 과정을 총괄했습니다.",
-						metrics: [
-							{ value: "End-to-End", label: "KOL · 페이지 · 페이드 · 이벤트" },
-							{ value: "100%", label: "부정 응모 검수 & T&C 검증" },
+						metrics: [],
+						roleCards: [
+							{
+								label: "인플루언서 초청",
+								detail: "속초 행사 초청 크리에이터 섭외·운영",
+							},
+							{
+								label: "홍보 페이지 기획",
+								detail: "프로모션 랜딩페이지·응모 UX 설계",
+							},
+							{
+								label: "페이드 미디어",
+								detail: "유입 매체 믹스 설계 & 광고 직접 집행",
+							},
+							{
+								label: "부정 검수 · T&C",
+								detail: "응모자 전수 검수 & 경품 약관 검증",
+							},
 						],
+						featuredLink: {
+							label: "직접 기획한 프로모션 페이지 보기",
+							sublabel: "airasia.com · 워터밤 속초 이벤트 페이지",
+							href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
+						},
 						highlights: [
 							"워터밤 속초 현장에 **인플루언서를 직접 초청·운영**해 브랜드 화제성과 SNS 확산을 이끌었습니다.",
 							"**홍보 랜딩페이지 기획**부터 **페이드 미디어 믹스 설계 및 광고 집행**까지 직접 수행해 프로모션 유입을 극대화했습니다.",

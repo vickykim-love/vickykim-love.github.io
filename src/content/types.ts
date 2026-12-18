@@ -84,6 +84,8 @@ export interface CampaignItem {
 	title: string;
 	summary: string;
 	metrics: { value: string; label: string }[];
+	roleCards?: { label: string; detail: string }[];
+	featuredLink?: { label: string; sublabel?: string; href: string };
 	highlights: RichText[];
 	cover?: string;
 	gallery?: string[];

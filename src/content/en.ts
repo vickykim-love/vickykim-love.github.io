@@ -150,10 +150,30 @@ export const en: Content = {
 						title: "AirAsia X\nWATERBOMB SOKCHO 2026",
 						summary:
 							"End-to-end partnership campaign ownership for AirAsia's official sponsorship of Waterbomb Sokcho — spanning influencer invitations, promo landing page planning, paid media execution, and compliant giveaway operations.",
-						metrics: [
-							{ value: "End-to-End", label: "KOL · Page · Paid · Event Ops" },
-							{ value: "100%", label: "Fraud-filtered & T&C verified" },
+						metrics: [],
+						roleCards: [
+							{
+								label: "KOL Invitations",
+								detail: "Curated & hosted festival influencers",
+							},
+							{
+								label: "Promo Page Plan",
+								detail: "Planned landing page & lucky draw UX",
+							},
+							{
+								label: "Paid Media Ops",
+								detail: "Media mix design & live ad execution",
+							},
+							{
+								label: "Fraud & T&C Audit",
+								detail: "Entry screening & prize T&C review",
+							},
 						],
+						featuredLink: {
+							label: "Visit Live Campaign Page",
+							sublabel: "airasia.com · Waterbomb Sokcho Promo Page",
+							href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
+						},
 						highlights: [
 							"Invited and coordinated **influencers to attend Waterbomb Sokcho** to amplify festival visibility and organic social buzz for AirAsia.",
 							"Planned the **promotional landing page** and owned the **paid media mix & execution** driving targeted traffic into the ticket giveaway campaign.",

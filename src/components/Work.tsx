@@ -551,31 +551,35 @@ function CampaignDetailModal({
 					className="flex-1 space-y-6 overflow-y-auto overscroll-contain px-5 py-5 sm:space-y-8 sm:px-8 sm:py-7"
 				>
 					{/* KPI Row */}
-					<dl
-						className={cn(
-							"grid gap-2 sm:gap-2.5",
-							item.metrics.length >= 3
-								? "grid-cols-2 sm:grid-cols-3"
-								: "grid-cols-2",
-						)}
-					>
-						{item.metrics.map((m, idx) => (
-							<div
-								key={m.label}
-								className={cn(
-									"rounded-xl bg-panel/80 px-3.5 py-3 sm:px-4 sm:py-3.5",
-									item.metrics.length >= 3 && idx === 0 && "max-sm:col-span-2",
-								)}
-							>
-								<dd className="text-xl leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums sm:text-2xl">
-									{m.value}
-								</dd>
-								<dt className="mt-1.5 text-[12px] leading-[1.45] font-medium text-subtle sm:text-[12.5px]">
-									{m.label}
-								</dt>
-							</div>
-						))}
-					</dl>
+					{item.metrics.length > 0 && (
+						<dl
+							className={cn(
+								"grid gap-2 sm:gap-2.5",
+								item.metrics.length >= 3
+									? "grid-cols-2 sm:grid-cols-3"
+									: "grid-cols-2",
+							)}
+						>
+							{item.metrics.map((m, idx) => (
+								<div
+									key={m.label}
+									className={cn(
+										"rounded-xl bg-panel/80 px-3.5 py-3 sm:px-4 sm:py-3.5",
+										item.metrics.length >= 3 &&
+											idx === 0 &&
+											"max-sm:col-span-2",
+									)}
+								>
+									<dd className="text-xl leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums sm:text-2xl">
+										{m.value}
+									</dd>
+									<dt className="mt-1.5 text-[12px] leading-[1.45] font-medium text-subtle sm:text-[12.5px]">
+										{m.label}
+									</dt>
+								</div>
+							))}
+						</dl>
+					)}
 
 					{/* Problem · Action · Result Case Studies */}
 					{item.details?.cases && item.details.cases.length > 0 && (
@@ -946,37 +950,62 @@ function CompactModalCard({
 					{item.summary}
 				</p>
 
-				{/* Upfront headline KPIs */}
-				<dl
-					className={cn(
-						"mt-5 grid gap-2",
-						item.metrics.length === 1 ? "grid-cols-1" : "grid-cols-2",
-					)}
-				>
-					{item.metrics.map((m, idx) => (
-						<div
-							key={m.label}
+				{/* Upfront role cards (when scope-led) or headline KPIs */}
+				{item.roleCards && item.roleCards.length > 0 ? (
+					<div className="mt-5 grid grid-cols-2 gap-2">
+						{item.roleCards.map((role, idx) => (
+							<div
+								key={role.label}
+								className="min-w-0 rounded-xl border border-line/70 bg-panel/70 px-3 py-2.5"
+							>
+								<div className="flex items-center gap-1.5">
+									<span className="font-mono text-[10px] font-bold text-brand">
+										0{idx + 1}
+									</span>
+									<p className="truncate text-[12.5px] font-bold text-ink">
+										{role.label}
+									</p>
+								</div>
+								<p className="mt-1 text-[11.5px] leading-[1.4] text-subtle">
+									{role.detail}
+								</p>
+							</div>
+						))}
+					</div>
+				) : (
+					item.metrics.length > 0 && (
+						<dl
 							className={cn(
-								"min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
-								item.metrics.length === 3 && idx === 0 && "col-span-2",
+								"mt-5 grid gap-2",
+								item.metrics.length === 1 ? "grid-cols-1" : "grid-cols-2",
 							)}
 						>
-							<dd
-								className={cn(
-									"leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
-									item.metrics.length === 3 && idx === 0
-										? "text-2xl sm:text-[26px]"
-										: "text-lg sm:text-xl",
-								)}
-							>
-								{m.value}
-							</dd>
-							<dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-subtle">
-								{m.label}
-							</dt>
-						</div>
-					))}
-				</dl>
+							{item.metrics.map((m, idx) => (
+								<div
+									key={m.label}
+									className={cn(
+										"min-w-0 rounded-xl bg-panel/80 px-3.5 py-3",
+										item.metrics.length === 3 && idx === 0 && "col-span-2",
+									)}
+								>
+									<dd
+										className={cn(
+											"leading-none font-extrabold tracking-[-0.025em] text-brand tabular-nums",
+											item.metrics.length === 3 && idx === 0
+												? "text-2xl sm:text-[26px]"
+												: "text-lg sm:text-xl",
+										)}
+									>
+										{m.value}
+									</dd>
+									<dt className="mt-1.5 text-[12px] leading-[1.4] font-medium text-subtle">
+										{m.label}
+									</dt>
+								</div>
+							))}
+						</dl>
+					)
+				)}
 
 				{/* If no detail modal (e.g. Thai Festival), show concise bullets directly */}
 				{!hasDetail && item.highlights.length > 0 && (
@@ -998,17 +1027,39 @@ function CompactModalCard({
 					</ul>
 				)}
 
-				{/* Detail modal trigger button */}
-				{hasDetail && (
-					<div className="mt-auto pt-5">
-						<button
-							type="button"
-							onClick={() => onOpenDetail(item)}
-							className="group inline-flex min-h-11 w-full items-center justify-between rounded-xl border border-line bg-white px-4 py-2.5 text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
-						>
-							<span>{item.detailCta ?? "View booth details"}</span>
-							<ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-0.5" />
-						</button>
+				{/* Featured live page CTA + Detail modal trigger button */}
+				{(item.featuredLink || hasDetail) && (
+					<div className="mt-auto space-y-2 pt-5">
+						{item.featuredLink && (
+							<a
+								href={item.featuredLink.href}
+								target="_blank"
+								rel="noopener noreferrer"
+								className="group flex min-h-11 w-full items-center justify-between gap-3 rounded-xl border border-brand/30 bg-brand/[0.045] px-4 py-2.5 text-left transition-colors hover:border-brand hover:bg-brand hover:text-white"
+							>
+								<div className="min-w-0">
+									<p className="truncate text-[13px] font-bold text-brand transition-colors group-hover:text-white">
+										{item.featuredLink.label}
+									</p>
+									{item.featuredLink.sublabel && (
+										<p className="truncate text-[11px] font-medium text-subtle transition-colors group-hover:text-white/80">
+											{item.featuredLink.sublabel}
+										</p>
+									)}
+								</div>
+								<ArrowUpRightIcon className="size-4 shrink-0 text-brand transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white" />
+							</a>
+						)}
+						{hasDetail && (
+							<button
+								type="button"
+								onClick={() => onOpenDetail(item)}
+								className="group inline-flex min-h-11 w-full items-center justify-between rounded-xl border border-line bg-white px-4 py-2.5 text-[13.5px] font-bold text-ink transition-colors hover:border-brand hover:bg-brand hover:text-white"
+							>
+								<span>{item.detailCta ?? "View booth details"}</span>
+								<ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-0.5" />
+							</button>
+						)}
 					</div>
 				)}
 			</div>
