@@ -6,6 +6,7 @@ import {
 	SendIcon,
 } from "lucide-react";
 import { useEffect, useState } from "react";
+import { LinkedInIcon } from "@/components/primitives";
 import { Button } from "@/components/ui/button";
 import {
 	Dialog,
@@ -153,5 +154,85 @@ export function MobileBar() {
 				<DownloadIcon /> {t.nav.resume}
 			</Button>
 		</div>
+	);
+}
+
+/* ------------------------------------------------------------------ */
+/* Floating Contact FAB — docks right below header when Hero scrolls   */
+/* ------------------------------------------------------------------ */
+export function ContactFab() {
+	const { t } = useLang();
+	const { openEmail } = useActions();
+	const [docked, setDocked] = useState(false);
+
+	useEffect(() => {
+		const target = document.getElementById("hero-ctas");
+		if (!target) return;
+
+		const observer = new IntersectionObserver(
+			([entry]) => {
+				setDocked(!entry.isIntersecting && entry.boundingClientRect.top < 80);
+			},
+			{
+				rootMargin: "-68px 0px 0px 0px",
+				threshold: 0,
+			},
+		);
+
+		observer.observe(target);
+		return () => observer.disconnect();
+	}, []);
+
+	return (
+		<aside
+			aria-label={t.hero.ctaEmail}
+			className={cn(
+				"no-print fixed top-[76px] right-4 z-40 hidden flex-col items-end gap-2.5 sm:flex md:right-6",
+				docked ? "pointer-events-auto" : "pointer-events-none",
+			)}
+		>
+			{/* Email FAB (Top) */}
+			<button
+				type="button"
+				onClick={openEmail}
+				aria-label={t.hero.ctaEmail}
+				className={cn(
+					"group relative flex size-11 cursor-pointer items-center justify-center rounded-full bg-brand text-white shadow-[0_10px_24px_-6px_rgb(215_25_31/0.45)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 hover:bg-brand-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand",
+					docked
+						? "translate-x-0 translate-y-0 scale-100 opacity-100"
+						: "-translate-y-4 translate-x-2 scale-90 opacity-0",
+				)}
+			>
+				<span
+					aria-hidden
+					className="pointer-events-none absolute right-full mr-2.5 whitespace-nowrap rounded-lg bg-ink px-2.5 py-1 text-xs font-semibold text-white opacity-0 shadow-md transition-all duration-200 translate-x-1 group-hover:translate-x-0 group-hover:opacity-100"
+				>
+					{t.hero.ctaEmail}
+				</span>
+				<MailIcon className="size-[18px]" />
+			</button>
+
+			{/* LinkedIn FAB (Bottom) */}
+			<a
+				href={site.linkedin}
+				target="_blank"
+				rel="noopener noreferrer"
+				aria-label={t.hero.ctaLinkedIn}
+				className={cn(
+					"group relative flex size-11 cursor-pointer items-center justify-center rounded-full border border-line bg-white/95 text-ink shadow-[0_10px_24px_-8px_rgb(17_19_24/0.22)] backdrop-blur-md transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] delay-75 hover:scale-105 hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink",
+					docked
+						? "translate-x-0 translate-y-0 scale-100 opacity-100"
+						: "-translate-y-4 translate-x-2 scale-90 opacity-0",
+				)}
+			>
+				<span
+					aria-hidden
+					className="pointer-events-none absolute right-full mr-2.5 whitespace-nowrap rounded-lg bg-ink px-2.5 py-1 text-xs font-semibold text-white opacity-0 shadow-md transition-all duration-200 translate-x-1 group-hover:translate-x-0 group-hover:opacity-100"
+				>
+					{t.hero.ctaLinkedIn}
+				</span>
+				<LinkedInIcon className="size-[18px]" />
+			</a>
+		</aside>
 	);
 }

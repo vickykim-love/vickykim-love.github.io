@@ -116,10 +116,13 @@ export function Hero() {
 						{h.specialties}
 					</p>
 
-					<div className="no-print mt-7 grid grid-cols-2 gap-2.5 animate-in fade-in fill-mode-both delay-500 duration-700 sm:mt-8 sm:flex sm:flex-wrap sm:gap-3">
+					<div
+						id="hero-ctas"
+						className="no-print mt-7 grid grid-cols-2 gap-2.5 animate-in fade-in fill-mode-both delay-500 duration-700 sm:mt-8 sm:flex sm:flex-wrap sm:gap-3"
+					>
 						<Button
 							onClick={openEmail}
-							className="col-span-2 h-11 rounded-lg bg-brand px-5 font-semibold text-white hover:bg-brand-dark sm:col-span-1"
+							className="col-span-2 h-11 cursor-pointer rounded-lg bg-brand px-5 font-semibold text-white hover:bg-brand-dark sm:col-span-1"
 						>
 							<MailIcon /> {h.ctaEmail}
 						</Button>

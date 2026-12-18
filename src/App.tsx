@@ -5,7 +5,7 @@ import { CurrentRole } from "@/components/CurrentRole";
 import { Experience } from "@/components/Experience";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
-import { EmailDialog, MobileBar } from "@/components/Overlays";
+import { ContactFab, EmailDialog, MobileBar } from "@/components/Overlays";
 import { Skills } from "@/components/Skills";
 import { Stats } from "@/components/Stats";
 import { Toaster } from "@/components/ui/sonner";
@@ -86,6 +86,7 @@ export default function App() {
 					<CommandMenu />
 				</Suspense>
 			)}
+			<ContactFab />
 			<MobileBar />
 			<Toaster position="bottom-center" />
 		</>
