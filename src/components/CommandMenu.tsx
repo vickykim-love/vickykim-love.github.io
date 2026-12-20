@@ -23,7 +23,7 @@ import {
 } from "@/components/ui/command";
 import { site } from "@/content/site";
 import { useLang } from "@/i18n/LanguageProvider";
-import { useActions } from "@/lib/actions";
+import { track, useActions } from "@/lib/actions";
 import { SECTION_IDS } from "@/lib/sections";
 
 /* ------------------------------------------------------------------ */
@@ -102,9 +102,10 @@ export default function CommandMenu() {
 					</CommandItem>
 					<CommandItem
 						value="linkedin"
-						onSelect={run(() =>
-							window.open(site.linkedin, "_blank", "noopener"),
-						)}
+						onSelect={run(() => {
+							track("linkedin_click");
+							window.open(site.linkedin, "_blank", "noopener");
+						})}
 					>
 						<LinkedInIcon className="size-4 text-muted-foreground" />{" "}
 						{c.openLinkedIn}
