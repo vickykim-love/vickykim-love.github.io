@@ -1,8 +1,35 @@
 import { useMemoizedFn } from "ahooks";
-import { createContext, type ReactNode, use, useMemo, useState } from "react";
+import {
+	createContext,
+	type ReactNode,
+	use,
+	useEffect,
+	useMemo,
+	useRef,
+	useState,
+} from "react";
 import { toast } from "sonner";
 import { asset, site } from "@/content/site";
 import { useLang } from "@/i18n/LanguageProvider";
+
+type PortfolioEvent =
+	| "project_open"
+	| "project_engagement"
+	| "image_zoom"
+	| "resume_download"
+	| "email_click"
+	| "linkedin_click"
+	| "language_switch";
+export function track(
+	name: PortfolioEvent,
+	params: Record<string, string | number> = {},
+) {
+	const analytics = window as Window & { gtag?: (...args: unknown[]) => void };
+	analytics.gtag?.("event", name, {
+		site_language: document.documentElement.lang,
+		...params,
+	});
+}
 
 interface ActionsContextValue {
 	emailOpen: boolean;
@@ -18,11 +45,36 @@ interface ActionsContextValue {
 const ActionsContext = createContext<ActionsContextValue | null>(null);
 
 export function ActionsProvider({ children }: { children: ReactNode }) {
-	const { t } = useLang();
+	const { t, lang } = useLang();
+	const previous = useRef(lang);
+	useEffect(() => {
+		if (previous.current !== lang) {
+			track("language_switch", {
+				from_language: previous.current,
+				to_language: lang,
+				site_language: lang,
+			});
+			previous.current = lang;
+		}
+	}, [lang]);
+	useEffect(() => {
+		const linkedin = (event: MouseEvent) => {
+			if (
+				event.target instanceof Element &&
+				event.target.closest("a")?.href === site.linkedin
+			)
+				track("linkedin_click");
+		};
+		document.addEventListener("click", linkedin, true);
+		return () => document.removeEventListener("click", linkedin, true);
+	}, []);
 	const [emailOpen, setEmailOpen] = useState(false);
 	const [commandOpen, setCommandOpen] = useState(false);
 
-	const openEmail = useMemoizedFn(() => setEmailOpen(true));
+	const openEmail = useMemoizedFn(() => {
+		track("email_click");
+		setEmailOpen(true);
+	});
 
 	const copyEmail = useMemoizedFn(async () => {
 		try {
@@ -41,6 +93,7 @@ export function ActionsProvider({ children }: { children: ReactNode }) {
 
 	const downloadResume = useMemoizedFn(() => {
 		if (site.resumeFile) {
+			track("resume_download");
 			window.open(asset(site.resumeFile), "_blank", "noopener");
 		} else {
 			// No PDF yet → the page has a print stylesheet that doubles as a résumé.
