@@ -1074,6 +1074,58 @@ export function Work() {
 	const [filter, setFilter] = useState<string>("__all");
 	const [zoom, setZoom] = useState<{ src: string; title: string } | null>(null);
 	const [detail, setDetail] = useState<CampaignItem | null>(null);
+	const filterBarRef = useRef<HTMLDivElement>(null);
+	const dragRef = useRef({
+		active: false,
+		moved: false,
+		startX: 0,
+		scrollLeft: 0,
+	});
+	const [isDragging, setIsDragging] = useState(false);
+
+	useEventListener("mousemove", (event) => {
+		const el = filterBarRef.current;
+		if (!dragRef.current.active || !el) return;
+		const dx = event.clientX - dragRef.current.startX;
+		if (!dragRef.current.moved && Math.abs(dx) > 4) {
+			dragRef.current.moved = true;
+			setIsDragging(true);
+		}
+		if (dragRef.current.moved) {
+			el.scrollLeft = dragRef.current.scrollLeft - dx;
+		}
+	});
+
+	useEventListener("mouseup", () => {
+		if (!dragRef.current.active) return;
+		dragRef.current.active = false;
+		setIsDragging(false);
+		if (dragRef.current.moved) {
+			window.setTimeout(() => {
+				dragRef.current.moved = false;
+			}, 0);
+		}
+	});
+
+	const handleFilterMouseDown = (event: React.MouseEvent<HTMLDivElement>) => {
+		const el = filterBarRef.current;
+		if (!el || event.button !== 0) return;
+		dragRef.current = {
+			active: true,
+			moved: false,
+			startX: event.clientX,
+			scrollLeft: el.scrollLeft,
+		};
+	};
+
+	const handleFilterClickCapture = (
+		event: React.MouseEvent<HTMLDivElement>,
+	) => {
+		if (!dragRef.current.moved) return;
+		event.preventDefault();
+		event.stopPropagation();
+		dragRef.current.moved = false;
+	};
 
 	useEventListener("portfolio:jump-category", (event) => {
 		const categoryId = (event as CustomEvent<string>).detail;
@@ -1107,7 +1159,16 @@ export function Work() {
 					<p className="text-[16px] leading-[1.65] text-body sm:text-[17px]">
 						{w.intro}
 					</p>
-					<div className="no-print -mx-5 mt-6 overflow-x-auto px-5 pb-1 sm:mx-0 sm:px-0">
+					{/* biome-ignore lint/a11y/noStaticElementInteractions: Mouse drag-to-scroll wrapper around keyboard-accessible ToggleGroup tabs */}
+					<div
+						ref={filterBarRef}
+						onMouseDown={handleFilterMouseDown}
+						onClickCapture={handleFilterClickCapture}
+						className={cn(
+							"no-print no-scrollbar -mx-5 mt-6 touch-pan-x select-none overflow-x-auto px-5 pb-1 sm:mx-0 sm:px-0",
+							isDragging ? "cursor-grabbing" : "cursor-grab",
+						)}
+					>
 						<ToggleGroup
 							value={[activeFilter]}
 							onValueChange={(v) => setFilter(v[0] ?? "__all")}
