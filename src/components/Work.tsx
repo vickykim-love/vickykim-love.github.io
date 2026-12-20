@@ -30,6 +30,7 @@ import type {
 	ReelPreview,
 } from "@/content/types";
 import { useLang } from "@/i18n/LanguageProvider";
+import { track } from "@/lib/actions";
 import { cn } from "@/lib/utils";
 
 function PhoneReelMockup({
@@ -1074,6 +1075,52 @@ export function Work() {
 	const [filter, setFilter] = useState<string>("__all");
 	const [zoom, setZoom] = useState<{ src: string; title: string } | null>(null);
 	const [detail, setDetail] = useState<CampaignItem | null>(null);
+	useEffect(() => {
+		if (!detail) return;
+		const project = {
+			project_id: detail.id,
+			project_name: detail.title.replace(/\s+/g, " ").slice(0, 100),
+		};
+		track("project_open", project);
+		// Send only the visible interval since the previous flush, never the cumulative time.
+		let started: number | null = null;
+		const resume = () => {
+			if (!document.hidden && document.hasFocus() && started === null)
+				started = performance.now();
+		};
+		const flush = () => {
+			if (started === null) return;
+			const seconds = Math.round(performance.now() - started) / 1000;
+			started = null;
+			if (seconds > 0)
+				track("project_engagement", { ...project, active_seconds: seconds });
+		};
+		const visibility = () => (document.hidden ? flush() : resume());
+		resume();
+		document.addEventListener("visibilitychange", visibility);
+		window.addEventListener("pagehide", flush);
+		window.addEventListener("pageshow", resume);
+		window.addEventListener("focus", resume);
+		window.addEventListener("blur", flush);
+		return () => {
+			flush();
+			document.removeEventListener("visibilitychange", visibility);
+			window.removeEventListener("pagehide", flush);
+			window.removeEventListener("pageshow", resume);
+			window.removeEventListener("focus", resume);
+			window.removeEventListener("blur", flush);
+		};
+	}, [detail]);
+	const showImage = (item: CampaignItem | null, src: string, title: string) => {
+		if (item)
+			track("image_zoom", {
+				project_id: item.id,
+				project_name: title.slice(0, 100),
+				image_name:
+					src.split("/").pop()?.split(/[?#]/)[0]?.slice(0, 100) ?? "image",
+			});
+		setZoom({ src, title });
+	};
 	const filterBarRef = useRef<HTMLDivElement>(null);
 	const dragRef = useRef({
 		active: false,
@@ -1246,7 +1293,7 @@ export function Work() {
 												key={camp.id}
 												item={camp}
 												wide={true}
-												onZoom={(src, title) => setZoom({ src, title })}
+												onZoom={(src, title) => showImage(camp, src, title)}
 												onOpenDetail={(selected) => setDetail(selected)}
 											/>
 										))}
@@ -1256,7 +1303,9 @@ export function Work() {
 										<CampaignCard
 											item={cat.campaigns[0]}
 											wide={true}
-											onZoom={(src, title) => setZoom({ src, title })}
+											onZoom={(src, title) =>
+												showImage(cat.campaigns[0], src, title)
+											}
 											onOpenDetail={(selected) => setDetail(selected)}
 										/>
 										<div className="grid gap-5 md:grid-cols-2">
@@ -1266,7 +1315,7 @@ export function Work() {
 													item={camp}
 													wide={false}
 													spacious={true}
-													onZoom={(src, title) => setZoom({ src, title })}
+													onZoom={(src, title) => showImage(camp, src, title)}
 													onOpenDetail={(selected) => setDetail(selected)}
 												/>
 											))}
@@ -1289,7 +1338,7 @@ export function Work() {
 												item={camp}
 												wide={count === 1}
 												spacious={count === 2}
-												onZoom={(src, title) => setZoom({ src, title })}
+												onZoom={(src, title) => showImage(camp, src, title)}
 												onOpenDetail={(selected) => setDetail(selected)}
 											/>
 										))}
@@ -1305,7 +1354,7 @@ export function Work() {
 			<CampaignDetailModal
 				item={detail}
 				onClose={() => setDetail(null)}
-				onZoom={(src, title) => setZoom({ src, title })}
+				onZoom={(src, title) => showImage(detail, src, title)}
 			/>
 
 			{/* Lightbox for expanding campaign creatives */}
