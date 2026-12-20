@@ -2,6 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Production analytics: Google Analytics 4 and Microsoft Clarity -->
+    <script>
+      if (location.hostname === 'vickykim-love.github.io') {
+        const loadScript = (src) => {
+          const script = document.createElement('script');
+          script.async = true;
+          script.src = src;
+          document.head.appendChild(script);
+        };
+
+        const measurementId = 'G-799ZPNHKJP';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', measurementId);
+        loadScript('https://www.googletagmanager.com/gtag/js?id=' + measurementId);
+
+        window.clarity = window.clarity || function () {
+          (window.clarity.q = window.clarity.q || []).push(arguments);
+        };
+        loadScript('https://www.clarity.ms/tag/zvvqjz1yj6');
+      }
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>ChaeYoung Kim, Brand & Performance Marketer</title>
     <meta
