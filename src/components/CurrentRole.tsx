@@ -1,5 +1,6 @@
 import { ArrowUpRightIcon } from "lucide-react";
 import { RichText, SectionHeading } from "@/components/primitives";
+import { asset } from "@/content/site";
 import { useLang } from "@/i18n/LanguageProvider";
 
 export function CurrentRole() {
@@ -78,10 +79,24 @@ export function CurrentRole() {
 							key={b.name}
 							className="flex flex-col rounded-2xl border border-line bg-white p-6"
 						>
-							<h4 className="text-lg font-extrabold tracking-[-0.02em] text-ink sm:text-xl">
-								{b.name}
-							</h4>
-							<p className="mt-1 text-sm font-semibold text-brand">{b.tag}</p>
+							<div className="flex items-start justify-between gap-4">
+								<div className="min-w-0">
+									<h4 className="text-lg font-extrabold tracking-[-0.02em] text-ink sm:text-xl">
+										{b.name}
+									</h4>
+									<p className="mt-1 text-sm font-semibold text-brand">
+										{b.tag}
+									</p>
+								</div>
+								{b.logo && (
+									<img
+										src={asset(b.logo)}
+										alt={`${b.name} logo`}
+										loading="lazy"
+										className="size-11 shrink-0 rounded-full object-contain shadow-[0_2px_8px_rgb(0_0_0/0.06)]"
+									/>
+								)}
+							</div>
 							<p className="mt-3 flex-1 text-[15px] leading-[1.65] text-body">
 								{b.body}
 							</p>

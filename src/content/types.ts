@@ -25,6 +25,7 @@ export interface Brand {
 	name: string;
 	tag: string;
 	body: string;
+	logo?: string;
 	href?: string;
 	linkLabel?: string;
 }
