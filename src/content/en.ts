@@ -214,9 +214,11 @@ export const en: Content = {
 						cover: "work/airasia-waterbomb-booth.jpg",
 						gallery: [
 							"work/airasia-waterbomb-booth.jpg",
+							"work/airasia-waterbomb-photozone.jpg",
+							"work/airasia-waterbomb-stickgame.jpg",
 							"work/airasia-waterbomb-promo.jpg",
 						],
-						mediaBadge: "2 photos",
+						mediaBadge: "4 photos",
 						detailCta: "View campaign results & photos",
 						details: {
 							venue:
@@ -691,6 +693,14 @@ export const en: Content = {
 							"Localised key English booking touchpoints across AirAsia.com and the mobile app (**seat upgrades, lounge access, landing pages, T&Cs, iOS App Store** and ancillary guides).",
 							"Partnered directly with the **Product team** on UI/UX bug reports and **Korean airport & destination search optimisation** so Korean users find routes faster.",
 							"Aligned promo fare availability with the Revenue team and exceeded owned CRM targets (**105%+ eDM**, **120%+ push**) around weekly ancillary fare pushes.",
+						],
+						cover: "work/airasia-web-kr.jpg",
+						gallery: ["work/airasia-web-kr.jpg"],
+						links: [
+							{
+								href: "https://www.airasia.com/ko/kr",
+								label: "AirAsia Korea (airasia.com/ko/kr)",
+							},
 						],
 						tags: [
 							"UX Localisation",

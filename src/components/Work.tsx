@@ -306,7 +306,8 @@ function CampaignCard({
 										className={cn(
 											"w-full transition-transform duration-300 group-hover:scale-[1.02]",
 											img.includes("veilment") ||
-												img.includes("cafe24-furniture")
+												img.includes("cafe24-furniture") ||
+												img.includes("airasia-web-kr")
 												? "h-auto bg-panel/40 object-contain"
 												: cn(
 														"object-cover",

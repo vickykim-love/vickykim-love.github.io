@@ -213,9 +213,11 @@ export const ko: Content = {
 						cover: "work/airasia-waterbomb-booth.jpg",
 						gallery: [
 							"work/airasia-waterbomb-booth.jpg",
+							"work/airasia-waterbomb-photozone.jpg",
+							"work/airasia-waterbomb-stickgame.jpg",
 							"work/airasia-waterbomb-promo.jpg",
 						],
-						mediaBadge: "사진 2장",
+						mediaBadge: "사진 4장",
 						detailCta: "캠페인 성과·사진 보기",
 						details: {
 							venue: "강원도 속초 한화리조트 설악 쏘라노 (워터밤 속초 2026)",
@@ -683,6 +685,14 @@ export const ko: Content = {
 							"AirAsia.com과 모바일 앱의 핵심 영문 화면(**좌석 업그레이드, 라운지, 랜딩페이지, 약관, iOS 앱스토어, 부가서비스 안내**)을 한국 고객 친화적으로 현지화했습니다.",
 							"**프로덕트 팀**과 직접 협업해 UI/UX 버그 리포트를 제출하고 **한국어 공항·목적지 검색 최적화**를 진행해 이탈을 줄였습니다.",
 							"수익관리 팀과 프로모션 운임 가용성을 점검하고 자체 CRM 발송 목표를 초과 달성(**eDM 105%+**, **푸시 120%+**)하며 주간 부가서비스 프로모션을 정례화했습니다.",
+						],
+						cover: "work/airasia-web-kr.jpg",
+						gallery: ["work/airasia-web-kr.jpg"],
+						links: [
+							{
+								href: "https://www.airasia.com/ko/kr",
+								label: "AirAsia 한국어 공식 사이트",
+							},
 						],
 						tags: ["웹·앱 현지화", "프로덕트 협업", "부가서비스 CRO", "CRM"],
 					},
