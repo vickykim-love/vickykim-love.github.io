@@ -187,19 +187,19 @@ export const en: Content = {
 						period: "Jul – Aug 2026",
 						title: "AirAsia X WATERBOMB SOKCHO 2026",
 						summary:
-							"End-to-end Gold Sponsor partnership campaign ownership for Waterbomb Sokcho — spanning influencer invitations, promo landing page planning, paid media execution, and giveaway governance, driving 1.57M+ KOL views, 8,924 teaser engagements and 10,080 on-site participants.",
+							"End-to-end official sponsorship campaign ownership for Waterbomb Sokcho — spanning influencer invitations, promo landing page planning, paid media execution, and giveaway governance, driving 1.5M+ KOL views, 8.9K+ teaser engagements and 10K+ on-site participants.",
 						metrics: [
 							{
-								value: "1.57M+",
-								label: "KOL viral views (50+ IG posts · 11.7K shares)",
+								value: "1.5M+",
+								label: "KOL viral views (50+ IG posts · 11K+ shares)",
 							},
 							{
-								value: "8,924",
-								label: "Teaser event participation (Teaser 1 & 2)",
+								value: "8.9K+",
+								label: "Pre-event teaser participation",
 							},
 							{
-								value: "10,080",
-								label: "On-site participants (72% app download)",
+								value: "10K+",
+								label: "On-site booth participants (70%+ app conversion)",
 							},
 						],
 						featuredLink: {
@@ -208,9 +208,9 @@ export const en: Content = {
 							href: "https://www.airasia.com/aa/campaign/ko/kr/waterbomb.html",
 						},
 						highlights: [
-							"**Influencer Invitations & Viral Reach:** Curated and hosted festival KOLs across **50+ IG posts** (plus Naver Clips averaging **20K views**), generating **1,570,765 views**, **11,702 shares**, and **450 comments** (top viral reel: **732K views**).",
-							"**Promo Page, Paid Media & PR:** Planned the promotional landing page and owned the paid media mix & execution, driving **8,924 combined Teaser 1 & 2 event engagements** alongside coverage in **Maeil Business**, **Asia Times**, **Gukje News**, and **Mega Economy**.",
-							"**On-Site Booth & Giveaway Governance:** Supported a **12m × 6m 2-story Gold Sponsor booth** engaging **10,080 of 15,000 attendees** (**72% MOVE app download rate**), while owning prize **T&C review** and full **fraud/duplicate entry auditing** for the 50-winner (100-ticket) giveaway.",
+							"**Influencer Invitations & Viral Reach:** Curated and hosted festival creators across **50+ IG posts** and Naver Clips, generating **1.5M+ views** and **11K+ shares** within days of the festival.",
+							"**Promo Page, Paid Media & PR:** Planned the promotional landing page and owned the paid media mix & execution, driving **8.9K+ pre-event teaser engagements** alongside coverage in **Maeil Business**, **Asia Times**, **Gukje News**, and **Mega Economy**.",
+							"**On-Site Booth & Giveaway Governance:** Supported an interactive **2-story brand booth** engaging **10K+ festivalgoers** (**70%+ MOVE app conversion**), while owning prize **T&C review** and full **fraud/duplicate entry auditing** for the ticket giveaway.",
 						],
 						cover: "work/airasia-waterbomb-booth.jpg",
 						gallery: [
@@ -221,7 +221,7 @@ export const en: Content = {
 						detailCta: "View campaign results & photos",
 						details: {
 							venue:
-								"Hanwha Resort Seorak Sorano, Sokcho (WATERBOMB SOKCHO 2026 · 15,000 attendees)",
+								"Hanwha Resort Seorak Sorano, Sokcho (WATERBOMB SOKCHO 2026)",
 							target: "Gen-Z & millennial summer music festival audience",
 							programsTitle: "End-to-End Partnership Ownership & Results",
 							mediaTitle: "On-site Booth & Promotional Landing Page",
@@ -229,26 +229,26 @@ export const en: Content = {
 								{
 									name: "Influencer Invitations & Viral Amplification",
 									mechanic:
-										"Curated & hosted festival creators (50+ IG posts · Naver Clip avg. 20K views)",
-									goal: "Generated **1,570,765 total KOL views**, **11,702 shares**, and **450 comments** within days of the festival — led by a **732K-view** viral IG reel.",
+										"Curated & hosted festival creators (50+ IG posts & Naver Clips)",
+									goal: "Generated **1.5M+ total KOL views** and **11K+ shares** within days of the festival, amplifying organic lifestyle brand affinity.",
 								},
 								{
 									name: "Promotional Landing Page & Teaser Engagement",
 									mechanic:
-										"Promo page UX & flight-purchase lucky draw (50 winners · 100 tickets)",
-									goal: "Drove **8,924 combined Teaser 1 & 2 event engagements** across the ticket giveaway landing page and official Waterbomb co-branded Instagram teaser.",
+										"Promo page UX & flight-purchase ticket giveaway (50 winners · 100 tickets)",
+									goal: "Drove **8.9K+ pre-event teaser engagements** across the dedicated promo landing page and co-branded Waterbomb social teasers.",
 								},
 								{
 									name: "Paid Media Mix, Execution & PR Coverage",
 									mechanic:
 										"Multi-channel paid acquisition + national press releases",
-									goal: "Designed and executed live paid media driving high-intent traffic to the promo page, amplified by **Maeil Business**, **Asia Times**, **Gukje News**, and **Mega Economy** coverage.",
+									goal: "Designed and executed live paid media driving targeted traffic to the promo page, amplified by **Maeil Business**, **Asia Times**, **Gukje News**, and **Mega Economy** coverage.",
 								},
 								{
-									name: "Gold Sponsor Booth Ops, Fraud Audit & T&Cs",
+									name: "On-Site Booth Ops, Fraud Audit & T&Cs",
 									mechanic:
-										"12m × 6m 2-story booth (Stick Game · Photo Zone · 10% LED airtime) & entry audit",
-									goal: "Engaged **10,080 on-site participants** with a **72% AirAsia MOVE app download rate**, while verifying all prize **T&Cs** and **auditing every entry to filter out fraudulent/duplicate submissions**.",
+										"Interactive 2-story brand booth (Stick Game · Photo Zone · Stage LED) & entry audit",
+									goal: "Engaged **10K+ on-site participants** with **70%+ AirAsia MOVE app conversion**, while verifying all prize **T&Cs** and **auditing entries to filter out fraudulent/duplicate submissions**.",
 								},
 							],
 						},
