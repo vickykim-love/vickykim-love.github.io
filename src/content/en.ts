@@ -51,10 +51,9 @@ export const en: Content = {
 			categoryId: "offline-events",
 			categoryNumber: "01",
 			category: "Events & Partnerships",
-			value: 5.1,
-			decimals: 1,
+			value: 5,
 			suffix: "M+",
-			label: "Viral reach & +94% WoW app installs",
+			label: "Viral reach & +90%+ WoW app installs",
 			context:
 				"Planned and ran AirAsia's GO OUT CAMP, Starfield pop-up & Waterbomb Sokcho partnerships end-to-end.",
 		},
@@ -62,22 +61,22 @@ export const en: Content = {
 			categoryId: "kol-aats",
 			categoryNumber: "02",
 			category: "KOL & Influencer",
-			value: 779,
+			value: 770,
 			suffix: "K+",
 			label: "Best Case among 1,000+ KOLs in 8 markets",
 			context:
-				"Led AirAsia Travel Squad Korea across 7 overseas trips and 44 creators with 100% on-time delivery.",
+				"Led AirAsia Travel Squad Korea across 7 overseas trips and 40+ creators with 100% on-time delivery.",
 		},
 		{
 			categoryId: "paid-marketing",
 			categoryNumber: "03",
 			category: "Paid Marketing",
-			value: 479,
+			value: 470,
 			prefix: "+",
-			suffix: "%",
-			label: "Meta Reels ROAS lift · −56% Naver CPC",
+			suffix: "%+",
+			label: "Meta Reels ROAS lift · −55%+ Naver CPC",
 			context:
-				"Restructured paid funnels for record monthly sales and scaled AirAsia Korea traffic +47.8% YoY.",
+				"Restructured paid funnels for record monthly sales and scaled AirAsia Korea traffic +48% YoY.",
 		},
 		{
 			categoryId: "web-localisation",
@@ -86,7 +85,7 @@ export const en: Content = {
 			value: 640,
 			prefix: "+",
 			suffix: "%",
-			label: "Ancillary revenue YoY (+477% bookings)",
+			label: "Ancillary revenue YoY (+470%+ bookings)",
 			context:
 				"Localised AirAsia web & app into natural Korean, fixed airport search UX and ran weekly ancillary promos.",
 		},
@@ -94,12 +93,12 @@ export const en: Content = {
 			categoryId: "content-social",
 			categoryNumber: "05",
 			category: "Content & Social",
-			value: 2.17,
-			decimals: 2,
+			value: 2.1,
+			decimals: 1,
 			suffix: "M+",
-			label: "Top organic Reel · 3,963 followers in 26 posts",
+			label: "Top organic Reel · 3.9K+ followers in 26 posts",
 			context:
-				"Grew self-run travel Reels channel @vickyful_ from scratch and lifted AirAsia KR Instagram +14.3% YoY.",
+				"Grew self-run travel Reels channel @vickyful_ from scratch and lifted AirAsia KR Instagram +14%+ YoY.",
 		},
 	],
 	role: {
@@ -109,7 +108,7 @@ export const en: Content = {
 		meta: "Nov 2023 to present · Promoted Feb 2026 · Hybrid",
 		summary: [
 			"I own Korea market growth across **AirAsia Airline**, the **AirAsia app** and **Trip.com OTA**, connecting brand moments with commercial revenue.",
-			"Promoted to Senior Marketing Executive in February 2026 after lifting Korea web & app traffic **+47.8% YoY**, growing flown revenue **+23% YoY** and cutting agency production fees to zero.",
+			"Promoted to Senior Marketing Executive in February 2026 after lifting Korea web & app traffic **+48% YoY**, growing flown revenue **+20%+ YoY** and cutting agency creation fees to zero.",
 		],
 		highlightsLabel: "How I lead & drive impact",
 		highlights: [
@@ -120,23 +119,23 @@ export const en: Content = {
 			},
 			{
 				title: "Route & Fly-Thru expansion",
-				metric: "Direct routes 43% → 50%",
-				body: "Grew direct-route revenue share +7pt, led Sabah & Malaysia Tourism co-funded pushes, and drove 2025 growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**.",
+				metric: "Direct-route share +7pt",
+				body: "Grew direct-route revenue share +7pt, led Sabah & Malaysia Tourism co-funded pushes, and drove 2025 growth on **Kota Kinabalu (+160%+)**, **Phuket (+65%+)** and **Sydney (+60%+)**.",
 			},
 			{
 				title: "KOL & on-ground activations",
-				metric: "44 KOLs · 120K+ visitors",
-				body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, Best Case out of **1,000+ across 8 countries**) alongside Starfield, GO OUT and Thai Festival (+105% Bangkok weekly sales).",
+				metric: "40+ KOLs · 120K+ visitors",
+				body: "Led Korea's annual AirAsia Travel Squad (AATS) influencer trips (7 trips, 90 recruits, **100% on-time**, Best Case out of **1,000+ across 8 countries**) alongside Starfield, GO OUT and Thai Festival (**2×+** Bangkok weekly sales).",
 			},
 			{
 				title: "Product & UX localisation",
-				metric: "Ancillary +477% bookings",
+				metric: "Ancillary +470%+ bookings",
 				body: "Localised AirAsia's website and mobile app into natural Korean, partnered with Product on Korean airport search UX, and ran weekly ancillary pushes (**+640% YoY revenue**).",
 			},
 			{
 				title: "Budget, CRM & invoice governance",
-				metric: "Agency fee 5% → 0%",
-				body: "Negotiated local agency creation fees to 0%, exceeded owned CRM send targets (**106% eDM**, **121% push**), and built dedicated annual marketing and invoice trackers.",
+				metric: "Agency creation fee → 0%",
+				body: "Negotiated local agency creation fees down to 0%, exceeded owned CRM send targets (**105%+ eDM**, **120%+ push**), and built dedicated annual marketing and invoice trackers.",
 			},
 		],
 		brandsLabel: "Brands I've grown",
@@ -280,8 +279,8 @@ export const en: Content = {
 								value: "~6,000",
 								label: "Booth visitors (~4,000 participants · 120K+ mall)",
 							},
-							{ value: "+2,742", label: "App QR scans" },
-							{ value: "+1,097", label: "Kakao followers" },
+							{ value: "+2.7K+", label: "App QR scans" },
+							{ value: "+1K+", label: "Kakao followers" },
 						],
 						highlights: [
 							"**Funnel-linked 4-activity booth design:** Mapped every zone to a digital action: **Golf-Putting**, **Korean Photo Booth** and **Destination Jackpot Machine**.",
@@ -313,13 +312,13 @@ export const en: Content = {
 									name: "Korean Photo Booth",
 									mechanic: "Follow AirAsia KakaoTalk Channel",
 									reward: "AirAsia 'Still Winning Still Gold' Life4Cuts strip",
-									goal: "Targeted Gen-Z visitors to drive **+1,097 net Kakao followers** (51,180 → 52,277) and organic social sharing.",
+									goal: "Targeted Gen-Z visitors to drive **+1K+ net Kakao followers** and organic social sharing.",
 								},
 								{
 									name: "Destination Jackpot Machine",
 									mechanic: "AirAsia app download",
 									reward: "Flight Ticket Bag Charm keyring",
-									goal: "Gamified route discovery across AirAsia destinations while driving **+2,742 app QR scans**.",
+									goal: "Gamified route discovery across AirAsia destinations while driving **+2.7K+ app QR scans**.",
 								},
 								{
 									name: "Lucky Draw",
@@ -347,9 +346,9 @@ export const en: Content = {
 						summary:
 							"Outdoor festival booth at Mongsanpo Beach featuring destination shooting game, AirAsia photo booth and viral app download conversion.",
 						metrics: [
-							{ value: "5.1M+", label: "Viral content views" },
-							{ value: "+94%", label: "WoW app downloads" },
-							{ value: "+750", label: "App installs" },
+							{ value: "5M+", label: "Viral content views" },
+							{ value: "+90%+", label: "WoW app downloads" },
+							{ value: "750+", label: "App installs" },
 						],
 						highlights: [
 							"**Destination Shooting Game:** Visitors aimed a toy gun at AirAsia destination targets to win prizes, naturally introducing the route network and spotlighting hidden gems such as **Labuan Bajo** and **Langkawi**.",
@@ -399,7 +398,7 @@ export const en: Content = {
 									mechanic:
 										"Cabin crew on-site activation + AirAsia app participation",
 									reward: "Bangkok round-trip flight ticket draw",
-									goal: "Paired live festival buzz with viral content release (**5.1M+ views**) to lift AirAsia app downloads **+94% WoW**.",
+									goal: "Paired live festival buzz with viral content release (**5M+ views**) to lift AirAsia app downloads **+90%+ WoW**.",
 								},
 							],
 						},
@@ -423,12 +422,12 @@ export const en: Content = {
 						summary:
 							"Cultural festival booth in Seoul promoting daily Bangkok flights and Thailand Fly-Thru routes with capsule giveaways and printed route guides.",
 						metrics: [
-							{ value: "+105%", label: "Bangkok weekly sales" },
-							{ value: "7,261", label: "Event-week bookings (from 3,549)" },
+							{ value: "+100%+", label: "Bangkok weekly sales" },
+							{ value: "2×+", label: "Event-week bookings vs. avg." },
 						],
 						highlights: [
 							"Operated AirAsia's on-ground booth at Thai Festival to capture peak Thailand travel demand and grow membership sign-ups.",
-							"More than doubled Bangkok route weekly sales performance compared to an average week (**3,549 → 7,261**).",
+							"More than doubled Bangkok route weekly sales performance compared to an average week (**+100%+ / 2×+ bookings**).",
 						],
 						cover: "work/airasia-thai-booth.jpg",
 						gallery: [
@@ -458,7 +457,7 @@ export const en: Content = {
 										"Distributed Korean flight schedule & ancillary leaflets (Incheon–Bangkok daily)",
 									reward:
 										"Event-exclusive fares (Bangkok from 109,990 KRW · Krabi, Phuket, Chiang Mai, Chiang Rai)",
-									goal: "Educated visitors on daily schedules and key add-ons (Premium Flatbed, Hot Seat, Quiet Zone, Fast Track), lifting Bangkok weekly sales **+105%** (**3,549 → 7,261**).",
+									goal: "Educated visitors on daily schedules and key add-ons (Premium Flatbed, Hot Seat, Quiet Zone, Fast Track), more than doubling Bangkok weekly sales (**+100%+ vs. avg. week**).",
 								},
 							],
 						},
@@ -482,23 +481,23 @@ export const en: Content = {
 							"Managed 7 international creator trips, 90 recruits, and 44 influencers across the year with 100% on-time delivery.",
 						metrics: [
 							{
-								value: "779K+",
+								value: "770K+",
 								label: "Best case · 1,000+ across 8 countries",
 							},
-							{ value: "44 KOLs", label: "7 trips · 90 recruits" },
+							{ value: "40+ KOLs", label: "7 trips · 90 recruits" },
 							{ value: "100%", label: "On-time delivery" },
 						],
 						highlights: [
 							"Owned **end-to-end Korea operations** — creator recruitment, overseas trip itineraries, creative briefs, and publishing schedules.",
 							"Proactively managed creator communication and milestones to achieve **100% on-time delivery** with zero dispatch issues across 7 international trips.",
-							"**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ entries across 8 countries**, reaching **779K+ views** on Instagram.",
+							"**Best Case — @jae9un.jpg (Iloilo Fly-Thru):** Selected as an official Best Case out of **1,000+ entries across 8 countries**, reaching **770K+ views** on Instagram.",
 						],
 						reels: [
 							{
 								poster: "work/airasia-iloilo-reel.jpg",
 								href: "https://www.instagram.com/reel/DKhSNxNp4zo/",
 								handle: "@jae9un.jpg",
-								caption: "779K+ views · Iloilo Fly-Thru Best Case",
+								caption: "770K+ views · Iloilo Fly-Thru Best Case",
 								badge: "Best Case",
 							},
 							{
@@ -538,13 +537,13 @@ export const en: Content = {
 						summary:
 							"Ongoing multi-channel paid media execution and performance monitoring across Google P-Max, Meta, TikTok, X, Naver Search & Guaranteed Display, Kakao, Toss, Moloco and Apple Search Ads — cutting agency fees to zero.",
 						metrics: [
-							{ value: "+47.8%", label: "YoY traffic (3.86M)" },
-							{ value: "+163%", label: "Kota Kinabalu YoY" },
-							{ value: "5%→0%", label: "Agency creation fee" },
+							{ value: "+48%", label: "YoY traffic (3.8M+)" },
+							{ value: "+160%+", label: "Kota Kinabalu YoY" },
+							{ value: "0%", label: "Agency creation fee (negotiated)" },
 						],
 						highlights: [
-							"Lifted Korea web & app traffic-driven performance from **2.61M to 3.86M** and trained the regional app team hands-on in paid media operations.",
-							"Drove 2025 route growth on **Kota Kinabalu (+163%)**, **Phuket (+66%)** and **Sydney (+63%)**, plus Sabah & Malaysia Tourism co-funded pushes.",
+							"Lifted Korea web & app traffic-driven performance **+48% YoY (to 3.8M+)** and trained the regional app team hands-on in paid media operations.",
+							"Drove 2025 route growth on **Kota Kinabalu (+160%+)**, **Phuket (+65%+)** and **Sydney (+60%+)**, plus Sabah & Malaysia Tourism co-funded pushes.",
 						],
 						cover: "work/airasia-ad-bigsale.jpg",
 						gallery: [
@@ -561,13 +560,13 @@ export const en: Content = {
 						summary:
 							"Diagnosed conversion bottlenecks from Alittlebeat's mall & ad data — pivoting into Meta in-platform retargeting, Reels conversions, and prior-year summer winners.",
 						metrics: [
-							{ value: "+479%", label: "Meta ROAS lift" },
-							{ value: "+71.4%", label: "Ad-driven GMV" },
-							{ value: "1,062%", label: "Seasonal ad ROAS" },
+							{ value: "+470%+", label: "Meta ROAS lift" },
+							{ value: "+70%+", label: "Ad-driven GMV" },
+							{ value: "1,000%+", label: "Seasonal ad ROAS" },
 						],
 						highlights: [
 							"Replaced a declined Criteo proposal with **in-platform Meta retargeting & Reels conversion ads** (80% contribution), hitting the client's **highest monthly Facebook revenue on record**.",
-							"Spotted an early-April CTR drop before the client disclosed a COVID-delayed shoot — relaunched top prior-year summer SKUs to hit **1,062% ROAS in 2 days** and lift monthly budget **+22%**.",
+							"Spotted an early-April CTR drop before the client disclosed a COVID-delayed shoot — relaunched top prior-year summer SKUs to hit **1,000%+ ROAS in 2 days** and lift monthly budget **+20%+**.",
 						],
 						cover: "work/cafe24-alittlebeat.jpg",
 						detailCta: "Read Problem · Action · Result (2 Cases)",
@@ -579,7 +578,7 @@ export const en: Content = {
 									title: "In-Platform Meta Retargeting & Reels Conversion",
 									contribution: "80% Contribution · Meta Strategy & Creative",
 									problem: [
-										"Conversion rates began rebounding in Feb 2022 after COVID with **new sign-ups growing +23% MoM** across Q1–Q2, yet there was no structured channel to bring visitors back.",
+										"Conversion rates began rebounding in Feb 2022 after COVID with **new sign-ups growing +20%+ MoM** across Q1–Q2, yet there was no structured channel to bring visitors back.",
 										"Proposed external retargeting (**Criteo**), but the client declined due to low trust in third-party retargeting networks.",
 									],
 									action: [
@@ -588,8 +587,8 @@ export const en: Content = {
 										"Built a pre- vs. 2-week post-scaling performance report to substantiate incremental budget requests.",
 									],
 									result: [
-										"Client approved budget expansion — lifting **ad-driven GMV +71.4%** vs. prior agency handover.",
-										"Delivered the client's **highest monthly Facebook revenue on record** alongside a **+479% ROAS lift**.",
+										"Client approved budget expansion — lifting **ad-driven GMV +70%+** vs. prior agency handover.",
+										"Delivered the client's **highest monthly Facebook revenue on record** alongside a **+470%+ ROAS lift**.",
 									],
 								},
 								{
@@ -606,7 +605,7 @@ export const en: Content = {
 										"Pulled the prior-year sales-ranked SKU list from the client and produced fresh Facebook creatives around proven winners.",
 									],
 									result: [
-										"Achieved **1,062% ROAS within 2 days** of launch, defending the account against a planned ad spend cut and growing monthly budget **+22%**.",
+										"Achieved **1,000%+ ROAS within 2 days** of launch, defending the account against a planned ad spend cut and growing monthly budget **+20%+**.",
 										"Earned deep client trust by diagnosing the production bottleneck proactively before the client even raised it.",
 									],
 								},
@@ -632,7 +631,7 @@ export const en: Content = {
 						summary:
 							"High-involvement furniture Search Ads were previously run only for traffic — turned into a profitable conversion channel through keyword & AOV bid analysis.",
 						metrics: [
-							{ value: "−56%", label: "Average CPC cut" },
+							{ value: "−55%+", label: "Average CPC cut" },
 							{ value: "190%", label: "ROAS (from 40–60%)" },
 						],
 						highlights: [
@@ -660,7 +659,7 @@ export const en: Content = {
 										"Extracted **converting Powerlink keywords** and fed them directly into **Naver Shopping Ads creatives**.",
 									],
 									result: [
-										"Cut **average CPC by 56%** while lifting **ROAS to 190%** (up from **40–60%** prior to management).",
+										"Cut **average CPC by 55%+** while lifting **ROAS to ~190%** (up from **40–60%** prior to management).",
 									],
 								},
 							],
@@ -685,13 +684,13 @@ export const en: Content = {
 							"End-to-end Korean copy localisation, airport search UX optimisation with Product, and weekly ancillary conversion pushes.",
 						metrics: [
 							{ value: "+640%", label: "Ancillary revenue YoY" },
-							{ value: "+477%", label: "Ancillary bookings YoY" },
-							{ value: "449K+", label: "2025 bookings (Jan–Oct)" },
+							{ value: "+470%+", label: "Ancillary bookings YoY" },
+							{ value: "440K+", label: "2025 bookings (YTD)" },
 						],
 						highlights: [
 							"Localised key English booking touchpoints across AirAsia.com and the mobile app (**seat upgrades, lounge access, landing pages, T&Cs, iOS App Store** and ancillary guides).",
 							"Partnered directly with the **Product team** on UI/UX bug reports and **Korean airport & destination search optimisation** so Korean users find routes faster.",
-							"Aligned promo fare availability with the Revenue team and exceeded owned CRM targets (**106% eDM**, **121% push**) around weekly ancillary fare pushes.",
+							"Aligned promo fare availability with the Revenue team and exceeded owned CRM targets (**105%+ eDM**, **120%+ push**) around weekly ancillary fare pushes.",
 						],
 						tags: [
 							"UX Localisation",
@@ -717,19 +716,19 @@ export const en: Content = {
 						summary:
 							"Self-run travel tips and hidden-gem Reels channel built from scratch to test hooks, retention and organic shareability.",
 						metrics: [
-							{ value: "2.17M+", label: "Top Reel views" },
-							{ value: "1.95M+", label: "#2 Reel · 12K+ likes" },
-							{ value: "904K+", label: "#3 Reel views" },
+							{ value: "2.1M+", label: "Top Reel views" },
+							{ value: "1.9M+", label: "#2 Reel · 12K+ likes" },
+							{ value: "900K+", label: "#3 Reel views" },
 						],
 						highlights: [
-							"Grew to **3,963 followers** in just **26 posts** using save- and share-first travel utility formats (checked-luggage tracker, hotel refund guide, and passport stamp app — **2,591 comments**).",
+							"Grew to **3.9K+ followers** in just **26 posts** using save- and share-first travel utility formats (checked-luggage tracker, hotel refund guide, and passport stamp app — **2.5K+ comments**).",
 							"Applied real-world short-form pacing, comment-trigger loops and CTA testing directly back to brand social strategy.",
 						],
 						reel: {
 							poster: "work/vickyful-reel.jpg",
 							href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
 							handle: "@vickyful_",
-							caption: "2.17M+ views · Checked-luggage tip",
+							caption: "2.1M+ views · Checked-luggage tip",
 						},
 						links: [
 							{
@@ -738,11 +737,11 @@ export const en: Content = {
 							},
 							{
 								href: "https://www.instagram.com/reel/C-KSeUUSTvI/",
-								label: "2.17M Reel",
+								label: "2.1M+ Reel",
 							},
 							{
 								href: "https://www.instagram.com/reel/C7RbaS-y4E0/",
-								label: "1.95M Reel",
+								label: "1.9M+ Reel",
 							},
 						],
 						tags: ["Owned Channel", "Short-form", "Organic Growth"],
@@ -755,12 +754,12 @@ export const en: Content = {
 						summary:
 							"Managed AirAsia's Korean Instagram channel for a full year, producing Reels and destination content to grow organic reach.",
 						metrics: [
-							{ value: "+14.3%", label: "Follower growth" },
-							{ value: "13.6K", label: "Followers (from 11.9K)" },
+							{ value: "+14%+", label: "Follower growth" },
+							{ value: "13K+", label: "Followers (from 11.9K)" },
 						],
 						highlights: [
 							"Planned, produced and published Korean-market Reels and promotional feed content aligned with route launches and sales.",
-							"Grew the official account organically from **11.9K to 13.6K** followers over 12 months.",
+							"Grew the official account organically by **+14%+** (to **13K+ followers**) over 12 months.",
 						],
 						igProfile: {
 							href: "https://www.instagram.com/flyairasia/",
@@ -795,12 +794,12 @@ export const en: Content = {
 						summary:
 							"Owned 100% of Facebook creative planning for a 200ml Kakao Trial Deal and built male-targeted TPO cooling body wash content.",
 						metrics: [
-							{ value: "+431%", label: "First-purchase sign-ups" },
-							{ value: "+364%", label: "Kakao Plus Friends" },
+							{ value: "+430%+", label: "First-purchase sign-ups" },
+							{ value: "+360%+", label: "Kakao Plus Friends" },
 							{ value: "~330%", label: "Gym TPO ROAS" },
 						],
 						highlights: [
-							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**17.8%** of official mall sales), contributing to the **highest operating profit on the 3rd Brand Day event**.",
+							"Used male consumer research to overcome price barriers with a 200ml Kakao one-tap Trial Deal (**~18%** of official mall sales), contributing to the **highest operating profit on the 3rd Brand Day event**.",
 							"Planned monthly brand event concepts and seasonal TPO Facebook content (tropical nights, post-gym) hitting May's highest daily sales (**30%+** from FB).",
 						],
 						cover: "work/veilment-trial.jpg",
@@ -826,9 +825,9 @@ export const en: Content = {
 										"**Facebook Creative Planning (100%):** Featured **global sales proof** to lift awareness and trust, surfaced the **KakaoTalk login condition** intuitively to drive Plus Friend sign-ups, and presented the **concrete net trial price** clearly.",
 									],
 									result: [
-										"**+431% increase in first-purchase sign-ups** (strictly counting users who signed up and completed a first purchase).",
-										"**+364% growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
-										"Generated **17.84% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **155% ROAS** with sustained new-user acquisition.",
+										"**+430%+ increase in first-purchase sign-ups** (strictly counting users who signed up and completed a first purchase).",
+										"**+360%+ growth in Kakao Plus Friends**, fulfilling the core CRM acquisition objective.",
+										"Generated **~18% of official mall revenue** despite the low unit price, while the brand-awareness creative delivered **150%+ ROAS** with sustained new-user acquisition.",
 										"Triggered a **2-week post-purchase CRM message** to Trial Deal buyers to drive **full-size product upsells**.",
 									],
 								},
@@ -865,8 +864,8 @@ export const en: Content = {
 		greeting: "Hello, my name is",
 		name: "ChaeYoung Kim",
 		paragraphs: [
-			"I start every growth challenge by **diagnosing the real bottleneck before spending a dollar**. From catching a client's unannounced shoot delay through an April CTR drop (**1,062% ROAS in 2 days**) to restructuring high-involvement Naver Search Ads (**−56% CPC, 190% ROAS**) and unlocking male trial demand for LG H&H (**+431% first-purchase sign-ups**), my foundation at THE SMC GROUP and Cafe24 trained me to connect customer behaviour directly to revenue.",
-			"At UM Worldwide (**Spotify KR**) and in-house at **AirAsia**, I scaled that discipline across the full funnel — linking **5.1M+-view** offline activations (GO OUT, Starfield Hanam), a 44-creator KOL squad (global Best Case out of 1,000+), and Korean web/app UX localisation (**+640% YoY ancillary revenue**) to **+47.8% YoY traffic** and **+23% flown revenue**, while cutting agency creation fees from 5% to **0%**. I also run my own travel Reels channel (**@vickyful_**, **2.17M+** top organic views) to keep my short-form hook and retention instincts sharp.",
+			"I start every growth challenge by **diagnosing the real bottleneck before spending a dollar**. From catching a client's unannounced shoot delay through an April CTR drop (**1,000%+ ROAS in 2 days**) to restructuring high-involvement Naver Search Ads (**−55%+ CPC, ~190% ROAS**) and unlocking male trial demand for LG H&H (**+430%+ first-purchase sign-ups**), my foundation at THE SMC GROUP and Cafe24 trained me to connect customer behaviour directly to revenue.",
+			"At UM Worldwide (**Spotify KR**) and in-house at **AirAsia**, I scaled that discipline across the full funnel — linking **5M+-view** offline activations (GO OUT, Starfield Hanam, Waterbomb Sokcho), a 40+-creator KOL squad (global Best Case out of 1,000+), and Korean web/app UX localisation (**+640% YoY ancillary revenue**) to **+48% YoY traffic** and **+20%+ flown revenue**, while cutting agency creation fees to **0%**. I also run my own travel Reels channel (**@vickyful_**, **2.1M+** top organic views) to keep my short-form hook and retention instincts sharp.",
 			"Now based in **Pyrmont, Sydney** with **full-time Australian work rights** (until Jul 2027, followed by 2-year Graduate Visa work rights) and working bilingually in **English and Korean**, I bring senior brand-building and hands-on performance execution together for Australia and APAC teams.",
 		],
 		factsLabel: "At a glance",
@@ -919,7 +918,7 @@ export const en: Content = {
 				bullets: [
 					"Built mall-data advertising strategies across fashion, beauty, furniture, luxury and accessories clients on Meta, Google Ads and Naver Search Ads.",
 					"Introduced **Google P-Max** campaigns with structured A/B testing to optimise client Google Ads performance.",
-					"Delivered **+71.4% ad GMV** (**+479% ROAS**, record monthly revenue) via Meta Reels/retargeting and cut Naver SA CPC by **56%** (**+120% ROAS** lift, reaching **190%**).",
+					"Delivered **+70%+ ad GMV** (**+470%+ ROAS**, record monthly revenue) via Meta Reels/retargeting and cut Naver SA CPC by **55%+** (**~190% ROAS**).",
 				],
 			},
 			{
@@ -928,7 +927,7 @@ export const en: Content = {
 				org: "THE SMC GROUP",
 				location: "Seoul, South Korea",
 				bullets: [
-					"Client: **LG Household & Health Care (Veilment)**. Planned monthly brand event concepts and owned Facebook creative for the Trial Deal (**+431%** sign-ups, **+364%** Kakao Friends), achieving the **highest operating profit on the 3rd Brand Day** and **~330% ROAS** on male-targeted TPO campaigns.",
+					"Client: **LG Household & Health Care (Veilment)**. Planned monthly brand event concepts and owned Facebook creative for the Trial Deal (**+430%+** sign-ups, **+360%+** Kakao Friends), achieving the **highest operating profit on the 3rd Brand Day** and **~330% ROAS** on male-targeted TPO campaigns.",
 				],
 			},
 		],
