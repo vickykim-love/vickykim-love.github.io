@@ -17,6 +17,57 @@
         window.gtag = function () { window.dataLayer.push(arguments); };
         window.gtag('js', new Date());
         window.gtag('config', measurementId);
+
+        // Stable GA4 click names; never send raw text, URLs or contact details.
+        function clickKey(el) {
+          const section = el.closest('section')?.id;
+          const card = el.closest('article');
+          const controls = 'a,button,[role="button"]';
+          const categories = ['events','kol','paid','web','social'];
+          if (card) {
+            const image = card.querySelector('img')?.getAttribute('src')?.split('/').pop()?.split('.')[0];
+            const projects = {
+              'airasia-waterbomb-booth':'waterbomb cover campaign details',
+              'airasia-starfield-crowd':'starfield cover details',
+              'airasia-goout':card.querySelector('a') ? 'airasia_social preview profile' : 'goout cover details',
+              'airasia-thai-booth':'thai_festival cover details',
+              'airasia-iloilo-reel':'aats best_preview recruit_preview best_reel recruit_reel',
+              'airasia-ad-bigsale':'paid_media image1 image2',
+              'cafe24-alittlebeat':'meta image cases mall instagram',
+              'cafe24-furniture':'naver image case',
+              'airasia-web-kr':'localisation image website',
+              'vickyful-reel':'vickyful preview profile reel_21m reel_19m',
+              'veilment-trial':'veilment image1 image2 case'
+            };
+            const [name,...actions] = (projects[image] || 'project').split(' ');
+            const index = [...card.querySelectorAll(controls)].indexOf(el);
+            return name + '_' + (actions[index] || 'other');
+          }
+          const href = el.getAttribute('href') || '';
+          if (/^#(main|role|work|about|experience|skills|contact|top)$/.test(href)) return 'nav_' + href.slice(1);
+          if (section === 'work' && el.hasAttribute('aria-pressed')) {
+            const filters = el.closest('section').querySelectorAll('button[aria-pressed]');
+            return 'filter_' + (['all',...categories][[...filters].indexOf(el)] || 'other');
+          }
+          const num = el.textContent.trim().match(/^0([1-5])/);
+          if (num && el.closest('section') && !section) return 'impact_' + categories[Number(num[1])-1];
+          if (section === 'role') return href.includes('spotify') ? 'role_spotify' : href.includes('lgcaremall') ? 'role_lg' : 'role_airasia';
+          const area = el.closest('nav') ? 'nav' : section === 'contact' ? 'contact' : section === 'top' ? 'hero' : 'quick';
+          if (href.includes('linkedin.com')) return area + '_linkedin';
+          if (href.includes('instagram.com')) return area + '_instagram';
+          if (el.hasAttribute('aria-pressed') && area === 'nav') return el.textContent.trim() === 'EN' ? 'nav_en' : 'nav_ko';
+          for (const icon of ['mail','download','menu','command','arrow-up','arrow-left','arrow-right','chevron-left','chevron-right','copy','x','play','pause','search']) {
+            if (el.querySelector('.lucide-' + icon)) return area + '_' + icon.replace('-', '_');
+          }
+          return area === 'nav' ? 'nav_home' : 'other';
+        }
+        document.addEventListener('click', (event) => {
+          const el = event.target.closest?.('a,button,[role="button"]');
+          if (!el || !event.isTrusted) return;
+          window.gtag('event', 'pf_click_' + clickKey(el), {
+            site_language: document.documentElement.lang
+          });
+        }, true);
         loadScript(`https://www.googletagmanager.com/gtag/js?id=${measurementId}`);
 
         window.clarity = window.clarity || function () {
