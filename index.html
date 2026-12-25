@@ -19,7 +19,7 @@
         window.gtag('config', measurementId);
 
         // Stable GA4 click names; never send raw text, URLs or contact details.
-        function clickKey(el) {
+        const clickKey = (el) => {
           const section = el.closest('section')?.id;
           const card = el.closest('article');
           const controls = 'a,button,[role="button"]';
@@ -60,7 +60,7 @@
             if (el.querySelector('.lucide-' + icon)) return area + '_' + icon.replace('-', '_');
           }
           return area === 'nav' ? 'nav_home' : 'other';
-        }
+        };
         document.addEventListener('click', (event) => {
           const el = event.target.closest?.('a,button,[role="button"]');
           if (!el || !event.isTrusted) return;
